@@ -1,36 +1,36 @@
 {
   "benchmark": "SP_Bench",
-  "version": "1.0",
+  "version": "1.2",
   "release_date": "2026-12-01",
   "chemical_identity_audit": {
     "rdkit_version": "2025.09.5",
-    "unique_ligands": 74094,
-    "series": 7487,
-    "uniprot_accessions": 830,
-    "ligand_series_medians": 128507,
-    "accepted_chembl_measurements": 131740,
-    "assay_ids": 7482,
-    "source_documents": 3972,
-    "published_2d_molfiles_matching_source_inchikey": 74094,
-    "ligand_source_smiles_sha256": "dec4903449ce5560032b5b5b7791b50e28e6f7f8a0a460a5fc647a2e79963a88",
-    "observation_keys_values_sha256": "e834e865f4c392d7eade63991c92f8d3a54e0f7b63dfa095f9c9580be9b05ff8"
+    "unique_ligands": 73957,
+    "series": 7303,
+    "uniprot_accessions": 783,
+    "ligand_series_medians": 124411,
+    "accepted_chembl_measurements": 127644,
+    "assay_ids": 7298,
+    "source_documents": 3971,
+    "published_2d_molfiles_matching_source_inchikey": 73957,
+    "ligand_source_smiles_sha256": "40a189be5e73009647e53838077f265160760d1da65b3007ed660b4c5db94a4d",
+    "observation_keys_values_sha256": "3e1f4c52337799651ce30521c30e05eff4313e9e20c331fafe8179d14ee92f21"
   },
   "structural_audit": {
-    "checked_witness_xray_mmcif_files": 824,
-    "witness_target_chains": 830,
-    "sifts_xray_entries_scanned": 30614,
-    "series_with_experimental_3d_ligand_contact": 1321,
-    "distinct_ligands_within_5A_of_target": 1620,
-    "verified_experimental_3d_ligand_pairs": 1934,
-    "verified_experimental_3d_distinct_ligands": 1605
+    "checked_witness_xray_mmcif_files": 780,
+    "witness_target_chains": 783,
+    "series_with_experimental_3d_ligand_contact": 1252,
+    "distinct_ligands_within_5A_of_target": 1563,
+    "verified_experimental_3d_ligand_pairs": 1826,
+    "verified_experimental_3d_distinct_ligands": 1549
   },
   "laboratory_attribution_audit": {
-    "series_attributed": 7487,
+    "series_attributed": 7303,
     "series_unassigned": 0,
-    "unique_institutions_or_groups": 779,
-    "direct_measurement_evidence_series": 587,
+    "unique_institutions_or_groups": 778,
+    "direct_measurement_evidence_series": 403,
     "source_institution_evidence_series": 6900,
     "patents_with_assignee": "211/211",
+    "excluded_cell_lysate_kinobeads_series": 184,
     "sources": [
       "ChEMBL 37 native assay/document metadata",
       "OpenAlex API",
@@ -49,6 +49,6 @@
       "per_target_equal_weight_aggregation",
       "blank_template_zero_coverage"
     ],
-    "template_rows": 128507
+    "template_rows": 124411
   }
 }

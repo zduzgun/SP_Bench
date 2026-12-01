@@ -1,8 +1,17 @@
 {
   "benchmark": "SP_Bench",
-  "version": "1.0",
+  "version": "1.2",
   "purpose": "Engine-independent within-assay ligand affinity ranking benchmark derived from exact small-molecule Ki and Kd binding measurements in ChEMBL 37.",
   "selection_uses_model_predictions": false,
+  "scope_exclusions": [
+    {
+      "laboratory": "Kuster Lab",
+      "document": "CHEMBL3991601",
+      "doi": "10.1126/science.aan4368",
+      "series_removed": 184,
+      "reason": "Cell-lysate chemoproteomics Kinobeads competition apparent Kd panel; excluded so SP_Bench retains direct single-protein binding assays."
+    }
+  ],
   "catalogue": {
     "source": "ChEMBL 37",
     "compound_identifier": "stereo-aware full standard InChIKey (27-character)",
@@ -69,6 +78,10 @@
     "experimental_3d_contact": {
       "description": "Series with at least one measured ligand observed within 5 A of a SIFTS-mapped target residue in a deposited X-ray structure.",
       "contact_cutoff_A": 5.0
+    },
+    "direct_measurement_evidence": {
+      "description": "Series with explicit primary-source naming of the measuring provider, screening program, consortium, or reviewed assay series.",
+      "series_count": 403
     }
   },
   "docking_and_evaluation_guidelines": {
@@ -85,13 +98,13 @@
       "Within-series tie-adjusted Kendall tau-b (equal-series median and n-weighted mean)",
       "Within-series Pearson r (equal-series median and n-weighted mean)",
       "Compound-count-weighted (n-weighted) Spearman rho",
-      "Stratified reporting by endpoint (Ki, Kd), hit-to-lead, spans_100_fold, small_descriptive (5-9), n>=10, and experimental 3D ligand contact"
+      "Stratified reporting by endpoint (Ki, Kd), hit-to-lead, spans_100_fold, small_descriptive (5-9), n>=10, experimental 3D ligand contact, and direct measurement evidence"
     ]
   },
   "known_limits": [
     "Target-level X-ray witnesses provide structural discovery evidence and are not automatically pocket-verified docking receptors.",
     "Target distribution is non-uniform across protein families (e.g., carbonic anhydrases and aminergic/adenosine GPCRs contribute large numbers of series); report per-target summaries alongside equal-series metrics.",
     "No universal training/validation leakage filter is enforced for external machine-learning models.",
-    "All 7,487 series carry institutional provenance separated into direct measurement evidence (587 series) and primary study institution / patent assignee (6,900 series); author affiliation alone does not certify whether an assay was executed in-house or at a contracted CRO."
+    "All 7,303 series carry institutional provenance separated into direct measurement evidence (403 series) and primary study institution / patent assignee (6,900 series); author affiliation alone does not certify whether an assay was executed in-house or at a contracted CRO."
   ]
 }

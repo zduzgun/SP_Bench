@@ -56,9 +56,7 @@ def main():
             continue
         g=r["series_id"];meta=native[g]; doi=r["doi"].lower()
         evidence="source_document_and_assay"; lab="";url=r["source_url"]; note="Physical measurement site not assigned."
-        if doi=="10.1126/science.aan4368" and "Kuster Lab" in meta["src_description"] and "kinobead" in meta["assay_description"].lower():
-            evidence="named_team_and_method";lab="Kuster Lab";url="https://doi.org/"+doi;note="Kinobeads competition in cell lysate, mass spectrometry, apparent Kd."
-        elif doi in ("10.1038/nbt1358","10.1038/nbt1068") and r["endpoint"]=="Kd":
+        if doi in ("10.1038/nbt1358","10.1038/nbt1068") and r["endpoint"]=="Kd":
             evidence="named_provider_in_study";lab="Ambit Biosciences";url="https://doi.org/"+doi;note="Original kinase competition panel; publication gives San Diego team. Individual facility address for each assay not independently verified."
         elif doi.lower()=="10.6019/chembl5442175" and "pdsp secondary binding" in meta["title"].lower():
             evidence="named_program_in_source";lab="NIMH Psychoactive Drug Screening Program";url=r["source_url"];note="Source collection explicitly names the program; physical site for each experiment is unverified."

@@ -5,6 +5,7 @@ import gzip
 import io
 import json
 from pathlib import Path
+from score import load_scope_exclusions
 
 ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / "docs"
@@ -66,9 +67,12 @@ def main():
     native = index(LAB / "native-chembl-assay-documents.csv.gz")
     groups = index(LAB / "assay-laboratory-evidence.csv.gz")
     assert set(series) == set(native) == set(groups)
+    excluded = load_scope_exclusions(ROOT)
 
     records = []
     for sid, r in series.items():
+        if sid in excluded:
+            continue
         m, l = native[sid], groups[sid]
         assert m["native_assay_id"] == l["assay"] == r["source_assay"]
         assert m["document"] == l["document"] == r["document"]
@@ -138,14 +142,17 @@ def main():
         series=records,
     )
 
-    assert data["counts"]["series"] == 7487
-    assert data["counts"]["groupKnown"] == 7487
-    assert data["counts"]["directGroupCount"] == 587
+    assert data["counts"]["series"] == 7303
+    assert data["counts"]["ligands"] == 73957
+    assert data["counts"]["records"] == 124411
+    assert data["counts"]["proteins"] == 783
+    assert data["counts"]["groupKnown"] == 7303
+    assert data["counts"]["directGroupCount"] == 403
     assert data["counts"]["sourceInstCount"] == 6900
     assert data["counts"]["congeneric"] == 4079
-    assert data["counts"]["spans100Fold"] == 4196
-    assert data["counts"]["smallDescriptive"] == 2671
-    assert data["counts"]["exp3dSeries"] == 1321
+    assert data["counts"]["spans100Fold"] == 4037
+    assert data["counts"]["smallDescriptive"] == 2635
+    assert data["counts"]["exp3dSeries"] == 1252
 
     DOCS.mkdir(exist_ok=True)
     js = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")

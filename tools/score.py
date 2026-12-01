@@ -372,9 +372,22 @@ def load_reference(
     return ordered_series, set(seen_pairs.keys())
 
 
+def load_scope_exclusions(root: Path) -> Set[str]:
+    """Load retired series listed in the bundled cohort policy."""
+    provenance = root / "provenance"
+    policy = json.loads((provenance / "source-policy.json").read_bytes())
+    return {
+        series
+        for rule in policy.get("active_scope_exclusions", [])
+        for series in (provenance / rule["series_manifest"]).read_text(encoding="utf-8").splitlines()
+        if series
+    }
+
+
 def load_predictions(
     path: Path,
     valid_pairs: Set[Tuple[str, str]],
+    excluded_series: Optional[Set[str]] = None,
 ) -> PredictionData:
     """Load and strictly validate predictions CSV (series_id,inchi_key,score)."""
     scores: Dict[Tuple[str, str], float] = {}
@@ -407,6 +420,8 @@ def load_predictions(
                         f"({series_id!r}, {inchi_key!r})"
                     )
                 pair = (series_id, inchi_key)
+                if excluded_series is not None and series_id in excluded_series:
+                    continue
                 if pair not in valid_pairs:
                     raise ScoreError(
                         f"Predictions file {path}:{line_no}: unknown (series_id, inchi_key) "
@@ -1107,7 +1122,13 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
             load_series_metadata(metadata_path) if metadata_path is not None else None
         )
         reference_series, valid_pairs = load_reference(args.reference, series_metadata)
-        pred_data = load_predictions(args.predictions, valid_pairs)
+        excluded = (
+            load_scope_exclusions(DEFAULT_REFERENCE.parent.parent)
+            if args.reference.resolve() == DEFAULT_REFERENCE.resolve()
+            else set()
+        )
+        reference_series = [series for series in reference_series if series.series_id not in excluded]
+        pred_data = load_predictions(args.predictions, valid_pairs, excluded)
 
         results = [
             evaluate_series(series, pred_data.scores, args.direction)
@@ -1121,6 +1142,7 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
             predictions_path=args.predictions,
             series_metadata_path=metadata_path,
         )
+        summary["scope_excluded_series"] = len(excluded)
 
         out_dir.mkdir(parents=True, exist_ok=True)
         write_series_csv(series_out, results)

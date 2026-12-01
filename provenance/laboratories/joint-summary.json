@@ -1,25 +1,24 @@
 {
   "all_attributed_with_crystal_contact": {
-    "series": 1321,
-    "accessions": 362,
-    "different_ligands": 1620,
-    "pdb_entries": 3036,
-    "target_ligand_pairs": 1956,
-    "distinct_institutions_or_groups": 314
+    "series": 1252,
+    "accessions": 337,
+    "different_ligands": 1563,
+    "pdb_entries": 2880,
+    "target_ligand_pairs": 1847,
+    "distinct_institutions_or_groups": 313
   },
   "direct_measurement_evidence_with_crystal_contact": {
-    "series": 214,
-    "accessions": 113,
-    "different_ligands": 189,
-    "pdb_entries": 479,
-    "target_ligand_pairs": 302,
+    "series": 145,
+    "accessions": 74,
+    "different_ligands": 107,
+    "pdb_entries": 284,
+    "target_ligand_pairs": 172,
     "named_groups": [
       "Ambit Biosciences",
       "Bristol Myers Squibb · Princeton",
       "Ciulli group · Dundee / Cambridge",
       "Eurofins DiscoverX (KINOMEscan)",
       "IMI K4DD Consortium",
-      "Kuster Lab",
       "NIMH Psychoactive Drug Screening Program",
       "Philipps-Universität Marburg · Klebe group",
       "QBI Coronavirus Research Group (UCSF)"

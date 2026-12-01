@@ -368,7 +368,6 @@ def main():
     }
     EXISTING_COUNTRIES = {
         "Ambit Biosciences": "US",
-        "Kuster Lab": "DE",
         "NIMH Psychoactive Drug Screening Program": "US",
         "UNC Chapel Hill · Roth / NIMH PDSP": "US",
         "Philipps-Universität Marburg · Klebe group": "DE",
@@ -526,7 +525,7 @@ def main():
             }
         )
 
-    assert len(out_rows) == 7487
+    assert len(out_rows) == 7303
     assert len(unassigned) == 0, f"Unexpected unassigned: {unassigned[:10]}"
 
     write_reproducible_gzip_csv(LAB_DIR / "assay-laboratory-evidence.csv.gz", list(out_rows[0].keys()), out_rows)

@@ -1,13 +1,13 @@
 {
-  "series": 7487,
-  "series_attributed": 7487,
+  "series": 7303,
+  "series_attributed": 7303,
   "series_unassigned": 0,
-  "unique_institutions_or_groups": 779,
-  "unique_ligands_attributed": 74094,
+  "unique_institutions_or_groups": 778,
+  "unique_ligands_attributed": 73957,
   "tiers": {
     "direct_measurement_evidence": {
-      "series": 587,
-      "distinct_ligands": 930
+      "series": 403,
+      "distinct_ligands": 749
     },
     "source_institution_evidence": {
       "series": 6900,
@@ -30,10 +30,6 @@
     "named_provider_in_study": {
       "series": 285,
       "distinct_ligands": 39
-    },
-    "named_team_and_method": {
-      "series": 184,
-      "distinct_ligands": 221
     },
     "named_provider_in_assay": {
       "series": 57,
@@ -72,10 +68,6 @@
     {
       "name": "Merck Sharp & Dohme",
       "series": 231
-    },
-    {
-      "name": "Kuster Lab",
-      "series": 184
     },
     {
       "name": "Bristol Myers Squibb",
@@ -159,6 +151,10 @@
     },
     {
       "name": "University of Bonn",
+      "series": 50
+    },
+    {
+      "name": "AstraZeneca",
       "series": 50
     }
   ]

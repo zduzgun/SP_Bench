@@ -1,22 +1,23 @@
 {
   "benchmark": "SP_Bench",
-  "version": "1.0",
+  "version": "1.2",
   "counts": {
-    "accessions": 830,
+    "accessions": 783,
     "congeneric": {
       "ligands": 63039,
       "pairs": 97412,
       "series": 4079
     },
+    "direct_measurement_evidence_series": 403,
     "doi_blanks": 315,
-    "doi_present": 7172,
+    "doi_present": 6988,
     "endpoints": {
       "pairs": {
-        "Kd": 14527,
+        "Kd": 10431,
         "Ki": 113980
       },
       "series": {
-        "Kd": 1034,
+        "Kd": 850,
         "Ki": 6453
       }
     },
@@ -24,32 +25,34 @@
       "rows_read": 2605,
       "unique_pairs": 2605
     },
-    "experimental_3d_contact_series": 1321,
+    "excluded_cell_lysate_kinobeads": {
+      "document": "CHEMBL3991601",
+      "doi": "10.1126/science.aan4368",
+      "orphan_accessions_removed": 47,
+      "orphan_ligands_removed": 137,
+      "orphan_witness_pdbs_removed": 44,
+      "pairs_removed": 4096,
+      "series_removed": 184
+    },
+    "experimental_3d_contact_series": 1252,
     "hit_to_lead": {
       "ligands": 63039,
       "pairs": 97412,
       "series": 4079
     },
-    "ligands": 74094,
+    "ligands": 73957,
     "manifest_rows_read": 14758,
-    "measurements": 131740,
-    "measurements_filter": {
-      "excluded_by_exceptions": 0,
-      "retained": 131740,
-      "scanned": 265152,
-      "skipped_non_chembl37": 133307,
-      "skipped_unselected": 105
-    },
-    "pairs": 128507,
-    "prediction_template_rows": 128507,
-    "series": 7487,
-    "small_descriptive_series": 2671,
-    "spans_100_fold_series": 4196,
+    "measurements": 127644,
+    "pairs": 124411,
+    "prediction_template_rows": 124411,
+    "series": 7303,
+    "small_descriptive_series": 2635,
+    "spans_100_fold_series": 4037,
     "url_populated": {
-      "assay_url": 7487,
-      "document": 7487,
-      "pdb_url": 7487,
-      "source_url": 7487
+      "assay_url": 7303,
+      "document": 7303,
+      "pdb_url": 7303,
+      "source_url": 7303
     }
   },
   "inputs": {
@@ -101,33 +104,29 @@
   "outputs": {
     "data/affinities.csv.gz": {
       "columns": 5,
-      "rows": 128507
+      "rows": 124411
     },
     "data/ligands.csv.gz": {
       "columns": 3,
-      "rows": 74094
+      "rows": 73957
     },
     "data/measurements.csv.gz": {
       "columns": 13,
-      "rows": 131740
+      "rows": 127644
     },
     "data/series.csv.gz": {
       "columns": 47,
-      "rows": 7487
+      "rows": 7303
     },
     "prediction-template.csv": {
       "columns": 3,
-      "rows": 128507
+      "rows": 124411
     }
   },
   "verification": {
     "all_series_chembl37_direct_BD9": true,
     "all_series_n_and_levels_ge_3_matched": true,
-    "frozen_sha256_checked": [
-      "v2-direct-ligand-series.csv.gz",
-      "v2-assay-manifest.csv.gz",
-      "v2-hit-to-lead-ligands.csv.gz"
-    ],
+    "cell_lysate_kinobeads_excluded": true,
     "hit_to_lead_subset_exact_match": true,
     "manifest_archive_measurement_endpoints_matched": true,
     "max_abs_median_pk_diff": 1.7763568394002505e-15,
@@ -138,24 +137,17 @@
   },
   "xray_witness": {
     "accepted_as_reported": true,
-    "condition_blank_marked_unreviewed": {
-      "binding_site_domain_status": 0,
-      "physical_measurement_site_status": 0
-    },
     "condition_status_counts": {
       "binding_site_domain_status": {
-        "unreviewed": 7487
+        "unreviewed": 7303
       },
       "physical_measurement_site_status": {
-        "direct_group_or_provider": 587,
+        "direct_group_or_provider": 403,
         "source_institution_only": 6900
       }
     },
-    "pdb_counts_enforced": false,
-    "reported_reference_unique_pdb_chains": 830,
-    "reported_reference_unique_pdbs": 824,
     "structural_readiness_verified": false,
-    "unique_pdb_chains": 830,
-    "unique_pdbs": 824
+    "unique_pdb_chains": 783,
+    "unique_pdbs": 780
   }
 }
