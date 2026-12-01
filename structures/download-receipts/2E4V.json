@@ -1,0 +1,11 @@
+{
+  "id": "2E4V",
+  "file": "mmcif/2E4V.cif.gz",
+  "bytes": 230911,
+  "sha256_gzip": "5ce88e7524664ee9d8046ec29fc7968b108f7c747daf3f6782781080bc44a017",
+  "sha256_decompressed": "0352e6c2bb8189f27b652acebbc1734e1d2abcffce5b1a885dcc223ffd25a32c",
+  "source_url": "https://files.rcsb.org/download/2E4V.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:01:33 GMT",
+  "etag": "\"cf8499122270535471c249173913075b-gz\"",
+  "obtained_utc": "2026-12-01T04:42:02Z"
+}

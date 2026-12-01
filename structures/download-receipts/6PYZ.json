@@ -1,0 +1,11 @@
+{
+  "id": "6PYZ",
+  "file": "mmcif/6PYZ.cif.gz",
+  "bytes": 339528,
+  "sha256_gzip": "9cf2b4ca1977aeb9cddf4e0f612def01a59f11fdaf81afbf1713bc6f26972f8a",
+  "sha256_decompressed": "a0a8373b165d562d586ca3580dc92d619f893fafe7ed5424d6c27fd6eae95e95",
+  "source_url": "https://files.rcsb.org/download/6PYZ.cif.gz",
+  "last_modified": "Sun, 16 Aug 2026 00:48:41 GMT",
+  "etag": "\"b9bd210a0d0ef2b517a36e4e54d6d0c8-gz\"",
+  "obtained_utc": "2026-12-01T04:42:58Z"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "7NX4",
+  "file": "mmcif/7NX4.cif.gz",
+  "bytes": 179053,
+  "sha256_gzip": "ca01a9061c3e37a2fc6e54127a803e9d7ea7f810955176867c5dead057253690",
+  "sha256_decompressed": "5f1e1ab51eb38aa4a2f9b586ff74dd64c01b7cd25a4fc1098e1e9a98d32d94a5",
+  "source_url": "https://files.rcsb.org/download/7NX4.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:28:26 GMT",
+  "etag": "\"c8429c8b9ea260e1fc31bae15b3fab4c-gz\"",
+  "obtained_utc": "2026-12-01T04:43:07Z"
+}

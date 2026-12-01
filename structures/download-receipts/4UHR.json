@@ -1,0 +1,11 @@
+{
+  "id": "4UHR",
+  "file": "mmcif/4UHR.cif.gz",
+  "bytes": 75290,
+  "sha256_gzip": "2d0c495f65c6745f722c727304cc3c5f06da16fb43ddb757727b6cd5cfa3ed20",
+  "sha256_decompressed": "daa6d6f66c0a843d6bbfbafe9e9461560f99b040e016b5fd3ede7f8138336c3a",
+  "source_url": "https://files.rcsb.org/download/4UHR.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:44:44 GMT",
+  "etag": "\"8e1902122a7c3d7a6ee905b38c823666-gz\"",
+  "obtained_utc": "2026-12-01T04:42:33Z"
+}

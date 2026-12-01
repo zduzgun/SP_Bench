@@ -1,0 +1,11 @@
+{
+  "id": "4K26",
+  "file": "mmcif/4K26.cif.gz",
+  "bytes": 126578,
+  "sha256_gzip": "d55607c6bb69a6272675dd4878bc8e9f96c08445a32ca0af9f37d9b16ca51410",
+  "sha256_decompressed": "4b3c6daab8efc3ae6a3be753e1bb1e28e22ac0008b434b3c7a270a78e46b9639",
+  "source_url": "https://files.rcsb.org/download/4K26.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:18:41 GMT",
+  "etag": "\"8f4e7f38c21bcb7b2db170f4f1fd5e5a-gz\"",
+  "obtained_utc": "2026-12-01T04:42:28Z"
+}

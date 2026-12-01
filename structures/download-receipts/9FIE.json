@@ -1,0 +1,11 @@
+{
+  "id": "9FIE",
+  "file": "mmcif/9FIE.cif.gz",
+  "bytes": 1505257,
+  "sha256_gzip": "528bdb880ee4d2d1139e3adec5cd89aaa2b893e494d302fdd3e275fb3c9089bb",
+  "sha256_decompressed": "391d74667b695134b8b0a837834f79f8490f13ec80b27d21b17445d8b17c5b62",
+  "source_url": "https://files.rcsb.org/download/9FIE.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:05:51 GMT",
+  "etag": "\"76e38a9bb36dbf5e16068d412a7c672e-gz\"",
+  "obtained_utc": "2026-12-01T04:43:18Z"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "7JR8",
+  "file": "mmcif/7JR8.cif.gz",
+  "bytes": 364772,
+  "sha256_gzip": "858f48c184092dbc1626d033bd18a04c884e3253003433bf988a9e617b139750",
+  "sha256_decompressed": "6b232063ab7f291c7b36926458d124cd7c1a4a5d52a4fa719ceb7c141f6f2093",
+  "source_url": "https://files.rcsb.org/download/7JR8.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:17:50 GMT",
+  "etag": "\"7d2fc1af3cb2deecf6b5153729b1950f-gz\"",
+  "obtained_utc": "2026-12-01T04:43:05Z"
+}

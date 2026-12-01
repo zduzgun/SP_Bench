@@ -1,0 +1,11 @@
+{
+  "id": "8ESF",
+  "file": "mmcif/8ESF.cif.gz",
+  "bytes": 413616,
+  "sha256_gzip": "807460aac44266bf6ee745bcac4a661d787a4e198c2154d8cd331980072c9ea3",
+  "sha256_decompressed": "e475432924f9e02229bce2393cd428ec64bee9aabbb78be010f824d63e7f3e41",
+  "source_url": "https://files.rcsb.org/download/8ESF.cif.gz",
+  "last_modified": "Sat, 28 Feb 2026 07:53:57 GMT",
+  "etag": "\"e1c144b0dda3333d346564aecdd5af8e-gz\"",
+  "obtained_utc": "2026-12-01T04:43:11Z"
+}

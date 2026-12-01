@@ -1,0 +1,11 @@
+{
+  "id": "4C2X",
+  "file": "mmcif/4C2X.cif.gz",
+  "bytes": 102557,
+  "sha256_gzip": "41856d3231c5d8005de3009fa433585e039012ed6c146aaadfd6b294e0493ca2",
+  "sha256_decompressed": "bd4fcd9e5239ff2d71de841ff18d056864b0960b61798f94d5a697d83c70b4b2",
+  "source_url": "https://files.rcsb.org/download/4C2X.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 16:55:12 GMT",
+  "etag": "\"d1d26be32935996605e624e86d21a456-gz\"",
+  "obtained_utc": "2026-12-01T04:42:23Z"
+}

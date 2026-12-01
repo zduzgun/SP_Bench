@@ -1,0 +1,11 @@
+{
+  "id": "6J71",
+  "file": "mmcif/6J71.cif.gz",
+  "bytes": 358493,
+  "sha256_gzip": "077c48f184d4afbb282cb6a31b9351a7f2721fbea60ec3bfd3cafc27c4d257bf",
+  "sha256_decompressed": "68c13b13709b3a528036973a503506d72ce8cf3cb0332ff8c1099d76d4e1d817",
+  "source_url": "https://files.rcsb.org/download/6J71.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:16:22 GMT",
+  "etag": "\"e4726e5024857acf9300c648d2d4c820-gz\"",
+  "obtained_utc": "2026-12-01T04:42:53Z"
+}

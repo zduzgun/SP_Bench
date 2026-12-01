@@ -1,0 +1,11 @@
+{
+  "id": "3UT1",
+  "file": "mmcif/3UT1.cif.gz",
+  "bytes": 83014,
+  "sha256_gzip": "f5464c4e6c7a6d7b721ae404905f4701dd853bc7bedbd0fd7584648d0c90bf97",
+  "sha256_decompressed": "c1a3463ec24844916645f1918340d244f586ba5cfd47860d33669319a089c4ee",
+  "source_url": "https://files.rcsb.org/download/3UT1.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:45:28 GMT",
+  "etag": "\"3bff3024302e84bcf056f0a11108af02-gz\"",
+  "obtained_utc": "2026-12-01T04:42:20Z"
+}

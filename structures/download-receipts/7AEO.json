@@ -1,0 +1,11 @@
+{
+  "id": "7AEO",
+  "file": "mmcif/7AEO.cif.gz",
+  "bytes": 396427,
+  "sha256_gzip": "d0e8fcc8bfc82b12d63fe4b7b68496a9b243d4fb1ba397e6a1a3cfa4c4aa5805",
+  "sha256_decompressed": "5d848aa05d22256c6a420f06b69ed5559d39f898a790797c6ed369b2cf8bc4d3",
+  "source_url": "https://files.rcsb.org/download/7AEO.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 16:50:36 GMT",
+  "etag": "\"05307d44ecbe5357f262ee1eed993d66-gz\"",
+  "obtained_utc": "2026-12-01T04:43:03Z"
+}

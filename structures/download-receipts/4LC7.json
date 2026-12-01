@@ -1,0 +1,11 @@
+{
+  "id": "4LC7",
+  "file": "mmcif/4LC7.cif.gz",
+  "bytes": 99574,
+  "sha256_gzip": "f27d39e7b042d6f92e07b426093941ad7172120b1839b54a4d9dadb47b0dee39",
+  "sha256_decompressed": "670907b86fc5becd91d596931eb9510710a9861d03348103ad966155d48f7874",
+  "source_url": "https://files.rcsb.org/download/4LC7.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:22:02 GMT",
+  "etag": "\"779f2733c9262681b34805098f88e57d-gz\"",
+  "obtained_utc": "2026-12-01T04:42:29Z"
+}

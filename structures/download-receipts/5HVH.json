@@ -1,0 +1,11 @@
+{
+  "id": "5HVH",
+  "file": "mmcif/5HVH.cif.gz",
+  "bytes": 278477,
+  "sha256_gzip": "f19f86856ab6d2825c7fe1c6cc261c184b011bf74a68c2d89cfb615be71c56d6",
+  "sha256_decompressed": "c91e917f25853bee7bbade09be59b673a39c572bad793d12d49395c509c15957",
+  "source_url": "https://files.rcsb.org/download/5HVH.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:12:51 GMT",
+  "etag": "\"670a698e4820a90624461aa837d33b29-gz\"",
+  "obtained_utc": "2026-12-01T04:42:39Z"
+}

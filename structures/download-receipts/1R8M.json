@@ -1,0 +1,11 @@
+{
+  "id": "1R8M",
+  "file": "mmcif/1R8M.cif.gz",
+  "bytes": 58792,
+  "sha256_gzip": "1388d15490c640e64073806c8f425b8265a68e0c26e24349afe20ba316b34f57",
+  "sha256_decompressed": "fa2dc771db4e6a85ca3d80f11bf77453548aaa02bc0487a41283365f929fcb8b",
+  "source_url": "https://files.rcsb.org/download/1R8M.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:37:15 GMT",
+  "etag": "\"c8473db0d452e678febd5579f527e16d-gz\"",
+  "obtained_utc": "2026-12-01T04:41:56Z"
+}

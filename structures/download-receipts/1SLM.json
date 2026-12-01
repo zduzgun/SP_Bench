@@ -1,0 +1,11 @@
+{
+  "id": "1SLM",
+  "file": "mmcif/1SLM.cif.gz",
+  "bytes": 76724,
+  "sha256_gzip": "a9c7a5a4b25984b048b09904d9b78f970e9f6bd4244fc48dbc8de317a5a62f5d",
+  "sha256_decompressed": "78fad52a253a3e4252b2940fee72a8991d6d294d2b30c7b736457d27eb10bf09",
+  "source_url": "https://files.rcsb.org/download/1SLM.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:40:29 GMT",
+  "etag": "\"ff84eba7579b4c6b4993cc543c6c3629-gz\"",
+  "obtained_utc": "2026-12-01T04:41:57Z"
+}

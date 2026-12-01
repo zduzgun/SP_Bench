@@ -1,0 +1,11 @@
+{
+  "id": "5LA4",
+  "file": "mmcif/5LA4.cif.gz",
+  "bytes": 129422,
+  "sha256_gzip": "6aeb0bc7db9d41957663ebfd7ab5ccc1101c05ff3e6a9666fca7207d89d53c0d",
+  "sha256_decompressed": "f7aed8774a1fc23dd6021dc4476b5e9b7de21e006535ef57709fdb4a13309a6f",
+  "source_url": "https://files.rcsb.org/download/5LA4.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:21:54 GMT",
+  "etag": "\"7139ae0c8cc0848b64682437b14f83e9-gz\"",
+  "obtained_utc": "2026-12-01T04:42:41Z"
+}

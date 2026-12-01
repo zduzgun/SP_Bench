@@ -1,0 +1,11 @@
+{
+  "id": "7G0Z",
+  "file": "mmcif/7G0Z.cif.gz",
+  "bytes": 152313,
+  "sha256_gzip": "e79056b453850b6ab4b0ba5d0cee0824076e33654bcfd5aed283bc39243e66f1",
+  "sha256_decompressed": "43389144d736325903b950fbd9f473d13844fc80a66bcbe9795a814b2ad3b7ac",
+  "source_url": "https://files.rcsb.org/download/7G0Z.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:07:25 GMT",
+  "etag": "\"dbadf1452c972c26638b3c599042c233-gz\"",
+  "obtained_utc": "2026-12-01T04:43:05Z"
+}

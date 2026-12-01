@@ -1,0 +1,11 @@
+{
+  "id": "9PDA",
+  "file": "mmcif/9PDA.cif.gz",
+  "bytes": 718417,
+  "sha256_gzip": "d0f41441c0a5cd6d72defe5dd41c850cd813d8a553643a0cb95006f2bd5ee207",
+  "sha256_decompressed": "91ababe5a007bf7aed230047df7c1b5e88c29bdcac7af9fc1fb6d4c0fcf454c1",
+  "source_url": "https://files.rcsb.org/download/9PDA.cif.gz",
+  "last_modified": "Sat, 23 May 2026 20:02:09 GMT",
+  "etag": "\"498c8d13fb614591b504c62d0f88dbf4-gz\"",
+  "obtained_utc": "2026-12-01T04:43:20Z"
+}

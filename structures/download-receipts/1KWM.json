@@ -1,0 +1,11 @@
+{
+  "id": "1KWM",
+  "file": "mmcif/1KWM.cif.gz",
+  "bytes": 197993,
+  "sha256_gzip": "ac13b014e2bcc29c14fd4721569380afcea5fe1b4c41ea51ee7dbf39dcae3fb9",
+  "sha256_decompressed": "5192be8881cecb97e39689db0f1839f4dbb937c8a44171b9188cf98c1891fcf1",
+  "source_url": "https://files.rcsb.org/download/1KWM.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:20:55 GMT",
+  "etag": "\"11884a009b85955415e7af64e18629f1-gz\"",
+  "obtained_utc": "2026-12-01T04:41:52Z"
+}

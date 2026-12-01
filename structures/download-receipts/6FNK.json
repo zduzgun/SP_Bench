@@ -1,0 +1,11 @@
+{
+  "id": "6FNK",
+  "file": "mmcif/6FNK.cif.gz",
+  "bytes": 83936,
+  "sha256_gzip": "3585d74b1b0fe59716cc9487c3568864dcf091475e241df3b72a02f72936e7ad",
+  "sha256_decompressed": "c0e938a9583595a45e0121b3bce70ea9d585996079d1424e7d3bdc17a5324be0",
+  "source_url": "https://files.rcsb.org/download/6FNK.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:06:16 GMT",
+  "etag": "\"e7d80225ce40302be96bf41036bcc516-gz\"",
+  "obtained_utc": "2026-12-01T04:42:52Z"
+}

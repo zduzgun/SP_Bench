@@ -1,0 +1,11 @@
+{
+  "id": "1FGU",
+  "file": "mmcif/1FGU.cif.gz",
+  "bytes": 107134,
+  "sha256_gzip": "3e84d76873026aeee2f32ffb6cabb534682ed055277b0db4d1dfe45ed529ffb0",
+  "sha256_decompressed": "f5d81d8361d17ec8ddb779878542a8263f57c88f55e4406df63a184b088ef0e6",
+  "source_url": "https://files.rcsb.org/download/1FGU.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:05:36 GMT",
+  "etag": "\"866a041bce1208769cc350137f6fa4c4-gz\"",
+  "obtained_utc": "2026-12-01T04:41:49Z"
+}

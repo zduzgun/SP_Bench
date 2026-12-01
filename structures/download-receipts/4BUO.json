@@ -1,0 +1,11 @@
+{
+  "id": "4BUO",
+  "file": "mmcif/4BUO.cif.gz",
+  "bytes": 268769,
+  "sha256_gzip": "67ae11a19ec083c25c3acd0f7bb438496692774e9c062a329d8c4596d36c97c2",
+  "sha256_decompressed": "04ed5bf9c303fbe273a6929b4bf06105853cd3026d2f3f66629d3bea167b9998",
+  "source_url": "https://files.rcsb.org/download/4BUO.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 16:54:33 GMT",
+  "etag": "\"951249497b8fc47c3f492785fa747d3d-gz\"",
+  "obtained_utc": "2026-12-01T04:42:23Z"
+}

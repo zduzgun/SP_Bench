@@ -1,0 +1,11 @@
+{
+  "id": "5F1A",
+  "file": "mmcif/5F1A.cif.gz",
+  "bytes": 492023,
+  "sha256_gzip": "9f6db8343cb76aea1ce6fc732e17031ee28495bd6b703be6e505feeda8344549",
+  "sha256_decompressed": "093160269c4fe90474b85aa7f362dce9650ed8790dd31df82f90302ce2a93454",
+  "source_url": "https://files.rcsb.org/download/5F1A.cif.gz",
+  "last_modified": "Sun, 16 Aug 2026 00:46:59 GMT",
+  "etag": "\"12081f6ecca97ea26bcb6becbdd43ff5-gz\"",
+  "obtained_utc": "2026-12-01T04:42:38Z"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "6HKI",
+  "file": "mmcif/6HKI.cif.gz",
+  "bytes": 226330,
+  "sha256_gzip": "5e16b41f2a13adc0a7d33d05b04a78785aabecf53867d3790740492962da104c",
+  "sha256_decompressed": "4410cce024e733a18cd46cdca8e3e0384d05c4674cdc6fedb577e75712546918",
+  "source_url": "https://files.rcsb.org/download/6HKI.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:11:57 GMT",
+  "etag": "\"9f17d0c70d4c55a956f623a3ad8c5547-gz\"",
+  "obtained_utc": "2026-12-01T04:42:53Z"
+}

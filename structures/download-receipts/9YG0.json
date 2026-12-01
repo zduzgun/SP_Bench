@@ -1,0 +1,11 @@
+{
+  "id": "9YG0",
+  "file": "mmcif/9YG0.cif.gz",
+  "bytes": 736673,
+  "sha256_gzip": "0efeddb1fe36e6197bbc226a4cd2ee3ed695fa1d4520389700c4c7499d44f308",
+  "sha256_decompressed": "ebb12fc298a8a71a4a061803cee2f35f4336e83104966bec13d29190b6a748b8",
+  "source_url": "https://files.rcsb.org/download/9YG0.cif.gz",
+  "last_modified": "Sat, 14 Feb 2026 19:42:12 GMT",
+  "etag": "\"d912dc93cee0115ffcb568eb7bf369ff-gz\"",
+  "obtained_utc": "2026-12-01T04:43:21Z"
+}

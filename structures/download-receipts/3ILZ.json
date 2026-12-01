@@ -1,0 +1,11 @@
+{
+  "id": "3ILZ",
+  "file": "mmcif/3ILZ.cif.gz",
+  "bytes": 83557,
+  "sha256_gzip": "d707bb394d355ed3b504cdf0ca9a3fb96f8cd6fd30f76e834ce1e14cfd530a21",
+  "sha256_decompressed": "f7fee871baec0174f866e5e78f342e1af8def114417da3cb057d8843b1b18998",
+  "source_url": "https://files.rcsb.org/download/3ILZ.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:14:46 GMT",
+  "etag": "\"a490e0bc278fd46cacd2b7b1cdc624cb-gz\"",
+  "obtained_utc": "2026-12-01T04:42:14Z"
+}

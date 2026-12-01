@@ -1,0 +1,11 @@
+{
+  "id": "3IBE",
+  "file": "mmcif/3IBE.cif.gz",
+  "bytes": 191365,
+  "sha256_gzip": "0d201f08e46c7cf55e8666b59c07b5d794e7db66b690c5d0174a8c548d6c67a9",
+  "sha256_decompressed": "40faa4e999ac06c1afc1745fa8876d9c4025091a2a16f41e7ac25be8362a3b63",
+  "source_url": "https://files.rcsb.org/download/3IBE.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:14:04 GMT",
+  "etag": "\"bdbc61d49d569384754d88b1b31cdc9d-gz\"",
+  "obtained_utc": "2026-12-01T04:42:14Z"
+}

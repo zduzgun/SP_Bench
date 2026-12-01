@@ -1,0 +1,11 @@
+{
+  "id": "7WC4",
+  "file": "mmcif/7WC4.cif.gz",
+  "bytes": 95934,
+  "sha256_gzip": "622fcae4bfb5040191fcc33a89f92f819093510fbd6e42b06a3c8a0f63eb1512",
+  "sha256_decompressed": "2bf8f51fa68e5ef5c7f8540e5238656bc3ed71f6efa9fa9e5f1a7fa7a37af805",
+  "source_url": "https://files.rcsb.org/download/7WC4.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:49:19 GMT",
+  "etag": "\"32fe867462ce801bda6872134477c118-gz\"",
+  "obtained_utc": "2026-12-01T04:43:10Z"
+}

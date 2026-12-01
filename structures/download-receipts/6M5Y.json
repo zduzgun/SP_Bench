@@ -1,0 +1,11 @@
+{
+  "id": "6M5Y",
+  "file": "mmcif/6M5Y.cif.gz",
+  "bytes": 130675,
+  "sha256_gzip": "66585a35256762f7735f2a70db5c94b5e4d2cefc12ba6e801af257c9de399001",
+  "sha256_decompressed": "2e35e52a3f8e8b0a01acace8b1705d183281b7aa29fd17769fdbcd13f211dbe1",
+  "source_url": "https://files.rcsb.org/download/6M5Y.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:24:02 GMT",
+  "etag": "\"6b68ae3294d76b264db960342c89943d-gz\"",
+  "obtained_utc": "2026-12-01T04:42:55Z"
+}

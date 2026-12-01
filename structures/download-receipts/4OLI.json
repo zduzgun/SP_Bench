@@ -1,0 +1,11 @@
+{
+  "id": "4OLI",
+  "file": "mmcif/4OLI.cif.gz",
+  "bytes": 245480,
+  "sha256_gzip": "69a1d1af3373a91f912d6d77888fdcaa433fcda6a357438ef13cb0c7a4cad8ca",
+  "sha256_decompressed": "1c0537ed231c7ef3ab691b75ccb4e862fafcb9d39cb50989e5d386b482e5a282",
+  "source_url": "https://files.rcsb.org/download/4OLI.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:30:04 GMT",
+  "etag": "\"7645a2aca3a49d97803478596abe6ecb-gz\"",
+  "obtained_utc": "2026-12-01T04:42:31Z"
+}

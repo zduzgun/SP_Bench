@@ -1,0 +1,11 @@
+{
+  "id": "2YDI",
+  "file": "mmcif/2YDI.cif.gz",
+  "bytes": 131441,
+  "sha256_gzip": "5a5f3538e4754e218cfe15daf7bbc18d00aac3218fa20e2e1eeb66321b5aa765",
+  "sha256_decompressed": "3919f6bac8982734df56c9c4db63907e196188a9f56378199b019d5c9509f53d",
+  "source_url": "https://files.rcsb.org/download/2YDI.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:54:04 GMT",
+  "etag": "\"d02423b241646e1fb0348b4bf0548407-gz\"",
+  "obtained_utc": "2026-12-01T04:42:08Z"
+}

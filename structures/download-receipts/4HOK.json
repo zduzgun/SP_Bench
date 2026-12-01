@@ -1,0 +1,11 @@
+{
+  "id": "4HOK",
+  "file": "mmcif/4HOK.cif.gz",
+  "bytes": 711565,
+  "sha256_gzip": "e9e2c6be6a2e55349c9cdf6c3c0d7b77a1d037f28ab14a84a51507a4a9b1700c",
+  "sha256_decompressed": "1597608daf53d5482d9075e1b017985a69d3c33d06bb15429dd5873dcdc87c1e",
+  "source_url": "https://files.rcsb.org/download/4HOK.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:12:14 GMT",
+  "etag": "\"509bf29562688b4cf6018b41f58c6606-gz\"",
+  "obtained_utc": "2026-12-01T04:42:26Z"
+}

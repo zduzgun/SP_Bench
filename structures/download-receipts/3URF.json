@@ -1,0 +1,11 @@
+{
+  "id": "3URF",
+  "file": "mmcif/3URF.cif.gz",
+  "bytes": 148959,
+  "sha256_gzip": "ad790624030d3458d82a900456883a705a664e19ba27d4e642fbaa971b62cdc8",
+  "sha256_decompressed": "cab577958208e0b2fdcfc33126cfc7311f45986ed9f499b984424d21f3b038a3",
+  "source_url": "https://files.rcsb.org/download/3URF.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:45:21 GMT",
+  "etag": "\"6983bb477a6c09452c5c05ff3872e0b5-gz\"",
+  "obtained_utc": "2026-12-01T04:42:20Z"
+}

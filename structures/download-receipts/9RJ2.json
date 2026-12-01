@@ -1,0 +1,11 @@
+{
+  "id": "9RJ2",
+  "file": "mmcif/9RJ2.cif.gz",
+  "bytes": 368125,
+  "sha256_gzip": "054a52e88f931efae5880320b6d1efce4ee1808680bf687bdf056beee45457b8",
+  "sha256_decompressed": "eedc20aa4162740d3a1c95d257ccf0eaf3380d03c489e5a598932d9327a0fef0",
+  "source_url": "https://files.rcsb.org/download/9RJ2.cif.gz",
+  "last_modified": "Sat, 20 Jun 2026 08:26:47 GMT",
+  "etag": "\"b9210b23c96e94e2bc8d24fdfd2d24bd-gz\"",
+  "obtained_utc": "2026-12-01T04:43:19Z"
+}

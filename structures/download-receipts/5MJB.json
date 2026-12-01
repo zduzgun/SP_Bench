@@ -1,0 +1,11 @@
+{
+  "id": "5MJB",
+  "file": "mmcif/5MJB.cif.gz",
+  "bytes": 250752,
+  "sha256_gzip": "a61c1a8ae2065da1345bd596c58721f58424f691942cc82d418d6173b6b72db4",
+  "sha256_decompressed": "ef3ec3fbe80a9a8d0555bfdfba1e41b6bdb9c39d162da953fc37c7149e24e65b",
+  "source_url": "https://files.rcsb.org/download/5MJB.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:24:59 GMT",
+  "etag": "\"1bcc9a074978df5bec2bc0e328e464f1-gz\"",
+  "obtained_utc": "2026-12-01T04:42:43Z"
+}

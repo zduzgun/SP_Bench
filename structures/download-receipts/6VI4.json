@@ -1,0 +1,11 @@
+{
+  "id": "6VI4",
+  "file": "mmcif/6VI4.cif.gz",
+  "bytes": 171314,
+  "sha256_gzip": "b57cec740712158afe992865e9dc01caec56d0e4095e7fea3a3a4c4714d1d44a",
+  "sha256_decompressed": "88bc3a01fc1d3c72d0d71d001d5dcf6dd349825c1b141d3ff6be26edcb942cca",
+  "source_url": "https://files.rcsb.org/download/6VI4.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:47:21 GMT",
+  "etag": "\"0ff44c4cf0cb361336f2a00d6378186a-gz\"",
+  "obtained_utc": "2026-12-01T04:43:01Z"
+}

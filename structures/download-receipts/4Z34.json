@@ -1,0 +1,11 @@
+{
+  "id": "4Z34",
+  "file": "mmcif/4Z34.cif.gz",
+  "bytes": 175745,
+  "sha256_gzip": "4c57db7cb099d5655d16553a96296b8811d8535b0924ba60af4022a4457ab7fc",
+  "sha256_decompressed": "081183e6a5f36805ef41daf94b4052a4d78bd2b5d230da8340e2ae06b577cf7e",
+  "source_url": "https://files.rcsb.org/download/4Z34.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:55:44 GMT",
+  "etag": "\"790c2dea2582d8211074b6946a2534f7-gz\"",
+  "obtained_utc": "2026-12-01T04:42:35Z"
+}

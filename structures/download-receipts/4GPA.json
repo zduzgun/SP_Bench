@@ -1,0 +1,11 @@
+{
+  "id": "4GPA",
+  "file": "mmcif/4GPA.cif.gz",
+  "bytes": 100093,
+  "sha256_gzip": "a65cd03b3a0e5e0cda1a06713f410f33493d60de98eb548288a4e6feafa5991c",
+  "sha256_decompressed": "439790e42a214f2aaf68dd0cbffe5bec436a82c3069c36995c31a854bd37d0ad",
+  "source_url": "https://files.rcsb.org/download/4GPA.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:09:25 GMT",
+  "etag": "\"72c657d34dce927a62f21ef031b89348-gz\"",
+  "obtained_utc": "2026-12-01T04:42:26Z"
+}

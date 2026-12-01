@@ -1,0 +1,11 @@
+{
+  "id": "20XT",
+  "file": "mmcif/20XT.cif.gz",
+  "bytes": 181558,
+  "sha256_gzip": "04b41fde6bc18f6ac75fa99b5654f95c433c3badb5975a52645ad65668303d9e",
+  "sha256_decompressed": "3b1ee757c8d98f2e19658a01802f44f565537b612dcdaf8bc6afdf73acb9f675",
+  "source_url": "https://files.rcsb.org/download/20XT.cif.gz",
+  "last_modified": "Sat, 07 Nov 2026 02:43:18 GMT",
+  "etag": "\"5d3ca0b55865f123eae9cdb973276173-gz\"",
+  "obtained_utc": "2026-12-01T04:42:00Z"
+}

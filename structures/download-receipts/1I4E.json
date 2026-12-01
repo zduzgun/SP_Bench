@@ -1,0 +1,11 @@
+{
+  "id": "1I4E",
+  "file": "mmcif/1I4E.cif.gz",
+  "bytes": 125282,
+  "sha256_gzip": "b26b4d623521add5ecb4f3a31b2f6c1d8c009f12c5298ee42686c30b5e210982",
+  "sha256_decompressed": "c7898175dffec83f2ba6bf9b2918fa7231feef6f460f3e2f8be90c65c248b616",
+  "source_url": "https://files.rcsb.org/download/1I4E.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:13:30 GMT",
+  "etag": "\"80cb2bd6744b7c72c415460cabfbe296-gz\"",
+  "obtained_utc": "2026-12-01T04:41:49Z"
+}

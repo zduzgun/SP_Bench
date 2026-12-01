@@ -1,0 +1,11 @@
+{
+  "id": "8TZI",
+  "file": "mmcif/8TZI.cif.gz",
+  "bytes": 97763,
+  "sha256_gzip": "31a50a21c7e813abf1b05cdff37f2447cd4aa7fb6d30ef57195492ae9f0f2501",
+  "sha256_decompressed": "8cf0d8f66493e8345efe717756239252fe60200f84496147d3b6639aadc58fbd",
+  "source_url": "https://files.rcsb.org/download/8TZI.cif.gz",
+  "last_modified": "Sat, 11 Apr 2026 01:43:40 GMT",
+  "etag": "\"1694b92d017a1e053971e91e53eca169-gz\"",
+  "obtained_utc": "2026-12-01T04:43:14Z"
+}

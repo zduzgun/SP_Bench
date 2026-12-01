@@ -1,0 +1,11 @@
+{
+  "id": "8FH4",
+  "file": "mmcif/8FH4.cif.gz",
+  "bytes": 263757,
+  "sha256_gzip": "294f21e2722d672d87a3e9c8d17ef88f5e96f47352da4da21b4464f2f7c88f52",
+  "sha256_decompressed": "53eec0de1e6b6ccc4d4055bb20499b284d4796094f225d239eba6d71f2fb2cd1",
+  "source_url": "https://files.rcsb.org/download/8FH4.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:05:45 GMT",
+  "etag": "\"6b6b4696b54baa4f587e40f000e978e6-gz\"",
+  "obtained_utc": "2026-12-01T04:43:11Z"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "1VYJ",
+  "file": "mmcif/1VYJ.cif.gz",
+  "bytes": 333618,
+  "sha256_gzip": "622bb2bfbb7c25bfbf5a9bc61e32e4c0fe926a3a7de279b591d995be5e51d3b0",
+  "sha256_decompressed": "77c759a0a0998e31b1456b9315e4d6cf04949d556bebb4584b9cf42d50878555",
+  "source_url": "https://files.rcsb.org/download/1VYJ.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:48:18 GMT",
+  "etag": "\"6cdc7714a3eb0aa177e3762f8af55224-gz\"",
+  "obtained_utc": "2026-12-01T04:41:59Z"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "8FB2",
+  "file": "mmcif/8FB2.cif.gz",
+  "bytes": 126655,
+  "sha256_gzip": "b0bef5b229a78a7e3c11cce301e3a45bcc7fc9e6f43f148c2372728d260ee434",
+  "sha256_decompressed": "184ff60f8f96733927625dbc85ec805c8816d7e48a565b24edeb5114c1220f48",
+  "source_url": "https://files.rcsb.org/download/8FB2.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:05:14 GMT",
+  "etag": "\"9c333588b428bfde61f36bc4316d0b77-gz\"",
+  "obtained_utc": "2026-12-01T04:43:12Z"
+}

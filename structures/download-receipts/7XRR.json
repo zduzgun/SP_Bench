@@ -1,0 +1,11 @@
+{
+  "id": "7XRR",
+  "file": "mmcif/7XRR.cif.gz",
+  "bytes": 147963,
+  "sha256_gzip": "b28f09ba8f71e2bc97de6c7a9b498660179cb4a32a2958519e4a007e0f616dc0",
+  "sha256_decompressed": "4187a4596b2b7196c1d141066cdbede0cbe7fa5dc115dfd9a1a43c3c174a396c",
+  "source_url": "https://files.rcsb.org/download/7XRR.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:52:44 GMT",
+  "etag": "\"5898e5579b0d43ccc8391f814cb5a180-gz\"",
+  "obtained_utc": "2026-12-01T04:43:10Z"
+}

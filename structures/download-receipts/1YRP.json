@@ -1,0 +1,11 @@
+{
+  "id": "1YRP",
+  "file": "mmcif/1YRP.cif.gz",
+  "bytes": 118688,
+  "sha256_gzip": "272492eafd12ea187cd04489fa0743ec20270d673cc30fd96b2ca753909f3991",
+  "sha256_decompressed": "89451ad1249617cf15ff3fafc88f568cc5d01a07fa8d1512bbc917c383ceae70",
+  "source_url": "https://files.rcsb.org/download/1YRP.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:54:55 GMT",
+  "etag": "\"dee8c5a0e0667ae87bed6a51569bc770-gz\"",
+  "obtained_utc": "2026-12-01T04:42:00Z"
+}

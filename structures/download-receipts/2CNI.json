@@ -1,0 +1,11 @@
+{
+  "id": "2CNI",
+  "file": "mmcif/2CNI.cif.gz",
+  "bytes": 86189,
+  "sha256_gzip": "97ef5b7b22c971a142b72d69578a7fc0026d1a5ccd369408e82f0441ed73abac",
+  "sha256_decompressed": "7ab2c6c28b7bf7acf8f66d8489613f6d81fff6f8bf0314e74a276e43cf401d79",
+  "source_url": "https://files.rcsb.org/download/2CNI.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 16:57:07 GMT",
+  "etag": "\"3ff9fbc402465383c6e5bb83a60c2bef-gz\"",
+  "obtained_utc": "2026-12-01T04:42:02Z"
+}

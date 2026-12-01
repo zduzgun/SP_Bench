@@ -1,0 +1,11 @@
+{
+  "id": "1BLX",
+  "file": "mmcif/1BLX.cif.gz",
+  "bytes": 113154,
+  "sha256_gzip": "97a7c5217b18ca605b3d5a0fd645d265eee651b34b961b1cebf4370de98f3a8e",
+  "sha256_decompressed": "4d30dc3bfc98c7975efceff3788a6d03458540dbe83e9f39808806ea3869c4f7",
+  "source_url": "https://files.rcsb.org/download/1BLX.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 16:53:49 GMT",
+  "etag": "\"514f8804107e06b71104e6a124048b96-gz\"",
+  "obtained_utc": "2026-12-01T04:41:46Z"
+}

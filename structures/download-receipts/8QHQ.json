@@ -1,0 +1,11 @@
+{
+  "id": "8QHQ",
+  "file": "mmcif/8QHQ.cif.gz",
+  "bytes": 633336,
+  "sha256_gzip": "415f0288c71ac4ee72e759e79528cf554e81bc9ebbf1c6620df706eef4864f11",
+  "sha256_decompressed": "79e6c0a154501672ea5cd9aed3fb984ebd2a6b450fc7406ca623a41bb0c2129a",
+  "source_url": "https://files.rcsb.org/download/8QHQ.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:35:16 GMT",
+  "etag": "\"7dc5f27b5e8c6f4451e02fef00824724-gz\"",
+  "obtained_utc": "2026-12-01T04:43:13Z"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "1CS8",
+  "file": "mmcif/1CS8.cif.gz",
+  "bytes": 101698,
+  "sha256_gzip": "8e14901a97e5026f084513cdf75d794a55489be8580e8d740d2fecad67c78d7c",
+  "sha256_decompressed": "abdb581f95c694b149eeb414225be202fe4684b02fcaea2fa84390189680a677",
+  "source_url": "https://files.rcsb.org/download/1CS8.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 16:57:39 GMT",
+  "etag": "\"8f0d7322d79e72abb37c5f177aa2babf-gz\"",
+  "obtained_utc": "2026-12-01T04:41:48Z"
+}

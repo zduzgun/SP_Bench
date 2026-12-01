@@ -1,0 +1,11 @@
+{
+  "id": "3C5K",
+  "file": "mmcif/3C5K.cif.gz",
+  "bytes": 39236,
+  "sha256_gzip": "ec4d1df12157fadc4e350db0af25ad497e1e26ca06788bde638d91e262500ca1",
+  "sha256_decompressed": "c47487c4f6e2c108111469ded9c721ef129b69fe2469b31c61301629fede94b5",
+  "source_url": "https://files.rcsb.org/download/3C5K.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 16:55:24 GMT",
+  "etag": "\"8344f56c611466a053f67ede065d9b91-gz\"",
+  "obtained_utc": "2026-12-01T04:42:10Z"
+}

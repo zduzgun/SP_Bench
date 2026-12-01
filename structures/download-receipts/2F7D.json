@@ -1,0 +1,11 @@
+{
+  "id": "2F7D",
+  "file": "mmcif/2F7D.cif.gz",
+  "bytes": 58917,
+  "sha256_gzip": "5e487dbe2e33ae52a9b6c6b9bc0940dfcae3145736d7fade2b706e7a29330894",
+  "sha256_decompressed": "716b762ceb3c37266a27619da9249577dc1559098febf1e9b9eda2678e93f03d",
+  "source_url": "https://files.rcsb.org/download/2F7D.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:04:50 GMT",
+  "etag": "\"a53e74c112eaeac538a91f5f065ba4ff-gz\"",
+  "obtained_utc": "2026-12-01T04:42:02Z"
+}

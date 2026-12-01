@@ -1,0 +1,11 @@
+{
+  "id": "7M8W",
+  "file": "mmcif/7M8W.cif.gz",
+  "bytes": 198432,
+  "sha256_gzip": "870fe82a9cc1c60b01ae59aad7edd93e61972928054a22e8a8cda025c2d872be",
+  "sha256_decompressed": "a881e53c9dd6f2ba52242bc9565746f2da98fd84f149b7b9af91234a0573ec00",
+  "source_url": "https://files.rcsb.org/download/7M8W.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:24:15 GMT",
+  "etag": "\"aa997483126ade1bf54e1c9807af824a-gz\"",
+  "obtained_utc": "2026-12-01T04:43:06Z"
+}

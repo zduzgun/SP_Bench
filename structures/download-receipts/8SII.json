@@ -1,0 +1,11 @@
+{
+  "id": "8SII",
+  "file": "mmcif/8SII.cif.gz",
+  "bytes": 48626,
+  "sha256_gzip": "c82adb7e2001c1af182f8e651642642cc9ab98bc40c26d909a235002468fe055",
+  "sha256_decompressed": "b36e1098c60b07838a4fb21718b3a234bbaabf6435a065f3cc1006ff2a2a8a3c",
+  "source_url": "https://files.rcsb.org/download/8SII.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:40:21 GMT",
+  "etag": "\"98eea7995c4b920eec866b55537e4e35-gz\"",
+  "obtained_utc": "2026-12-01T04:43:13Z"
+}

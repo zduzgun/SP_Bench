@@ -1,0 +1,11 @@
+{
+  "id": "1JWH",
+  "file": "mmcif/1JWH.cif.gz",
+  "bytes": 250215,
+  "sha256_gzip": "c5a45c0d2ec07fc4802b04e675c4cbbd7e12732de8b958afa142a55b2b673abd",
+  "sha256_decompressed": "27bb883e1847b3338d60ada0327e10c66c1d1e2afcdb06d3e1250a9da02a3818",
+  "source_url": "https://files.rcsb.org/download/1JWH.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:18:11 GMT",
+  "etag": "\"4685b9d5fe4d2b84e0af69e0f42fcc9c-gz\"",
+  "obtained_utc": "2026-12-01T04:41:51Z"
+}

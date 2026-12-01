@@ -1,0 +1,11 @@
+{
+  "id": "1OIZ",
+  "file": "mmcif/1OIZ.cif.gz",
+  "bytes": 129009,
+  "sha256_gzip": "574f19a053ff29e91114ca6969387f2a83ea6ad1f525d5819f6f35a0fbb67ad2",
+  "sha256_decompressed": "5fdd069dd148fcfeb5dc483036dbb60887d862495edc15f13f96e2f4ae806d0c",
+  "source_url": "https://files.rcsb.org/download/1OIZ.cif.gz",
+  "last_modified": "Sat, 27 Sep 2025 06:41:14 GMT",
+  "etag": "\"37328288ece7eaa4d909adc743e099a1-gz\"",
+  "obtained_utc": "2026-12-01T04:41:54Z"
+}

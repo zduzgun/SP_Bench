@@ -1,0 +1,11 @@
+{
+  "id": "6CID",
+  "file": "mmcif/6CID.cif.gz",
+  "bytes": 386310,
+  "sha256_gzip": "87ccebb03e9133085481a8b5cc3996583a3bdc1d35d95f02b55ba13180f364ea",
+  "sha256_decompressed": "793f84fd597cbb82d80cd329b48c801469f0372403ee771d53573b00438f968c",
+  "source_url": "https://files.rcsb.org/download/6CID.cif.gz",
+  "last_modified": "Sun, 16 Aug 2026 00:46:40 GMT",
+  "etag": "\"452dd4e68ef1dad6c95afbf8707b5169-gz\"",
+  "obtained_utc": "2026-12-01T04:42:49Z"
+}

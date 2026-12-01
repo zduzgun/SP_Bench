@@ -1,0 +1,11 @@
+{
+  "id": "4FKE",
+  "file": "mmcif/4FKE.cif.gz",
+  "bytes": 469183,
+  "sha256_gzip": "a86ef71b93d47e5ae11d4a19e3e95ac5427523e4c33361b9138bece664fd0761",
+  "sha256_decompressed": "a8793f8141715b23936490d56d667c5d9475446383ee3bbb7e51cf2653142438",
+  "source_url": "https://files.rcsb.org/download/4FKE.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:05:58 GMT",
+  "etag": "\"0dfca8609a9d3e4e0a44209de90ddad1-gz\"",
+  "obtained_utc": "2026-12-01T04:42:25Z"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "1UEC",
+  "file": "mmcif/1UEC.cif.gz",
+  "bytes": 52066,
+  "sha256_gzip": "3bfb005876c13b0b60c56662c5738dfcdc9df686671686be0327d8884ce8fcd2",
+  "sha256_decompressed": "e3fede677058d46e5ae3e437b0bfa8e6e45615dba039dc6f22b7cf87096bba95",
+  "source_url": "https://files.rcsb.org/download/1UEC.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:44:30 GMT",
+  "etag": "\"0f1b094e1b4b4a81e047df9a1c63227f-gz\"",
+  "obtained_utc": "2026-12-01T04:41:58Z"
+}

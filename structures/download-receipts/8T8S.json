@@ -1,0 +1,11 @@
+{
+  "id": "8T8S",
+  "file": "mmcif/8T8S.cif.gz",
+  "bytes": 287453,
+  "sha256_gzip": "592f2b4f1478b6ab1f25cbd5ec0c635a662c9fd965c8b5db2965965b070cde4c",
+  "sha256_decompressed": "ef56a452fbcfc43e5c3f677d5ed61f07ce56e68554746a75fc06bf23fa7872af",
+  "source_url": "https://files.rcsb.org/download/8T8S.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:41:49 GMT",
+  "etag": "\"d90297bd45b4cec7ea5a7291e51f83b6-gz\"",
+  "obtained_utc": "2026-12-01T04:43:14Z"
+}

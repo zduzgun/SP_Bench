@@ -1,0 +1,11 @@
+{
+  "id": "3PM0",
+  "file": "mmcif/3PM0.cif.gz",
+  "bytes": 110701,
+  "sha256_gzip": "957aa6ce3680057d8dba0c250bd3d404d5edae20d50f794faa6273f045ca6fbb",
+  "sha256_decompressed": "fe2bb1ad3dfaa45084f7ac170066ac3e3cb64a5904e65800c330feba81690f47",
+  "source_url": "https://files.rcsb.org/download/3PM0.cif.gz",
+  "last_modified": "Sun, 16 Aug 2026 00:48:38 GMT",
+  "etag": "\"122ef6aeb97ea4181d5cbad3161a2893-gz\"",
+  "obtained_utc": "2026-12-01T04:42:18Z"
+}

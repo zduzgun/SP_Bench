@@ -1,0 +1,11 @@
+{
+  "id": "3BU8",
+  "file": "mmcif/3BU8.cif.gz",
+  "bytes": 107101,
+  "sha256_gzip": "2eb21831f80a966e8dfaf1ce785b27a68577705fe7be82f3a420cb2a785b554f",
+  "sha256_decompressed": "24d5696ab4c5943b38d1ba0412682713cd5a27d8adb8d5c8ab31b8d80f3fac15",
+  "source_url": "https://files.rcsb.org/download/3BU8.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 16:54:32 GMT",
+  "etag": "\"7c5477eeb5dc9c1d2a028d147ea6ca11-gz\"",
+  "obtained_utc": "2026-12-01T04:42:10Z"
+}

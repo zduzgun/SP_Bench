@@ -1,0 +1,11 @@
+{
+  "id": "1JCN",
+  "file": "mmcif/1JCN.cif.gz",
+  "bytes": 172152,
+  "sha256_gzip": "5d23459c67390d0e1576f60ce2845743b43bbc8683f07223d8271c9cab36db97",
+  "sha256_decompressed": "75ca14cda2dc1e1f8ec3ad7f4b5e8a3d1bcd7ec144d07919633d4130c6bcbad3",
+  "source_url": "https://files.rcsb.org/download/1JCN.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:16:41 GMT",
+  "etag": "\"c38c508edda48fec1bc86772b511a0f2-gz\"",
+  "obtained_utc": "2026-12-01T04:41:51Z"
+}

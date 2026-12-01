@@ -1,0 +1,11 @@
+{
+  "id": "5G6V",
+  "file": "mmcif/5G6V.cif.gz",
+  "bytes": 142751,
+  "sha256_gzip": "903409c81751ab4e724cfc30faeb653b9c66658ff0a8ae09b770915b1010f8c6",
+  "sha256_decompressed": "79170a6a044bb301aeda591c4e8b594c3ee646650f46cc46c231001941403010",
+  "source_url": "https://files.rcsb.org/download/5G6V.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:07:54 GMT",
+  "etag": "\"84e351dee76368f30fd12615312571b3-gz\"",
+  "obtained_utc": "2026-12-01T04:42:38Z"
+}

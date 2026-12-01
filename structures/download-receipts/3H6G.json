@@ -1,0 +1,11 @@
+{
+  "id": "3H6G",
+  "file": "mmcif/3H6G.cif.gz",
+  "bytes": 171699,
+  "sha256_gzip": "a71f7cce9ea279b79d0addbb9d87881fa546a80f397d62b792d9e6fcd83f1461",
+  "sha256_decompressed": "ab28d1ce19bc464a551fa2d1f7ae2557d74221f24d3316bfcf602c6cc5076038",
+  "source_url": "https://files.rcsb.org/download/3H6G.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:10:47 GMT",
+  "etag": "\"bfba893cc1ac1181ff9933133de6b33a-gz\"",
+  "obtained_utc": "2026-12-01T04:42:13Z"
+}

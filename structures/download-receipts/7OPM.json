@@ -1,0 +1,11 @@
+{
+  "id": "7OPM",
+  "file": "mmcif/7OPM.cif.gz",
+  "bytes": 183434,
+  "sha256_gzip": "30eeb0a87e8c3ca660d2cd5a4af9b590077638d5fdbd0902ca6f6e85528da15f",
+  "sha256_decompressed": "ab750a6f789856fe7098f7ccc6ab7c5c8cebd7535912dde82dd9e1dc5fac28fb",
+  "source_url": "https://files.rcsb.org/download/7OPM.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:30:25 GMT",
+  "etag": "\"5528d8ca1715adef361f06d92bbf63bc-gz\"",
+  "obtained_utc": "2026-12-01T04:43:07Z"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "6KUW",
+  "file": "mmcif/6KUW.cif.gz",
+  "bytes": 402157,
+  "sha256_gzip": "fe85db98a32bdcdf294ac24c060f85359b54c2522eeb21c96632e27b66940f4d",
+  "sha256_decompressed": "44bea1a64f68bf1a0b025be41a3e45fc5ad02d08d80c81914e4cb1234838be0c",
+  "source_url": "https://files.rcsb.org/download/6KUW.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:20:49 GMT",
+  "etag": "\"942256bad6ad961a26b7f0c381e429df-gz\"",
+  "obtained_utc": "2026-12-01T04:42:54Z"
+}

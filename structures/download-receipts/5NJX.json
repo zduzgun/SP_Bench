@@ -1,0 +1,11 @@
+{
+  "id": "5NJX",
+  "file": "mmcif/5NJX.cif.gz",
+  "bytes": 190426,
+  "sha256_gzip": "5dd99582c7daf4408ad35f597abf095897e2a6c7ab985f7bd9085420cde39008",
+  "sha256_decompressed": "20739e41058eab1ce81402103f29a66dbdc5415bf410250dca78040a3c05768b",
+  "source_url": "https://files.rcsb.org/download/5NJX.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:27:29 GMT",
+  "etag": "\"5a13a8d5ca303a460468e04c39729ba4-gz\"",
+  "obtained_utc": "2026-12-01T04:42:43Z"
+}

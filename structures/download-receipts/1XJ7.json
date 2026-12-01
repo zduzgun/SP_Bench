@@ -1,0 +1,11 @@
+{
+  "id": "1XJ7",
+  "file": "mmcif/1XJ7.cif.gz",
+  "bytes": 72262,
+  "sha256_gzip": "4c1194504a4433f0e99c6a398bf88d6960d9840927e762e996cbe71facda09e8",
+  "sha256_decompressed": "35a03f9debe0bd9e3cc63edec1045ff94360381af028ddd2feb6ab90d54190fd",
+  "source_url": "https://files.rcsb.org/download/1XJ7.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:52:11 GMT",
+  "etag": "\"8f09635bd47c69105afe37bdeb6a3351-gz\"",
+  "obtained_utc": "2026-12-01T04:42:00Z"
+}

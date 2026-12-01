@@ -1,0 +1,11 @@
+{
+  "id": "4W9W",
+  "file": "mmcif/4W9W.cif.gz",
+  "bytes": 145624,
+  "sha256_gzip": "65523dc9f95da1eac3da3de54b7be335b487873a04f3b3e62357a022f30b38ab",
+  "sha256_decompressed": "909ad302c1376745ac01ba0321a2ecbed2a19e8ed5982e610eec0e840bde5504",
+  "source_url": "https://files.rcsb.org/download/4W9W.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:49:05 GMT",
+  "etag": "\"c07ad0981f426c4829e1f1b820bd5c09-gz\"",
+  "obtained_utc": "2026-12-01T04:42:33Z"
+}

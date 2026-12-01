@@ -1,0 +1,11 @@
+{
+  "id": "4Z9V",
+  "file": "mmcif/4Z9V.cif.gz",
+  "bytes": 189858,
+  "sha256_gzip": "da49e5edb89fc8c3afb6d82b9cc997f79750e3a30784a9eea3f0f45e88761bd9",
+  "sha256_decompressed": "2f1e1475e044400bedd95614182cb453c180bdbffe89cf9e493780d75daa815e",
+  "source_url": "https://files.rcsb.org/download/4Z9V.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:56:09 GMT",
+  "etag": "\"94c6e47fba4f58e4f04f15bbce6daa48-gz\"",
+  "obtained_utc": "2026-12-01T04:42:36Z"
+}

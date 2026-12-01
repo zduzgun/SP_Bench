@@ -1,0 +1,11 @@
+{
+  "id": "3F1P",
+  "file": "mmcif/3F1P.cif.gz",
+  "bytes": 164668,
+  "sha256_gzip": "44b5511783ded70a9117d4a6a800e050d3622258f666f71b7e7ad688b8db651b",
+  "sha256_decompressed": "87ccaf2049cc2bcc859bf78c363f2de421f0c0893f16a503ea51d3ef77ffb5fb",
+  "source_url": "https://files.rcsb.org/download/3F1P.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:04:20 GMT",
+  "etag": "\"f1c1db5d712de16421a0af85c7fd16e5-gz\"",
+  "obtained_utc": "2026-12-01T04:42:12Z"
+}

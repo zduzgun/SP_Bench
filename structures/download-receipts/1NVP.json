@@ -1,0 +1,11 @@
+{
+  "id": "1NVP",
+  "file": "mmcif/1NVP.cif.gz",
+  "bytes": 116576,
+  "sha256_gzip": "b5bffc570b856bf537437744951ec98da773697df49d8dd585f6353d158a5f33",
+  "sha256_decompressed": "36897feda5a82a2b3f7cade020f2804f2018fceb9bca8dc1a6daa9d10abfc0e9",
+  "source_url": "https://files.rcsb.org/download/1NVP.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:28:15 GMT",
+  "etag": "\"3c3a13d7f3812988a37af8811a643400-gz\"",
+  "obtained_utc": "2026-12-01T04:41:53Z"
+}

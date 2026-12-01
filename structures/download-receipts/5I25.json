@@ -1,0 +1,11 @@
+{
+  "id": "5I25",
+  "file": "mmcif/5I25.cif.gz",
+  "bytes": 137337,
+  "sha256_gzip": "85a5753061856dd2d4d3e3d5bb02069f128b5ef297ee7f8b1527501dab2d3ced",
+  "sha256_decompressed": "531e64915f1399cecad0b1cd9c001c9594d30139e3102c64c4f44ec8508d647d",
+  "source_url": "https://files.rcsb.org/download/5I25.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:13:23 GMT",
+  "etag": "\"b232404ebc56e9ed5f19ea3d5ebc1f08-gz\"",
+  "obtained_utc": "2026-12-01T04:42:39Z"
+}

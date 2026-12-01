@@ -1,0 +1,11 @@
+{
+  "id": "3GBA",
+  "file": "mmcif/3GBA.cif.gz",
+  "bytes": 477541,
+  "sha256_gzip": "deedd40d03d0acf02da286868c5b058e5c5f3933f649de42a6125507a92d81a0",
+  "sha256_decompressed": "2b247826e362d3e2379f477663af3009b1fef83443c5e4426b867d6bd9abeebc",
+  "source_url": "https://files.rcsb.org/download/3GBA.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:08:17 GMT",
+  "etag": "\"325cb5297601db7adab541af1b73a19d-gz\"",
+  "obtained_utc": "2026-12-01T04:42:13Z"
+}

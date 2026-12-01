@@ -1,0 +1,11 @@
+{
+  "id": "7M98",
+  "file": "mmcif/7M98.cif.gz",
+  "bytes": 86063,
+  "sha256_gzip": "4608ffc8dfe24196a37b3d8be48968cf82903dea0447bc194230b4214e49673f",
+  "sha256_decompressed": "5e9056b52695047a1f3feec3ff21a18c22cc3ca4256b3be51b969817fb05040c",
+  "source_url": "https://files.rcsb.org/download/7M98.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:24:19 GMT",
+  "etag": "\"fdc77ff55ce75014f87a2a77359878db-gz\"",
+  "obtained_utc": "2026-12-01T04:43:06Z"
+}

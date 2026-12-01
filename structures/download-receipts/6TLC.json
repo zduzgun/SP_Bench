@@ -1,0 +1,11 @@
+{
+  "id": "6TLC",
+  "file": "mmcif/6TLC.cif.gz",
+  "bytes": 267322,
+  "sha256_gzip": "892717d7581dcac909d49ce1cfc3c1a61f8e7c64650124de3a1ae50d8df38eca",
+  "sha256_decompressed": "b2f39111929b108b43a13f5b884dd17a3553cc3537a5e0c2128046d88f61ae27",
+  "source_url": "https://files.rcsb.org/download/6TLC.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:42:34 GMT",
+  "etag": "\"85f346c2f49054e31baf1921176f7f5e-gz\"",
+  "obtained_utc": "2026-12-01T04:43:00Z"
+}

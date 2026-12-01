@@ -1,0 +1,11 @@
+{
+  "id": "3Q95",
+  "file": "mmcif/3Q95.cif.gz",
+  "bytes": 227960,
+  "sha256_gzip": "1684287fd5c0e536d0cdf32d8c4ee758711a9c55c5c76130f43aa918485719ec",
+  "sha256_decompressed": "61eb293f92b7c2a1af6bdc37ab3e507f234ecf2cf6fe7fbf9c73fbffa6c9f20a",
+  "source_url": "https://files.rcsb.org/download/3Q95.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:34:37 GMT",
+  "etag": "\"0eacb7fe81b241fb5940792d9fd31e4d-gz\"",
+  "obtained_utc": "2026-12-01T04:42:19Z"
+}

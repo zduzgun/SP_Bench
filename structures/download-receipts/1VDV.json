@@ -1,0 +1,11 @@
+{
+  "id": "1VDV",
+  "file": "mmcif/1VDV.cif.gz",
+  "bytes": 590447,
+  "sha256_gzip": "5c71e957b201a6a80fddadfc532ec6f50de788322fa89a4d408b36b5fd120132",
+  "sha256_decompressed": "5e2107176d625507579d9fcd805d2b43b79a62e8683f739a9a8bc0ead4ff314f",
+  "source_url": "https://files.rcsb.org/download/1VDV.cif.gz",
+  "last_modified": "Sun, 16 Aug 2026 00:49:18 GMT",
+  "etag": "\"17be52d1d4fba05f4a89e41c8e32882e-gz\"",
+  "obtained_utc": "2026-12-01T04:41:59Z"
+}

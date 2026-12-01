@@ -1,0 +1,11 @@
+{
+  "id": "6SKS",
+  "file": "mmcif/6SKS.cif.gz",
+  "bytes": 128087,
+  "sha256_gzip": "df2b5dda4e08b0e0f7173ba4c716cdef6ecaeb7a2f0959b260d26ed8a1c2bc76",
+  "sha256_decompressed": "8a4a2245e2922cb2ca0f3da3fe34fa0d6b8b0513cf2bc9aa6b0c549167bb593d",
+  "source_url": "https://files.rcsb.org/download/6SKS.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:40:27 GMT",
+  "etag": "\"48c7667bc9b2382a63ab955a5871c52b-gz\"",
+  "obtained_utc": "2026-12-01T04:42:59Z"
+}

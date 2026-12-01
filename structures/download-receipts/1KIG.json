@@ -1,0 +1,11 @@
+{
+  "id": "1KIG",
+  "file": "mmcif/1KIG.cif.gz",
+  "bytes": 75707,
+  "sha256_gzip": "4c684b2717b7fb57b9d34d091c3184abbf176a4eb4c1fb2f3b9b85e0663c02a0",
+  "sha256_decompressed": "7f172e97583c6745f8909e7148e07f6b12dc756aa6f99f248fb6a2e6e082482f",
+  "source_url": "https://files.rcsb.org/download/1KIG.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:19:55 GMT",
+  "etag": "\"3cc0c231d9fccf77e4c8f730a5941bfa-gz\"",
+  "obtained_utc": "2026-12-01T04:41:51Z"
+}

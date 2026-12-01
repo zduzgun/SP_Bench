@@ -1,0 +1,11 @@
+{
+  "id": "2AN3",
+  "file": "mmcif/2AN3.cif.gz",
+  "bytes": 127117,
+  "sha256_gzip": "700194bfc643ed775c0bdedb32ae04694e480ae70e6992e928e43243eeaae71e",
+  "sha256_decompressed": "01debe117d0d3d3eaaffbe4000189003a4170beddb1756d6152618ae166781b0",
+  "source_url": "https://files.rcsb.org/download/2AN3.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 16:51:10 GMT",
+  "etag": "\"707cd33df6425e64f6d5dd4f0180dd46-gz\"",
+  "obtained_utc": "2026-12-01T04:42:01Z"
+}

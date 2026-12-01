@@ -1,0 +1,11 @@
+{
+  "id": "4Z3D",
+  "file": "mmcif/4Z3D.cif.gz",
+  "bytes": 249413,
+  "sha256_gzip": "e36831f3570e0f4c05cfddca6b6af30c5693b701d3bb407baecb7335032e5337",
+  "sha256_decompressed": "4a1d7860d72016db4dac973a7530d3d43514193fe0c777e3860bbaa6821ce0a8",
+  "source_url": "https://files.rcsb.org/download/4Z3D.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:55:44 GMT",
+  "etag": "\"e133313b4ca39cfa43c67e5a97b563df-gz\"",
+  "obtained_utc": "2026-12-01T04:42:36Z"
+}

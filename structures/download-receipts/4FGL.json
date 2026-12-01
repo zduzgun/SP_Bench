@@ -1,0 +1,11 @@
+{
+  "id": "4FGL",
+  "file": "mmcif/4FGL.cif.gz",
+  "bytes": 392738,
+  "sha256_gzip": "63fa3f41a63b58e2581bca17e1887e7152c85b22ba6ffc494b8cfdd065432ef3",
+  "sha256_decompressed": "1bec81dcd7247676250a6057e00bcbdd074d091d07ede327b5edc001ba5c9cff",
+  "source_url": "https://files.rcsb.org/download/4FGL.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:05:37 GMT",
+  "etag": "\"c6722eb8978188b45d825f15b375761e-gz\"",
+  "obtained_utc": "2026-12-01T04:42:24Z"
+}

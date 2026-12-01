@@ -1,0 +1,11 @@
+{
+  "id": "5T89",
+  "file": "mmcif/5T89.cif.gz",
+  "bytes": 298132,
+  "sha256_gzip": "f05f46bc806565b09f5f0a3a1b7b35ea95a73a494c1ae7229d784240a86a1a8b",
+  "sha256_decompressed": "ff9c676a7b9e81e0c79c7333b8f3f0087531f43b45d8888c9e5f46bcfff65fe5",
+  "source_url": "https://files.rcsb.org/download/5T89.cif.gz",
+  "last_modified": "Sat, 27 Sep 2025 06:42:19 GMT",
+  "etag": "\"807be72a487539ab3745a169c8d0754b-gz\"",
+  "obtained_utc": "2026-12-01T04:42:44Z"
+}

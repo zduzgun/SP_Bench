@@ -1,0 +1,11 @@
+{
+  "id": "3TOP",
+  "file": "mmcif/3TOP.cif.gz",
+  "bytes": 751121,
+  "sha256_gzip": "ee54fe624bb30bc9158c502b8e150860bf11cb37429740d11bc3d304a03be6f8",
+  "sha256_decompressed": "50dd13df1c9111d401580295fd7e9a4b100925994a6a9eea1ee0e3433320a00b",
+  "source_url": "https://files.rcsb.org/download/3TOP.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:42:45 GMT",
+  "etag": "\"4509f7b2ff7ad271e3166e35d421c6be-gz\"",
+  "obtained_utc": "2026-12-01T04:42:20Z"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "8JN8",
+  "file": "mmcif/8JN8.cif.gz",
+  "bytes": 118745,
+  "sha256_gzip": "accf54f5b71ed60eac0d372d3231a345ea77812c98579ce1efd5e00c996e6e07",
+  "sha256_decompressed": "01944597e019727d249f95dbceb5e98db8b0d4870dee523c9501a2a78d55f526",
+  "source_url": "https://files.rcsb.org/download/8JN8.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:17:33 GMT",
+  "etag": "\"8b776da2a28240b118b876486ca44cab-gz\"",
+  "obtained_utc": "2026-12-01T04:43:12Z"
+}

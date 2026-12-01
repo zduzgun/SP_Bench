@@ -1,0 +1,11 @@
+{
+  "id": "7W7O",
+  "file": "mmcif/7W7O.cif.gz",
+  "bytes": 170409,
+  "sha256_gzip": "6f6535a458a05eb245612a91e03c8310d1db07e9d74ef2d67db884e8a8d9bbb9",
+  "sha256_decompressed": "1d05f31f0401e6da2c62327dea58370ddb51a5c24229470272117b09da166f17",
+  "source_url": "https://files.rcsb.org/download/7W7O.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:48:57 GMT",
+  "etag": "\"a48bfa3c3da57db6a3f5ca334d1fb669-gz\"",
+  "obtained_utc": "2026-12-01T04:43:09Z"
+}

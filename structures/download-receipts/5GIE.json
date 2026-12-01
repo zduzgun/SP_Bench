@@ -1,0 +1,11 @@
+{
+  "id": "5GIE",
+  "file": "mmcif/5GIE.cif.gz",
+  "bytes": 217989,
+  "sha256_gzip": "21eaa6f21ca0799580e46cbf6acea519dda9d8a7bb581af11f0599cfaa2001b9",
+  "sha256_decompressed": "cfac48d982f401f9cdbb6245a611bae7651660926dc881d4a767b67dd848244a",
+  "source_url": "https://files.rcsb.org/download/5GIE.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:08:51 GMT",
+  "etag": "\"4e47550e30cf32feea167fb63c027e06-gz\"",
+  "obtained_utc": "2026-12-01T04:42:38Z"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "7A62",
+  "file": "mmcif/7A62.cif.gz",
+  "bytes": 387461,
+  "sha256_gzip": "27c2ec1bb7e50ab786e7c20a790051fd8230ff202a696ff7180978947f9c271a",
+  "sha256_decompressed": "c5c68aed7f6d40889ee2f3d08376575470c05a068e2019551357fb5a38a568c8",
+  "source_url": "https://files.rcsb.org/download/7A62.cif.gz",
+  "last_modified": "Sat, 29 Aug 2026 13:04:16 GMT",
+  "etag": "\"c243d8ac0faf2f3554a775a528cf8da3-gz\"",
+  "obtained_utc": "2026-12-01T04:43:02Z"
+}

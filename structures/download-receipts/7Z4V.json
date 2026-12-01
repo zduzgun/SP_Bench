@@ -1,0 +1,11 @@
+{
+  "id": "7Z4V",
+  "file": "mmcif/7Z4V.cif.gz",
+  "bytes": 80640,
+  "sha256_gzip": "993a889909d501799e39ce315665ec6102bcdf2d113474ef078638af67ec5023",
+  "sha256_decompressed": "b93e734c6a8a51f6375d06cfda3154579ba97cb1c475e79824c0e9ba09ffef2b",
+  "source_url": "https://files.rcsb.org/download/7Z4V.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:55:50 GMT",
+  "etag": "\"9045025ebfc94aa54c458d4ff3432590-gz\"",
+  "obtained_utc": "2026-12-01T04:43:10Z"
+}

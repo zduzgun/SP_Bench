@@ -1,0 +1,11 @@
+{
+  "id": "4JKJ",
+  "file": "mmcif/4JKJ.cif.gz",
+  "bytes": 193710,
+  "sha256_gzip": "f1812b24789278cb5274f437cedb247d99264b31b6c48c97b3ebcd04b2742784",
+  "sha256_decompressed": "f6deaa28a8bd7004edd09b31b6bb76df3a04c4cfc4ba06f1d67f802d97e6a12c",
+  "source_url": "https://files.rcsb.org/download/4JKJ.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:17:18 GMT",
+  "etag": "\"d195aa82209160817655c93e93a2b53b-gz\"",
+  "obtained_utc": "2026-12-01T04:42:27Z"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "6GL9",
+  "file": "mmcif/6GL9.cif.gz",
+  "bytes": 261282,
+  "sha256_gzip": "9f60f218cb617f3e071157491235d2ef0e0aead88b3ac73892cf6e17274bac1e",
+  "sha256_decompressed": "9ff384ac4b5383d66a3d58d791b61b84750f94bfdb1d1777a2b98401ffebba33",
+  "source_url": "https://files.rcsb.org/download/6GL9.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:09:06 GMT",
+  "etag": "\"aa73bd1cafbbc4ccb4220bc597984db5-gz\"",
+  "obtained_utc": "2026-12-01T04:42:53Z"
+}

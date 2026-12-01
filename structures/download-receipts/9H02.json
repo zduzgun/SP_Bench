@@ -1,0 +1,11 @@
+{
+  "id": "9H02",
+  "file": "mmcif/9H02.cif.gz",
+  "bytes": 192127,
+  "sha256_gzip": "a5e96cf23a14a4263cb72aa05b433128dfc91eaecf0f1a0e5750e57ed7507c82",
+  "sha256_decompressed": "ddb6ac3aa6069b3de9641afe53e30964bf1b04a433cd7378612d900db501bb5c",
+  "source_url": "https://files.rcsb.org/download/9H02.cif.gz",
+  "last_modified": "Sat, 06 Jun 2026 00:52:52 GMT",
+  "etag": "\"b218ffb130490e06941f8bb1234a2fd0-gz\"",
+  "obtained_utc": "2026-12-01T04:43:18Z"
+}

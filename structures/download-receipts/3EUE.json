@@ -1,0 +1,11 @@
+{
+  "id": "3EUE",
+  "file": "mmcif/3EUE.cif.gz",
+  "bytes": 75501,
+  "sha256_gzip": "6b079d156e0a6a9fca74d7b35c96d1457a063729b08f8f0eb2189d937b1fbc04",
+  "sha256_decompressed": "b3ec63b46ca62c3ec0e38e8f78d9c77d8abe60908088a36bbff5187988a68b79",
+  "source_url": "https://files.rcsb.org/download/3EUE.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:03:44 GMT",
+  "etag": "\"64e7e01a16e0a337ac04398731a13a7e-gz\"",
+  "obtained_utc": "2026-12-01T04:42:12Z"
+}

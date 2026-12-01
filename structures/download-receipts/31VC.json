@@ -1,0 +1,11 @@
+{
+  "id": "31VC",
+  "file": "mmcif/31VC.cif.gz",
+  "bytes": 161957,
+  "sha256_gzip": "d83bbb74667edd849cbfe81d1cd2a0fa2234aaaa8782f01aac8e09231a7d2090",
+  "sha256_decompressed": "9a1ec7cd69887eaebd4707eb8a137f2a363461e45bfec883e47012cbc0dda6c8",
+  "source_url": "https://files.rcsb.org/download/31VC.cif.gz",
+  "last_modified": "Sat, 21 Nov 2026 21:45:35 GMT",
+  "etag": "\"5aff09b8796a48bfa84e1b7ea018a835-gz\"",
+  "obtained_utc": "2026-12-01T04:42:09Z"
+}

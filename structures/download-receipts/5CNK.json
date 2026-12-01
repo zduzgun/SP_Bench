@@ -1,0 +1,11 @@
+{
+  "id": "5CNK",
+  "file": "mmcif/5CNK.cif.gz",
+  "bytes": 278703,
+  "sha256_gzip": "47c37053a5ed1f68eec01720d6054625c0a5f7ab16bd864581c2c70806de6477",
+  "sha256_decompressed": "8ece0a0fa940389982cc5bc035bca29db3e4987976bb022d519a002c11f26051",
+  "source_url": "https://files.rcsb.org/download/5CNK.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 16:57:11 GMT",
+  "etag": "\"4ecefff817f03cf39ab3f95809b0175e-gz\"",
+  "obtained_utc": "2026-12-01T04:42:37Z"
+}

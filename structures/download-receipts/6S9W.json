@@ -1,0 +1,11 @@
+{
+  "id": "6S9W",
+  "file": "mmcif/6S9W.cif.gz",
+  "bytes": 190846,
+  "sha256_gzip": "b05d937a228715582f2bfb4e969b14a52f0244f475edbc3785cb83906c12158a",
+  "sha256_decompressed": "4fb56abd97d30737f512607f371487742a700f9b5f40d67691bd42d46fbc9c22",
+  "source_url": "https://files.rcsb.org/download/6S9W.cif.gz",
+  "last_modified": "Sat, 27 Sep 2025 06:42:08 GMT",
+  "etag": "\"df29c22cd45ce14cc98d850f941e8556-gz\"",
+  "obtained_utc": "2026-12-01T04:42:59Z"
+}

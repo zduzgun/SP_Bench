@@ -1,0 +1,11 @@
+{
+  "id": "5KU6",
+  "file": "mmcif/5KU6.cif.gz",
+  "bytes": 479611,
+  "sha256_gzip": "dcb63b95eed96bbef60ed25c7ca5dab16d789b4fed3f49d727716a5765ec2576",
+  "sha256_decompressed": "5b6721396b7ed140458ffa9909bb77d797e1c76d9a8836bb714ee552ee350c16",
+  "source_url": "https://files.rcsb.org/download/5KU6.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:20:48 GMT",
+  "etag": "\"4d6f4e8521411051a217952f49687e2d-gz\"",
+  "obtained_utc": "2026-12-01T04:42:40Z"
+}

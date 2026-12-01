@@ -1,0 +1,11 @@
+{
+  "id": "3HQD",
+  "file": "mmcif/3HQD.cif.gz",
+  "bytes": 160197,
+  "sha256_gzip": "8c6d12cd36258bc87a8eeacf6caeaa9d25210260da1b51033b89ee044b437531",
+  "sha256_decompressed": "15b5c3069b8a37a80515e2b916706d4f33affcf2161464ce14baccd0236745dd",
+  "source_url": "https://files.rcsb.org/download/3HQD.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:12:24 GMT",
+  "etag": "\"c4022aa0974c67d1e8a2d7d541945906-gz\"",
+  "obtained_utc": "2026-12-01T04:42:13Z"
+}

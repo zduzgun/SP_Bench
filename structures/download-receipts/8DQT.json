@@ -1,0 +1,11 @@
+{
+  "id": "8DQT",
+  "file": "mmcif/8DQT.cif.gz",
+  "bytes": 98080,
+  "sha256_gzip": "958c52f9b99d48fb84fd9fd89b2aff6426ae9c1e5eb3c5ecdb38d57dc883e654",
+  "sha256_decompressed": "52e55d9aca88be612d8da77d614961e251dc881c58d3a212f6992b1394b46113",
+  "source_url": "https://files.rcsb.org/download/8DQT.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:00:28 GMT",
+  "etag": "\"f59c845d619e51b6838a1f9cc3c88ebd-gz\"",
+  "obtained_utc": "2026-12-01T04:43:11Z"
+}

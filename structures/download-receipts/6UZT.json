@@ -1,0 +1,11 @@
+{
+  "id": "6UZT",
+  "file": "mmcif/6UZT.cif.gz",
+  "bytes": 533025,
+  "sha256_gzip": "ccf3d5fd4dc784dc304f0f89907ed0005aa18e6dc11e570ae6e072c9687b952f",
+  "sha256_decompressed": "33cdc6be47c2f5ff9543a62bf43b91c1fb38435855fa64c5e0de60e7cd1f1d5f",
+  "source_url": "https://files.rcsb.org/download/6UZT.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:45:57 GMT",
+  "etag": "\"2461568e986b408a4d6d661098240a3d-gz\"",
+  "obtained_utc": "2026-12-01T04:43:01Z"
+}

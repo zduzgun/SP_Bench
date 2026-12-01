@@ -1,0 +1,11 @@
+{
+  "id": "1FA9",
+  "file": "mmcif/1FA9.cif.gz",
+  "bytes": 192340,
+  "sha256_gzip": "75426aa1cceebe99e5922339d49951932d60649f7d60a99f2d1b4270aee5e7e4",
+  "sha256_decompressed": "cf644c3505e4b5516cc1cff560d934e2442a93b06e7e2d0bb22abdf00bf3fdb2",
+  "source_url": "https://files.rcsb.org/download/1FA9.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:05:05 GMT",
+  "etag": "\"dd7f8ccf54cd9555fdda13714e7ac585-gz\"",
+  "obtained_utc": "2026-12-01T04:41:48Z"
+}

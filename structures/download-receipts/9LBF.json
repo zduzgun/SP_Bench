@@ -1,0 +1,11 @@
+{
+  "id": "9LBF",
+  "file": "mmcif/9LBF.cif.gz",
+  "bytes": 161180,
+  "sha256_gzip": "a4e0f3824bc5b14d526266088634367dba97b374acea03d3af3e55d3c9b6831a",
+  "sha256_decompressed": "830cf55d7ed3fb3b4ea4f7898103dcf4fd9e23bdb0beb0b8fe63567b22aa577c",
+  "source_url": "https://files.rcsb.org/download/9LBF.cif.gz",
+  "last_modified": "Sat, 25 Oct 2025 22:46:41 GMT",
+  "etag": "\"833b3c7cf25b0a308f2104261c9bda49-gz\"",
+  "obtained_utc": "2026-12-01T04:43:18Z"
+}

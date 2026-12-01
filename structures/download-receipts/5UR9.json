@@ -1,0 +1,11 @@
+{
+  "id": "5UR9",
+  "file": "mmcif/5UR9.cif.gz",
+  "bytes": 302792,
+  "sha256_gzip": "96a1c5d82a08b49f105c3d917657994fec18edf71fe473001ec86ec22c738e92",
+  "sha256_decompressed": "0c9638968f46e2444c774bde4c303a2ae3411a18256ae9ff291eeac9d60728ab",
+  "source_url": "https://files.rcsb.org/download/5UR9.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:45:22 GMT",
+  "etag": "\"fbe18bb7c6be3932b0624b8a5a86143d-gz\"",
+  "obtained_utc": "2026-12-01T04:42:46Z"
+}

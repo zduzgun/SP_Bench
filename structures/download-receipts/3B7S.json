@@ -1,0 +1,11 @@
+{
+  "id": "3B7S",
+  "file": "mmcif/3B7S.cif.gz",
+  "bytes": 290139,
+  "sha256_gzip": "51b04da99d70c7c005e20a3fb04798abe61d26bc002cb3f2198ec8afabd8c8ca",
+  "sha256_decompressed": "f775f4bee00f1edca795ab864102153fca92608acbc2d4fdad20a3337348af73",
+  "source_url": "https://files.rcsb.org/download/3B7S.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 16:52:48 GMT",
+  "etag": "\"96d8c22d10a36a063b7f0fb379bb8996-gz\"",
+  "obtained_utc": "2026-12-01T04:42:10Z"
+}

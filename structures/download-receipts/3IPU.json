@@ -1,0 +1,11 @@
+{
+  "id": "3IPU",
+  "file": "mmcif/3IPU.cif.gz",
+  "bytes": 120447,
+  "sha256_gzip": "c7cd5657bdbd26c5f1f7e8d360caa795dbf8a10b4fa8fa0b4e02a9ac0d99d1b4",
+  "sha256_decompressed": "e72f3f32f1119ca1ff4510a7abb05aa2079c3518862c6b24ad021d792daa2c59",
+  "source_url": "https://files.rcsb.org/download/3IPU.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:15:03 GMT",
+  "etag": "\"251ff55c26761d8093e4b32765ce9314-gz\"",
+  "obtained_utc": "2026-12-01T04:42:14Z"
+}

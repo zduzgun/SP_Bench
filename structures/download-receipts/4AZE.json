@@ -1,0 +1,11 @@
+{
+  "id": "4AZE",
+  "file": "mmcif/4AZE.cif.gz",
+  "bytes": 458111,
+  "sha256_gzip": "5d13610428a5dfae3fab0640c0687203469dd0e8b7c29740ac6864c00e3ac098",
+  "sha256_decompressed": "59f0da2eed210b06782e21551e475ec518110efdd4381009caec8ee34086bd3a",
+  "source_url": "https://files.rcsb.org/download/4AZE.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 16:52:08 GMT",
+  "etag": "\"923e781f89dde0d6f07edf456e916f00-gz\"",
+  "obtained_utc": "2026-12-01T04:42:23Z"
+}

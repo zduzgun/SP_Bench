@@ -1,0 +1,11 @@
+{
+  "id": "6Z55",
+  "file": "mmcif/6Z55.cif.gz",
+  "bytes": 344165,
+  "sha256_gzip": "80026806b4662454c6722a4d5c142841a3a9910327968a8e2eaaeb3fa8077006",
+  "sha256_decompressed": "73c16be3253e9938ee96e170fabafe0de8f53121e2072c65cc8db522b52f9d40",
+  "source_url": "https://files.rcsb.org/download/6Z55.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:55:53 GMT",
+  "etag": "\"54105ee75bd95f8d8151ce22048bccc3-gz\"",
+  "obtained_utc": "2026-12-01T04:43:02Z"
+}

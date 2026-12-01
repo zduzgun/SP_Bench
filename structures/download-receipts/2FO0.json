@@ -1,0 +1,11 @@
+{
+  "id": "2FO0",
+  "file": "mmcif/2FO0.cif.gz",
+  "bytes": 117352,
+  "sha256_gzip": "a1c20971951373d3026dd93c75cd3c6c7a81f0440d9a224c7fe469661d1e7be7",
+  "sha256_decompressed": "72b39f4107bcdda21cf8837f500395b18a2fbfe775dc0b4cb867b1f30d7c9bf4",
+  "source_url": "https://files.rcsb.org/download/2FO0.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:06:19 GMT",
+  "etag": "\"8bb6b5ff5a76044162d175c9608c8249-gz\"",
+  "obtained_utc": "2026-12-01T04:42:03Z"
+}

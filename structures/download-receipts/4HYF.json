@@ -1,0 +1,11 @@
+{
+  "id": "4HYF",
+  "file": "mmcif/4HYF.cif.gz",
+  "bytes": 292772,
+  "sha256_gzip": "2e87c6646099b0247130331f24441ed84cd8ee3eab729b71c179043f6356bbe2",
+  "sha256_decompressed": "4ad49521a9f02ecdd80af8540bb0c685387e951c9005de4749d501c7f12b0325",
+  "source_url": "https://files.rcsb.org/download/4HYF.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:13:04 GMT",
+  "etag": "\"fe9ec813cc117e534fbedaf1cb691f37-gz\"",
+  "obtained_utc": "2026-12-01T04:42:27Z"
+}

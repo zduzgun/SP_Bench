@@ -1,0 +1,11 @@
+{
+  "id": "2ZOQ",
+  "file": "mmcif/2ZOQ.cif.gz",
+  "bytes": 168243,
+  "sha256_gzip": "8ccacbf97ce9637445b9a42547951d67683f3113ac40f952ce427f75e37c42cc",
+  "sha256_decompressed": "38277d8e62f4d27a346bc7926a4b6e5f99690c07d50bd02ac569fd4535887f8f",
+  "source_url": "https://files.rcsb.org/download/2ZOQ.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:57:09 GMT",
+  "etag": "\"f9d9ec234daec9edf65210ac77d610f1-gz\"",
+  "obtained_utc": "2026-12-01T04:42:09Z"
+}

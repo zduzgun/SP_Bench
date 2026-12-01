@@ -1,0 +1,11 @@
+{
+  "id": "5W60",
+  "file": "mmcif/5W60.cif.gz",
+  "bytes": 88366,
+  "sha256_gzip": "828dfc72b9513b35e7f10bcfcdf4881308fc15ccdfa9950d0bda250454c6547c",
+  "sha256_decompressed": "d20e4796989526ef574f9e6e4b1413875039b6ea7ce8e92fddca85c3277f463b",
+  "source_url": "https://files.rcsb.org/download/5W60.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:48:52 GMT",
+  "etag": "\"5860efe864b08885cc5d67f5829988de-gz\"",
+  "obtained_utc": "2026-12-01T04:42:46Z"
+}

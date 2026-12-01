@@ -1,0 +1,11 @@
+{
+  "id": "1L8B",
+  "file": "mmcif/1L8B.cif.gz",
+  "bytes": 94163,
+  "sha256_gzip": "827440da7b42126e8a8b53a615bbf5abb0cb0e24e7b059b068f5d9f06d53c751",
+  "sha256_decompressed": "a2159156e5606eac208fdb67cf0b0915415e5f993c6e6cdb1407de1ae1857c61",
+  "source_url": "https://files.rcsb.org/download/1L8B.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:21:45 GMT",
+  "etag": "\"78e2a668e8f138024c8dd4bfb4d8c414-gz\"",
+  "obtained_utc": "2026-12-01T04:41:52Z"
+}

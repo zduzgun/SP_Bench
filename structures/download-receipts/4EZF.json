@@ -1,0 +1,11 @@
+{
+  "id": "4EZF",
+  "file": "mmcif/4EZF.cif.gz",
+  "bytes": 79977,
+  "sha256_gzip": "4e6f367883f0953a6fca7ab207d3bbc5f5ef519461abf790b30c16c9156484c8",
+  "sha256_decompressed": "8d74153cfdd58a4ef9104ccb37a2d3eb59be31f093bfe6934495d190edd57602",
+  "source_url": "https://files.rcsb.org/download/4EZF.cif.gz",
+  "last_modified": "Sun, 16 Aug 2026 00:46:59 GMT",
+  "etag": "\"513916e4b429928a93a2db082b24bfb1-gz\"",
+  "obtained_utc": "2026-12-01T04:42:24Z"
+}

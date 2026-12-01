@@ -1,0 +1,11 @@
+{
+  "id": "1FO2",
+  "file": "mmcif/1FO2.cif.gz",
+  "bytes": 117979,
+  "sha256_gzip": "ef2360137043a315bf924f12586b10f787cefbc54f7b50e5ad239346f7d045f7",
+  "sha256_decompressed": "d698a0f4bc5e1fa8e67022abbbc86e0cc9d44a0346314ae1b4cb89d478eb1d50",
+  "source_url": "https://files.rcsb.org/download/1FO2.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:06:18 GMT",
+  "etag": "\"d44c49242ffd503b9508eb00a0422ad2-gz\"",
+  "obtained_utc": "2026-12-01T04:41:48Z"
+}

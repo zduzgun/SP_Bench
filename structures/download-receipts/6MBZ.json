@@ -1,0 +1,11 @@
+{
+  "id": "6MBZ",
+  "file": "mmcif/6MBZ.cif.gz",
+  "bytes": 422358,
+  "sha256_gzip": "6c484fef0cf7dcf2b7d945aa78b2f69fcb6a7c46668c5ba849cbf6864f2a655c",
+  "sha256_decompressed": "19a22fd81c4e390ec35dc60d13d665b6e46bb348cb11e79dd6d4811bfa62f029",
+  "source_url": "https://files.rcsb.org/download/6MBZ.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:24:26 GMT",
+  "etag": "\"efcf1702eebee932d4baf663602f6621-gz\"",
+  "obtained_utc": "2026-12-01T04:42:55Z"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "7OOX",
+  "file": "mmcif/7OOX.cif.gz",
+  "bytes": 142326,
+  "sha256_gzip": "b585c603ca1f81fd1dc85b575c885b306a430d91809645ebbe32f66f6551c99a",
+  "sha256_decompressed": "711348b0fa6ca0482cbaebbf4abd5513513d67d4d36d8ebcb097816c191c4076",
+  "source_url": "https://files.rcsb.org/download/7OOX.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:30:20 GMT",
+  "etag": "\"b2964beb5845f141377c69e5e91b351e-gz\"",
+  "obtained_utc": "2026-12-01T04:43:06Z"
+}

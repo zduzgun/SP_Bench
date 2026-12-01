@@ -1,0 +1,11 @@
+{
+  "id": "6W25",
+  "file": "mmcif/6W25.cif.gz",
+  "bytes": 212263,
+  "sha256_gzip": "af6a2871987a0beb59601b6865cef9185e559b79d777b0bd1be622310bc21a12",
+  "sha256_decompressed": "1330043a97a7bff01d2b19cd730086c6139bee8a5f7be26b15cd4864892835b9",
+  "source_url": "https://files.rcsb.org/download/6W25.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:48:35 GMT",
+  "etag": "\"001f72548d37d14cdbc9df6a017475cb-gz\"",
+  "obtained_utc": "2026-12-01T04:43:01Z"
+}

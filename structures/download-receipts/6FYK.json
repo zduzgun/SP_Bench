@@ -1,0 +1,11 @@
+{
+  "id": "6FYK",
+  "file": "mmcif/6FYK.cif.gz",
+  "bytes": 240122,
+  "sha256_gzip": "bebf409c9257a4e0aa8456d8c3ba76add375387afc1feeb8f47236154ba817cb",
+  "sha256_decompressed": "0f20537ca59621a738fce7cf1da56dec15851f4e9ec968b5200736a3f83d2bb4",
+  "source_url": "https://files.rcsb.org/download/6FYK.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:07:14 GMT",
+  "etag": "\"a9466d8bb5fbfd2fcee70b4cb283079b-gz\"",
+  "obtained_utc": "2026-12-01T04:42:52Z"
+}

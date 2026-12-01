@@ -1,0 +1,11 @@
+{
+  "id": "7F83",
+  "file": "mmcif/7F83.cif.gz",
+  "bytes": 172938,
+  "sha256_gzip": "498307e3bd169b844da74651bc8b34cac856645bb21e3fc4f34a5aaeacc22541",
+  "sha256_decompressed": "39a6d490c1a46db34fda84189df4c020dd6f42180fccda8f7edea0066b9112c3",
+  "source_url": "https://files.rcsb.org/download/7F83.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:04:58 GMT",
+  "etag": "\"b995812678d3aa3762f3c59b61499c82-gz\"",
+  "obtained_utc": "2026-12-01T04:43:04Z"
+}

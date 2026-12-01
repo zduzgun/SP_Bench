@@ -1,0 +1,11 @@
+{
+  "id": "1XDK",
+  "file": "mmcif/1XDK.cif.gz",
+  "bytes": 208083,
+  "sha256_gzip": "ddc5007641c61673a45ebc7877d7c53304ca2a4f9d38a947483edcbd7f8d0fbe",
+  "sha256_decompressed": "762dd2ad1a18f5448d14c47ad717970dddcecc0c606aee2717e5dd552262ab6b",
+  "source_url": "https://files.rcsb.org/download/1XDK.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:51:48 GMT",
+  "etag": "\"f1a8169a2223ecb9570323c5b8e08824-gz\"",
+  "obtained_utc": "2026-12-01T04:41:59Z"
+}

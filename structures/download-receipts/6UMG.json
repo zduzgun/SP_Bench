@@ -1,0 +1,11 @@
+{
+  "id": "6UMG",
+  "file": "mmcif/6UMG.cif.gz",
+  "bytes": 257436,
+  "sha256_gzip": "75e30edfac2363cb4ebe954317cfbc2380f5f6ff89e4627f8463f1124fc60a2e",
+  "sha256_decompressed": "9a2bc4fa63881a06aa98745ec360a314a3250b9351ff0dfb31bf6df87548c064",
+  "source_url": "https://files.rcsb.org/download/6UMG.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:45:03 GMT",
+  "etag": "\"9f08106eaf20ea0d2df8edce388dfd07-gz\"",
+  "obtained_utc": "2026-12-01T04:43:01Z"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "3E00",
+  "file": "mmcif/3E00.cif.gz",
+  "bytes": 170435,
+  "sha256_gzip": "582c4acc543a4cb215904a6b19d5fb98467546b821a2c5454ab77b3145716f17",
+  "sha256_decompressed": "3273bc47f216467e71f5249601cd2a4801250a963a97f08d1940e7f593085130",
+  "source_url": "https://files.rcsb.org/download/3E00.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:01:13 GMT",
+  "etag": "\"9715cab6c7b52f09c7f772ed31d4e39a-gz\"",
+  "obtained_utc": "2026-12-01T04:42:11Z"
+}

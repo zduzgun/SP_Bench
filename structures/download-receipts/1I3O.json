@@ -1,0 +1,11 @@
+{
+  "id": "1I3O",
+  "file": "mmcif/1I3O.cif.gz",
+  "bytes": 154325,
+  "sha256_gzip": "96e57fa6368e4c358f86de98f359c8b531882feb42176333414a870ad64105f0",
+  "sha256_decompressed": "f7f37800412634fe2db30ac4ef4f1c9fe282d2fe0399c628cb407273de73c27d",
+  "source_url": "https://files.rcsb.org/download/1I3O.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:13:26 GMT",
+  "etag": "\"3409be2bf438fccbfa768af51e049b34-gz\"",
+  "obtained_utc": "2026-12-01T04:41:49Z"
+}

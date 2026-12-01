@@ -1,0 +1,11 @@
+{
+  "id": "4FR8",
+  "file": "mmcif/4FR8.cif.gz",
+  "bytes": 839685,
+  "sha256_gzip": "f08896c4441bcc004eee55111fc729aaa1d0370ef1b2570759422636e49ce70c",
+  "sha256_decompressed": "deaac5e5232dab7084004f439ee8b86edeca5d866379c0b1c2c918f2958468fa",
+  "source_url": "https://files.rcsb.org/download/4FR8.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:06:36 GMT",
+  "etag": "\"0163c4ec259ee8b5f82c88eb97b1a10b-gz\"",
+  "obtained_utc": "2026-12-01T04:42:25Z"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "4PE5",
+  "file": "mmcif/4PE5.cif.gz",
+  "bytes": 581062,
+  "sha256_gzip": "10fc359f73c61995e169c2251adb80d9a737b0d4f1bf305d8ce41992510aef8c",
+  "sha256_decompressed": "9c1edb504860d6282888c7d8b717237805913a531468b7eed2bbce2c37d6d8d6",
+  "source_url": "https://files.rcsb.org/download/4PE5.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:32:16 GMT",
+  "etag": "\"4b8e5a7294bca6ad8fcf7c635e15c0a4-gz\"",
+  "obtained_utc": "2026-12-01T04:42:31Z"
+}

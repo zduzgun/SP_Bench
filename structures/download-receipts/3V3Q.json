@@ -1,0 +1,11 @@
+{
+  "id": "3V3Q",
+  "file": "mmcif/3V3Q.cif.gz",
+  "bytes": 121921,
+  "sha256_gzip": "913d698548d2a10fe18860d4766f286583547147808d0947c82ce3c52fa4f3f9",
+  "sha256_decompressed": "adbf986add950faef3ec8775bf4acff19665d49584980fb1ef83508870bf9cb0",
+  "source_url": "https://files.rcsb.org/download/3V3Q.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:46:13 GMT",
+  "etag": "\"ef797062ca0d18f603b867327a0cb212-gz\"",
+  "obtained_utc": "2026-12-01T04:42:21Z"
+}

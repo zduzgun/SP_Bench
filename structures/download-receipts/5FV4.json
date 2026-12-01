@@ -1,0 +1,11 @@
+{
+  "id": "5FV4",
+  "file": "mmcif/5FV4.cif.gz",
+  "bytes": 1253766,
+  "sha256_gzip": "346a1ead2251e92d49293ca542c4ee0b434e02900ddb85323de23cc4306be8e8",
+  "sha256_decompressed": "9f076cdd319674835e1ac592d486dca061cf57a614408c55c9dbe9e13c1108d0",
+  "source_url": "https://files.rcsb.org/download/5FV4.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:06:57 GMT",
+  "etag": "\"3fced2f792584f31cb6bd67d608cab80-gz\"",
+  "obtained_utc": "2026-12-01T04:42:39Z"
+}

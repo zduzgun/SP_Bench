@@ -1,0 +1,11 @@
+{
+  "id": "8XGV",
+  "file": "mmcif/8XGV.cif.gz",
+  "bytes": 181888,
+  "sha256_gzip": "beda406594c1154759d1bd3d77f49b2330e6422cdfbf2ec24a94560fcb3fecff",
+  "sha256_decompressed": "d10d3d262a8e17533088af14c7227eccad679fea23968ef3e91d5220a1ed9b2d",
+  "source_url": "https://files.rcsb.org/download/8XGV.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:52:03 GMT",
+  "etag": "\"9857f1c96dd28f1bae458e9cd5902a5e-gz\"",
+  "obtained_utc": "2026-12-01T04:43:14Z"
+}

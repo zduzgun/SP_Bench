@@ -1,0 +1,11 @@
+{
+  "id": "5LWE",
+  "file": "mmcif/5LWE.cif.gz",
+  "bytes": 258511,
+  "sha256_gzip": "a5d57c971769b62bd64e43674cca8781b01708d32fb6332668261d17e49b8784",
+  "sha256_decompressed": "c4d7c7ae2055d2152c82f04405ffcf3e27b6c565a9d3bf1cd18b4140f6712d8d",
+  "source_url": "https://files.rcsb.org/download/5LWE.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:23:25 GMT",
+  "etag": "\"0ebc63cc32b1cefa560ad002720acf23-gz\"",
+  "obtained_utc": "2026-12-01T04:42:41Z"
+}

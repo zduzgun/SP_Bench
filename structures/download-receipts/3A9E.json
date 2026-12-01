@@ -1,0 +1,11 @@
+{
+  "id": "3A9E",
+  "file": "mmcif/3A9E.cif.gz",
+  "bytes": 215561,
+  "sha256_gzip": "147b052d3c93d4c25c7c116c7113e7cf304000e2de9014f5b3b289671989b54a",
+  "sha256_decompressed": "1219a0d36508168590b4f8a605ead7faeead8261b84b745bc072d64184711a67",
+  "source_url": "https://files.rcsb.org/download/3A9E.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 16:50:13 GMT",
+  "etag": "\"691fae67a9bd2e314636703471e0f2fe-gz\"",
+  "obtained_utc": "2026-12-01T04:42:10Z"
+}

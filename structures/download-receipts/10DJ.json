@@ -1,0 +1,11 @@
+{
+  "id": "10DJ",
+  "file": "mmcif/10DJ.cif.gz",
+  "bytes": 344437,
+  "sha256_gzip": "362cebc95616daba26dfa7a306574832a18b05de873de2b66ddbd9115a030cd8",
+  "sha256_decompressed": "a09475ccc57139c3a02e7464b332fb547eaa6dec7e1507953d992fa241862275",
+  "source_url": "https://files.rcsb.org/download/10DJ.cif.gz",
+  "last_modified": "Fri, 27 Mar 2026 21:14:34 GMT",
+  "etag": "\"946edd3b18a4e4550ba53fb76df03190-gz\"",
+  "obtained_utc": "2026-12-01T04:41:44Z"
+}

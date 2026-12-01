@@ -1,0 +1,11 @@
+{
+  "id": "2BGR",
+  "file": "mmcif/2BGR.cif.gz",
+  "bytes": 360943,
+  "sha256_gzip": "f9ac0ebfa11e94cd6ddcd3c886fdaaabca4ec289fe4dd0fe92032f676f364d41",
+  "sha256_decompressed": "01587795b718ff9eb52519c26810b8d84b8e6ddfb35cc00391eeb4106e12d6b2",
+  "source_url": "https://files.rcsb.org/download/2BGR.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 16:53:27 GMT",
+  "etag": "\"72b8babfb74410fab3b907f3c29a304f-gz\"",
+  "obtained_utc": "2026-12-01T04:42:01Z"
+}

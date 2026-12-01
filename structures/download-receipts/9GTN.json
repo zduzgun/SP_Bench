@@ -1,0 +1,11 @@
+{
+  "id": "9GTN",
+  "file": "mmcif/9GTN.cif.gz",
+  "bytes": 222394,
+  "sha256_gzip": "5ebd2a391836bd0fbd97343e6de745ca7a38bb074a2be3d70bda4dcadb61b653",
+  "sha256_decompressed": "7f242bd859eb4c5cefc495b08ca034dc1220daa5fee9c376311a48ce6c7afc70",
+  "source_url": "https://files.rcsb.org/download/9GTN.cif.gz",
+  "last_modified": "Sat, 11 Oct 2025 05:58:50 GMT",
+  "etag": "\"9a0a0d0b736d2ad2502818b64c17c6af-gz\"",
+  "obtained_utc": "2026-12-01T04:43:18Z"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "4IXP",
+  "file": "mmcif/4IXP.cif.gz",
+  "bytes": 152929,
+  "sha256_gzip": "81de7d2afb66b7f2e965f2d3afcd7b6324535644b3b32915688913f182b42c90",
+  "sha256_decompressed": "451d3e2774597a666dba660c1aada0cb3a62e6c9aa559c9ced3e4b33e3f9c4d9",
+  "source_url": "https://files.rcsb.org/download/4IXP.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:15:39 GMT",
+  "etag": "\"1dddd7b765beb8963f023db8b232d6b8-gz\"",
+  "obtained_utc": "2026-12-01T04:42:27Z"
+}

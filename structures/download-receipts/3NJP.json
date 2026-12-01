@@ -1,0 +1,11 @@
+{
+  "id": "3NJP",
+  "file": "mmcif/3NJP.cif.gz",
+  "bytes": 549634,
+  "sha256_gzip": "88d104a3874cf44482aa969f96588651d92f5b6a308f527d7985d4f1f67d8d74",
+  "sha256_decompressed": "c25bb67b0a6091f2dd267e2147f02a1ff1ee26a775c16a8197232226a76eb351",
+  "source_url": "https://files.rcsb.org/download/3NJP.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:27:28 GMT",
+  "etag": "\"cd8d15ac4e6908f70573c5a4cc739750-gz\"",
+  "obtained_utc": "2026-12-01T04:42:18Z"
+}

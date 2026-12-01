@@ -1,0 +1,11 @@
+{
+  "id": "5Y7Z",
+  "file": "mmcif/5Y7Z.cif.gz",
+  "bytes": 188774,
+  "sha256_gzip": "dcaf97bcd8a38387b1596d50f576e4e5d6ea0684a463bfe433a4f842affa6b47",
+  "sha256_decompressed": "8f35c0f63c023b82530465073fd3c209d8713a2b8f300408ecbd06928de45f7a",
+  "source_url": "https://files.rcsb.org/download/5Y7Z.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:53:44 GMT",
+  "etag": "\"633bdca399fec0c1231fbbf87b95285c-gz\"",
+  "obtained_utc": "2026-12-01T04:42:48Z"
+}

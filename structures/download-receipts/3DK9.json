@@ -1,0 +1,11 @@
+{
+  "id": "3DK9",
+  "file": "mmcif/3DK9.cif.gz",
+  "bytes": 248950,
+  "sha256_gzip": "ee4d8d97c093f3bdb99daaf576e991f1b548705a7ba7e4a69e01f36f346af6b1",
+  "sha256_decompressed": "aefaf80a09b3ecddb9e2eccaa26409a64481c2fa1a2377d41abff8278b6a3cad",
+  "source_url": "https://files.rcsb.org/download/3DK9.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 16:59:56 GMT",
+  "etag": "\"a3dc2bd51861cc60405daa368d5fb970-gz\"",
+  "obtained_utc": "2026-12-01T04:42:11Z"
+}

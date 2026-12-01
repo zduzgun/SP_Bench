@@ -1,0 +1,11 @@
+{
+  "id": "7QUF",
+  "file": "mmcif/7QUF.cif.gz",
+  "bytes": 254175,
+  "sha256_gzip": "7ebd47a7f3b8af1aeb50b006e67db7ed170528064b41211b50cbd3ec0678454e",
+  "sha256_decompressed": "5710f6f00cf9b7050e90c8693a22ea5b3445225ece19f54aa05f518ff8df50bd",
+  "source_url": "https://files.rcsb.org/download/7QUF.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:36:15 GMT",
+  "etag": "\"b21575762a9e7dbc71a404df69f776fa-gz\"",
+  "obtained_utc": "2026-12-01T04:43:08Z"
+}

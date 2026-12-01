@@ -1,0 +1,11 @@
+{
+  "id": "6FPJ",
+  "file": "mmcif/6FPJ.cif.gz",
+  "bytes": 482881,
+  "sha256_gzip": "f51f30b1084c440a42bd6f5c53ce7d48c5965ee19f2f3fc4bc204424d1798327",
+  "sha256_decompressed": "8891713d016d40e88f4e2c8bd2d3156d0f4892e607c1b2bdba915e40daba8748",
+  "source_url": "https://files.rcsb.org/download/6FPJ.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:06:27 GMT",
+  "etag": "\"d3adfad984ebf0035bac13dffd4d596d-gz\"",
+  "obtained_utc": "2026-12-01T04:42:52Z"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "3GPB",
+  "file": "mmcif/3GPB.cif.gz",
+  "bytes": 202093,
+  "sha256_gzip": "35710b9f4fac392f26c2b805aa1ce0cb6918276eaa6cfe24c9ffcaee41819ce1",
+  "sha256_decompressed": "3ac8822a75a3df276d2d181964763781a2b0e97b7630dccc01a1e3aa0847a0e7",
+  "source_url": "https://files.rcsb.org/download/3GPB.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:09:25 GMT",
+  "etag": "\"cb81f6ccf2e47341d3689615ad98d535-gz\"",
+  "obtained_utc": "2026-12-01T04:42:13Z"
+}

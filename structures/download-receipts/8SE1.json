@@ -1,0 +1,11 @@
+{
+  "id": "8SE1",
+  "file": "mmcif/8SE1.cif.gz",
+  "bytes": 538156,
+  "sha256_gzip": "a2a0615bfb79d2586b78c922750c20cb30aecd2abacee1cfb678deb1dbfd6feb",
+  "sha256_decompressed": "1134d0a5d231ab881b610a625088b3ba2dcd653ded2222c820d3027848afea49",
+  "source_url": "https://files.rcsb.org/download/8SE1.cif.gz",
+  "last_modified": "Sat, 04 Jul 2026 01:52:44 GMT",
+  "etag": "\"337462b57bd1935da7e1051587b04608-gz\"",
+  "obtained_utc": "2026-12-01T04:43:14Z"
+}

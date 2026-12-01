@@ -1,0 +1,11 @@
+{
+  "id": "2UVL",
+  "file": "mmcif/2UVL.cif.gz",
+  "bytes": 56378,
+  "sha256_gzip": "1e1aeb6b58f7ddb2e5c1436bb9cd60b109b6cd8c2f5d9b0b9e52f7ee9607cf4a",
+  "sha256_decompressed": "6e240cc97eff08fcbd44e7de625a93bc5e7f35680515ab7cbd328deb1d3a843f",
+  "source_url": "https://files.rcsb.org/download/2UVL.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:45:37 GMT",
+  "etag": "\"fa642e6f61f507085327783a3e8e6ff1-gz\"",
+  "obtained_utc": "2026-12-01T04:42:06Z"
+}

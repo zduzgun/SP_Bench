@@ -1,0 +1,11 @@
+{
+  "id": "1D0C",
+  "file": "mmcif/1D0C.cif.gz",
+  "bytes": 204666,
+  "sha256_gzip": "88b8ea6bfe6929d999e23224eb1d4c8f6d95ade38e131db7a61341fbd400e585",
+  "sha256_decompressed": "0c82deeeaaf89f01f44da989b8795497df9bb0065d72fd51ce9847fe766f26a5",
+  "source_url": "https://files.rcsb.org/download/1D0C.cif.gz",
+  "last_modified": "Sun, 16 Aug 2026 00:46:44 GMT",
+  "etag": "\"befa29fb56e3e11d35e8a046b43cfa8f-gz\"",
+  "obtained_utc": "2026-12-01T04:41:47Z"
+}

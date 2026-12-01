@@ -1,0 +1,11 @@
+{
+  "id": "5ZTY",
+  "file": "mmcif/5ZTY.cif.gz",
+  "bytes": 208318,
+  "sha256_gzip": "b204a7fe0cd4bd1433b8c276ccd4abbcace3720b5555a2ed8168232947f7fe6f",
+  "sha256_decompressed": "43bac138137d44e7277ece7a9f0eb30aa226d035326450a62db29fe07eef8ce4",
+  "source_url": "https://files.rcsb.org/download/5ZTY.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:57:32 GMT",
+  "etag": "\"776e35459600340d399a95f2c9e1b92c-gz\"",
+  "obtained_utc": "2026-12-01T04:42:48Z"
+}

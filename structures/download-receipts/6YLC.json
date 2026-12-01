@@ -1,0 +1,11 @@
+{
+  "id": "6YLC",
+  "file": "mmcif/6YLC.cif.gz",
+  "bytes": 490748,
+  "sha256_gzip": "4d2f4c2797932a999da61c3b70faf30e5491d97be5d476e12b98aae3e05e0271",
+  "sha256_decompressed": "0fa976c76341462c88164d9bc9033f025f189e81f4c80a25bc1ac405290e6c4d",
+  "source_url": "https://files.rcsb.org/download/6YLC.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:54:35 GMT",
+  "etag": "\"df1b9386036efb80cc373658906195cb-gz\"",
+  "obtained_utc": "2026-12-01T04:43:02Z"
+}

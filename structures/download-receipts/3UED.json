@@ -1,0 +1,11 @@
+{
+  "id": "3UED",
+  "file": "mmcif/3UED.cif.gz",
+  "bytes": 128707,
+  "sha256_gzip": "89329ce899cc2aa383f5bcd53fe75b9021b4ba3cef4766fd9b6dd904cd190420",
+  "sha256_decompressed": "3fc4abecf0f438b0ae559703ba33751c440d23f95bda3e26ddbd2809ccf2cf42",
+  "source_url": "https://files.rcsb.org/download/3UED.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:44:31 GMT",
+  "etag": "\"65ae487bdb3c984fe4083255e2b00b4a-gz\"",
+  "obtained_utc": "2026-12-01T04:42:20Z"
+}

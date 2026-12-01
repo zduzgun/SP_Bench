@@ -1,0 +1,11 @@
+{
+  "id": "4H5R",
+  "file": "mmcif/4H5R.cif.gz",
+  "bytes": 180740,
+  "sha256_gzip": "53e575ac3a4db3c92fbcd1732aca844fd56673e8afaec9e67741dd7ed9e41b99",
+  "sha256_decompressed": "bf872b11efb9207d9fd38bb967cd88714085fe52101c8fb6f0ca8a30b1795604",
+  "source_url": "https://files.rcsb.org/download/4H5R.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:10:43 GMT",
+  "etag": "\"31d3796733b3fb9e6889a5bcf98dfeeb-gz\"",
+  "obtained_utc": "2026-12-01T04:42:26Z"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "2V5W",
+  "file": "mmcif/2V5W.cif.gz",
+  "bytes": 178335,
+  "sha256_gzip": "989fcd40264510f5884ba6fab3fc6cdcf26058274f49ac652006184653fe77a9",
+  "sha256_decompressed": "3cd9c81a572805519c158253c953fc85a4335ed1c4b2dc11732ed8762be91221",
+  "source_url": "https://files.rcsb.org/download/2V5W.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:46:22 GMT",
+  "etag": "\"6983f032b8824b49f3f91f9de486d2c2-gz\"",
+  "obtained_utc": "2026-12-01T04:42:06Z"
+}

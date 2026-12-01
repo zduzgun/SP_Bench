@@ -1,0 +1,11 @@
+{
+  "id": "6OHT",
+  "file": "mmcif/6OHT.cif.gz",
+  "bytes": 267157,
+  "sha256_gzip": "1a245db657d131fb5ffbd381753ef88be77c293f762d7209cacf2c0423b7d316",
+  "sha256_decompressed": "8bf3d5cdb7c613bff30754bfbd331c2ada73fde560164e9aeac524ca84ff5cc0",
+  "source_url": "https://files.rcsb.org/download/6OHT.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:29:47 GMT",
+  "etag": "\"37ce751c52e012bb934044d9af0a4048-gz\"",
+  "obtained_utc": "2026-12-01T04:42:57Z"
+}

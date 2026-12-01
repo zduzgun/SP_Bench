@@ -1,0 +1,11 @@
+{
+  "id": "6FEK",
+  "file": "mmcif/6FEK.cif.gz",
+  "bytes": 125920,
+  "sha256_gzip": "ef96c7c7782f7db379b4b3ae40ce6686b8d4138b401538979c60c9e0e84e622e",
+  "sha256_decompressed": "4a81949a09c95540311021f95e9569b63e2d855ef2ab69ba4ac62fa7994b15d5",
+  "source_url": "https://files.rcsb.org/download/6FEK.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:05:28 GMT",
+  "etag": "\"478b3d8f54db69101b95dee61c3a954e-gz\"",
+  "obtained_utc": "2026-12-01T04:42:51Z"
+}

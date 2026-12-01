@@ -1,0 +1,11 @@
+{
+  "id": "2PGD",
+  "file": "mmcif/2PGD.cif.gz",
+  "bytes": 111825,
+  "sha256_gzip": "99cf4693bfe791e5d958e4686cfe44a3435ccd8b5041f1e00b5b34e24d30a3ab",
+  "sha256_decompressed": "6b57970a77790b7ccac50970170e7fcd03af29f63630246836b2dc9741db7dd4",
+  "source_url": "https://files.rcsb.org/download/2PGD.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:32:24 GMT",
+  "etag": "\"1668f83508418765afaaeee1f41dbb85-gz\"",
+  "obtained_utc": "2026-12-01T04:42:05Z"
+}

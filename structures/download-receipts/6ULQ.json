@@ -1,0 +1,11 @@
+{
+  "id": "6ULQ",
+  "file": "mmcif/6ULQ.cif.gz",
+  "bytes": 236517,
+  "sha256_gzip": "e657c6d7e2eb0aa283e183866cb56b3922f322d5cb3060d7f653df001c8253fe",
+  "sha256_decompressed": "dd75c9a990288ca20db3158cce9efaea25c859d6673db0d0f77df66adebe912e",
+  "source_url": "https://files.rcsb.org/download/6ULQ.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:44:59 GMT",
+  "etag": "\"7c038cfe120984e5e30f429abd18076a-gz\"",
+  "obtained_utc": "2026-12-01T04:43:00Z"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "5SD6",
+  "file": "mmcif/5SD6.cif.gz",
+  "bytes": 101786,
+  "sha256_gzip": "bc5c78db59426851710660c1afae9b44f47a47a2cde795c0e51d29bdfa35aeed",
+  "sha256_decompressed": "18b3dbee38822be1dda3307dcc9ff39590cfda6566b992eaf56e102cf93ed009",
+  "source_url": "https://files.rcsb.org/download/5SD6.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:40:01 GMT",
+  "etag": "\"4838a2d5f7698fe6415b3ab5c1249aa2-gz\"",
+  "obtained_utc": "2026-12-01T04:42:44Z"
+}

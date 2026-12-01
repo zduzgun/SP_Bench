@@ -1,0 +1,11 @@
+{
+  "id": "4JZE",
+  "file": "mmcif/4JZE.cif.gz",
+  "bytes": 90044,
+  "sha256_gzip": "a7cea916adc7090419edd744335ee154c3f7ad95db14b53eaa1b2c3f366ddeec",
+  "sha256_decompressed": "e8bac58b0534889551f4b1e08be34023f3940f148269246c60b61d81070953fa",
+  "source_url": "https://files.rcsb.org/download/4JZE.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:18:27 GMT",
+  "etag": "\"a9571786a409cffb034959c9431e8bcf-gz\"",
+  "obtained_utc": "2026-12-01T04:42:27Z"
+}

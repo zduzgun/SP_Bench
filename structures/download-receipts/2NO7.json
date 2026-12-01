@@ -1,0 +1,11 @@
+{
+  "id": "2NO7",
+  "file": "mmcif/2NO7.cif.gz",
+  "bytes": 121207,
+  "sha256_gzip": "c13856004c40b9540688fa3e9191840100dc969bccebfea4bf5571b78c03319a",
+  "sha256_decompressed": "832ea1cea9d713318a3e9c45315909c36ffae20f073f37acf017a12b57526cf1",
+  "source_url": "https://files.rcsb.org/download/2NO7.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:27:47 GMT",
+  "etag": "\"55ca0e25e0801b74c3ea225e29159d31-gz\"",
+  "obtained_utc": "2026-12-01T04:42:04Z"
+}

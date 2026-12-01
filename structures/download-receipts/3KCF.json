@@ -1,0 +1,11 @@
+{
+  "id": "3KCF",
+  "file": "mmcif/3KCF.cif.gz",
+  "bytes": 337935,
+  "sha256_gzip": "307da2c5a447952d0a19766c616f1a9ff5d12da743027ecd3ddbbbbffa93a5ec",
+  "sha256_decompressed": "7a6f26a3a75ca1e4d3ceb4974fac7c028430ba9526b2fd610558767b07f3641d",
+  "source_url": "https://files.rcsb.org/download/3KCF.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:19:28 GMT",
+  "etag": "\"748f90372248326a0c8c21284d990235-gz\"",
+  "obtained_utc": "2026-12-01T04:42:15Z"
+}

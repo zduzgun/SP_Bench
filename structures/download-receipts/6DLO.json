@@ -1,0 +1,11 @@
+{
+  "id": "6DLO",
+  "file": "mmcif/6DLO.cif.gz",
+  "bytes": 261419,
+  "sha256_gzip": "707f003169dd721a85241565b4fb5aa21abeccdd50484c4a0535a0466cf10e32",
+  "sha256_decompressed": "0b4cb3da845f886e6515cad3d7a7563210b788823c13fe02b6fb4a5e5948a888",
+  "source_url": "https://files.rcsb.org/download/6DLO.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:00:03 GMT",
+  "etag": "\"67b04a9be1fee0ed346f5ff775986605-gz\"",
+  "obtained_utc": "2026-12-01T04:42:51Z"
+}

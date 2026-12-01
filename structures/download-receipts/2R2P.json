@@ -1,0 +1,11 @@
+{
+  "id": "2R2P",
+  "file": "mmcif/2R2P.cif.gz",
+  "bytes": 132882,
+  "sha256_gzip": "a8486ccfdffd5f7afdaaa7082994603a7c7ac691b056e324794dd965ba69e7e7",
+  "sha256_decompressed": "d6e2b18e88befbd97f1bf490ca5d91a8e580caa0d9f055f40569191a8d00a63a",
+  "source_url": "https://files.rcsb.org/download/2R2P.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:36:48 GMT",
+  "etag": "\"83eb0edcc802dd1911b47b72630b0fb2-gz\"",
+  "obtained_utc": "2026-12-01T04:42:05Z"
+}

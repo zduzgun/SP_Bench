@@ -1,0 +1,11 @@
+{
+  "id": "9UHI",
+  "file": "mmcif/9UHI.cif.gz",
+  "bytes": 151147,
+  "sha256_gzip": "ee9d652d375073ba0b4fdf1ce4e3eba906b7c171fbaa97657daae06c0f0669d9",
+  "sha256_decompressed": "13c3aad5d07431bbcbd45148a27f0d9cae8bb211366ead685cae954a97735698",
+  "source_url": "https://files.rcsb.org/download/9UHI.cif.gz",
+  "last_modified": "Sat, 11 Oct 2025 06:00:50 GMT",
+  "etag": "\"dd3ccc2b29c73b367ad8a9d04772c243-gz\"",
+  "obtained_utc": "2026-12-01T04:43:20Z"
+}

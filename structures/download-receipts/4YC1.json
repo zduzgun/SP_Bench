@@ -1,0 +1,11 @@
+{
+  "id": "4YC1",
+  "file": "mmcif/4YC1.cif.gz",
+  "bytes": 198042,
+  "sha256_gzip": "d845567fa36575c873a0d6ecc7e28eb2e063508c2d5e2a1aa147806a7178adfd",
+  "sha256_decompressed": "edccc951e9579d422ed65a4c316eaf09fb07b8005e17476712c3d991a0c410f6",
+  "source_url": "https://files.rcsb.org/download/4YC1.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:54:01 GMT",
+  "etag": "\"d383bca12b9d54002b059318642d0914-gz\"",
+  "obtained_utc": "2026-12-01T04:42:35Z"
+}

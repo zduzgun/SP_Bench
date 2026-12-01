@@ -1,0 +1,11 @@
+{
+  "id": "6KVA",
+  "file": "mmcif/6KVA.cif.gz",
+  "bytes": 189629,
+  "sha256_gzip": "cf64f1d3d0a2a5fc07145dd60e1b4a6374d6f2df8c6e3aac6a74d2191e8bfec3",
+  "sha256_decompressed": "a09563f8f78a04c64c8abcfe801f7b6098d4ff71231aa462fc1c95f1788bf4e0",
+  "source_url": "https://files.rcsb.org/download/6KVA.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:20:53 GMT",
+  "etag": "\"5941e0cc97702aa4985105b66bef75b3-gz\"",
+  "obtained_utc": "2026-12-01T04:42:55Z"
+}

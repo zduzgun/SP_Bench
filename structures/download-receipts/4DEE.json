@@ -1,0 +1,11 @@
+{
+  "id": "4DEE",
+  "file": "mmcif/4DEE.cif.gz",
+  "bytes": 76368,
+  "sha256_gzip": "19bb757577e6862bf7f6f379f4bf28d7a526670d5e93dfcad898bf4d31c0b952",
+  "sha256_decompressed": "a933e6cd8091860ce5a4f2fc4883e61aefc27d7a7241ac16f4f3f1161e296b06",
+  "source_url": "https://files.rcsb.org/download/4DEE.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 16:59:29 GMT",
+  "etag": "\"10ea69bef2b3cc49d580a309579bbfc7-gz\"",
+  "obtained_utc": "2026-12-01T04:42:24Z"
+}

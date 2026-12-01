@@ -1,0 +1,11 @@
+{
+  "id": "2J4A",
+  "file": "mmcif/2J4A.cif.gz",
+  "bytes": 66024,
+  "sha256_gzip": "7be41b5b27532a352122b9e91d40bdee448403dbe9cd565c84789e968385c2c3",
+  "sha256_decompressed": "94a1a06abef445c1874f31b4240e601e1762a5b35aed4b183ab1434601335672",
+  "source_url": "https://files.rcsb.org/download/2J4A.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:16:07 GMT",
+  "etag": "\"de08d86b176babcda9a3cd26250cbad7-gz\"",
+  "obtained_utc": "2026-12-01T04:42:03Z"
+}

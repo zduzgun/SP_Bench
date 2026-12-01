@@ -1,0 +1,11 @@
+{
+  "id": "5TAR",
+  "file": "mmcif/5TAR.cif.gz",
+  "bytes": 87017,
+  "sha256_gzip": "540962b54e29883e018b9371bc114e6fda52cb7f771f7318bb0c07b115a445ed",
+  "sha256_decompressed": "d7503a3d62706231029c4bda7683adbc849b3cf13156dfb5f618dba8f9a9c5dc",
+  "source_url": "https://files.rcsb.org/download/5TAR.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:41:54 GMT",
+  "etag": "\"340dbad418540393bab7363c6edd0c4e-gz\"",
+  "obtained_utc": "2026-12-01T04:42:44Z"
+}

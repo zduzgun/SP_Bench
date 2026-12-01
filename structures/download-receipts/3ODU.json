@@ -1,0 +1,11 @@
+{
+  "id": "3ODU",
+  "file": "mmcif/3ODU.cif.gz",
+  "bytes": 394689,
+  "sha256_gzip": "6d6c7fbdf5ffe1dd7c867ffbfc8cb68d6658d64c6a6775a0cfdf846b8f632643",
+  "sha256_decompressed": "347869bf312494329142b2fcf2bb2608cc3c47acee6bd045e849b0bf15322ede",
+  "source_url": "https://files.rcsb.org/download/3ODU.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:29:28 GMT",
+  "etag": "\"682e5eec81604cd4394a9bfdbb5c7165-gz\"",
+  "obtained_utc": "2026-12-01T04:42:17Z"
+}

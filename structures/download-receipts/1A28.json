@@ -1,0 +1,11 @@
+{
+  "id": "1A28",
+  "file": "mmcif/1A28.cif.gz",
+  "bytes": 117620,
+  "sha256_gzip": "b0745593fda47ab87ba01438a89d2517695a52d88c057492a9a5daf8c69583b3",
+  "sha256_decompressed": "a4a19f2806b86b0199c708d7c232fb81d68628cef61a6136364b8685f5b6706a",
+  "source_url": "https://files.rcsb.org/download/1A28.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 16:49:42 GMT",
+  "etag": "\"9d66eadd140b28fe5e89c94c49d0539d-gz\"",
+  "obtained_utc": "2026-12-01T04:41:45Z"
+}

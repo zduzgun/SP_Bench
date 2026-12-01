@@ -1,0 +1,11 @@
+{
+  "id": "6SUK",
+  "file": "mmcif/6SUK.cif.gz",
+  "bytes": 535695,
+  "sha256_gzip": "da586b4de0d5ba12dc8f1335f5c58686f70557c1598ef3c1ae13d808f547b894",
+  "sha256_decompressed": "b204044e4f348a49062b1df9f56d0dc3d5055b6e14438c68dcd37a5a9a11e6da",
+  "source_url": "https://files.rcsb.org/download/6SUK.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:41:01 GMT",
+  "etag": "\"129582fed4b3972531dc422bae819077-gz\"",
+  "obtained_utc": "2026-12-01T04:42:59Z"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "2WJW",
+  "file": "mmcif/2WJW.cif.gz",
+  "bytes": 173663,
+  "sha256_gzip": "cc8b08a322e337187b2137d583fb5d88871a5b0b7d0b45a2f201cec7049f754c",
+  "sha256_decompressed": "fd25cf59ecbbeb462cea824d43b47ee3a7eb4a9c3c69629fa8e9eead79665ad3",
+  "source_url": "https://files.rcsb.org/download/2WJW.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:49:47 GMT",
+  "etag": "\"5355b14af043b63f5293347cc459e7fb-gz\"",
+  "obtained_utc": "2026-12-01T04:42:08Z"
+}

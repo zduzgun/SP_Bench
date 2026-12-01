@@ -1,0 +1,11 @@
+{
+  "id": "5ZBQ",
+  "file": "mmcif/5ZBQ.cif.gz",
+  "bytes": 162031,
+  "sha256_gzip": "834d6a49158cf9550ad90176202cfd0e8b4dcf4a8e2c97e8cf1f0648fd7f437f",
+  "sha256_decompressed": "ce6df0d21ac843dad1ee547d713280513f576d155f482974b0cda3715807ea3a",
+  "source_url": "https://files.rcsb.org/download/5ZBQ.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:56:18 GMT",
+  "etag": "\"b968f84fde3ef5c0791265ee0f2d9cb3-gz\"",
+  "obtained_utc": "2026-12-01T04:42:48Z"
+}

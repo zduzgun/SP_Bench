@@ -1,0 +1,11 @@
+{
+  "id": "1VZO",
+  "file": "mmcif/1VZO.cif.gz",
+  "bytes": 85392,
+  "sha256_gzip": "983e18384dd847174f6287af4ec242bb2c792e571453a2bbc8732cd50618dbcf",
+  "sha256_decompressed": "5d9aafd9f9edbed3894963bedcac9cc1c6180f3398443a9adf3be667e3918a28",
+  "source_url": "https://files.rcsb.org/download/1VZO.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:48:22 GMT",
+  "etag": "\"3142948c12dd546693164d9b4bddc00f-gz\"",
+  "obtained_utc": "2026-12-01T04:41:59Z"
+}

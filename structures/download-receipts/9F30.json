@@ -1,0 +1,11 @@
+{
+  "id": "9F30",
+  "file": "mmcif/9F30.cif.gz",
+  "bytes": 514855,
+  "sha256_gzip": "070ca4a146b5ca336297bd6a2a5cb4580468932ee7ae1e19ead0b3aa92b82843",
+  "sha256_decompressed": "a0219043e82c49ae8926a3c264f63fd25d0ac2a4654a5cd9c7c08ee3f6fb8cb0",
+  "source_url": "https://files.rcsb.org/download/9F30.cif.gz",
+  "last_modified": "Sat, 27 Sep 2025 06:39:06 GMT",
+  "etag": "\"a582905bfe54d7ba02124c8c5c916b21-gz\"",
+  "obtained_utc": "2026-12-01T04:43:17Z"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "3SAJ",
+  "file": "mmcif/3SAJ.cif.gz",
+  "bytes": 633733,
+  "sha256_gzip": "0aca3ffc830b1a0c4ec3ad757e11a21ddfd37d063d0a895176c8ae04f3c1222a",
+  "sha256_decompressed": "1afdeca3bd7e740a3a51d07b637b4cf068405fa4ba0ddcc0ab62c8ecf96d3463",
+  "source_url": "https://files.rcsb.org/download/3SAJ.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:39:50 GMT",
+  "etag": "\"03030a151eb16a7023d2bdf549f4aa39-gz\"",
+  "obtained_utc": "2026-12-01T04:42:19Z"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "6BFN",
+  "file": "mmcif/6BFN.cif.gz",
+  "bytes": 262260,
+  "sha256_gzip": "b4c233fb1577326d7d859c9436272a210c7496aedda1a5e19bc5bab5ff430090",
+  "sha256_decompressed": "1b7e7d288a2356932b5e9e8500b81d687706d8e43062243730745abca5003270",
+  "source_url": "https://files.rcsb.org/download/6BFN.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 16:53:24 GMT",
+  "etag": "\"083d985618798ca1440b51e5e4a01380-gz\"",
+  "obtained_utc": "2026-12-01T04:42:49Z"
+}

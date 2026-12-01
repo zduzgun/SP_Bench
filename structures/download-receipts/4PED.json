@@ -1,0 +1,11 @@
+{
+  "id": "4PED",
+  "file": "mmcif/4PED.cif.gz",
+  "bytes": 251299,
+  "sha256_gzip": "318955f5257fa467a339e57dce1dbff965b0cd086b92de2e57204b4ce8a31bc2",
+  "sha256_decompressed": "20d905e6cd743c93e49f325d0cbef59a24d784a46474a7075aa0768ba5bb945c",
+  "source_url": "https://files.rcsb.org/download/4PED.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:32:16 GMT",
+  "etag": "\"26e8258239557240dbd08aef1b4214eb-gz\"",
+  "obtained_utc": "2026-12-01T04:42:31Z"
+}

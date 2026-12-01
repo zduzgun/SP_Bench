@@ -1,0 +1,11 @@
+{
+  "id": "6Y3C",
+  "file": "mmcif/6Y3C.cif.gz",
+  "bytes": 254171,
+  "sha256_gzip": "a6b1ccc65cc4bf2c18034782fb03bcef913fbf40c653f1e197c1d718a9c17689",
+  "sha256_decompressed": "68619f9519620678808062dc3e2ba874200faa575ecde3335fc751af7d2108f0",
+  "source_url": "https://files.rcsb.org/download/6Y3C.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:53:29 GMT",
+  "etag": "\"c03b98ccc1daad5063c084aa507f688b-gz\"",
+  "obtained_utc": "2026-12-01T04:43:02Z"
+}

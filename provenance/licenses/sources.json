@@ -1,0 +1,12 @@
+[
+  {
+    "file": "ChEMBL37-LICENSE.txt",
+    "url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_37/LICENSE",
+    "sha256": "f0c22ca33207ad8a85129a71f1454fcf8f2f71c99e68da5da01538210fa3ffba"
+  },
+  {
+    "file": "ChEMBL37-REQUIRED.ATTRIBUTION.txt",
+    "url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_37/REQUIRED.ATTRIBUTION",
+    "sha256": "41eb0cf5eb2ceec5954db84f6c73969c7d928799fe39a7771140cdb0afc4a0df"
+  }
+]

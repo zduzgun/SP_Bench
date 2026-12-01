@@ -1,0 +1,989 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SP_Bench — Within-Assay Ligand Affinity Ranking Benchmark</title>
+  <script src="./series-data.js" defer></script>
+  <script src="./publication-card.js" defer></script>
+  <style>
+    :root {
+      --bg: #f8f7f4;
+      --surface: #ffffff;
+      --surface-alt: #f2f0ea;
+      --ink: #1a1d21;
+      --muted: #525965;
+      --line: #dcd8ce;
+      --line-strong: #bdb7a9;
+      --accent: #1d4b6e;
+      --accent-soft: #e9f0f6;
+      --teal-soft: #e6f3ef;
+      --teal-line: #9ac6b9;
+      --teal-ink: #145344;
+      --amber-soft: #faf3e1;
+      --amber-line: #d6be82;
+      --amber-ink: #6a4c09;
+      --warn-bg: #faf5e8;
+      --warn-line: #d6c38d;
+      --err-bg: #fbeeee;
+      --err-line: #d4a1a1;
+      --serif: Georgia, "Times New Roman", serif;
+      --sans: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+      --mono: ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; max-width: 100%; overflow-x: clip; }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 0.94rem;
+      line-height: 1.55;
+    }
+    a { color: var(--accent); text-underline-offset: 2px; }
+    a:hover { color: #12334d; }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    .skip-link {
+      position: absolute; left: -9999px; top: 0;
+      background: var(--ink); color: #fff; padding: 0.5rem 0.9rem; z-index: 100;
+    }
+    .skip-link:focus { left: 0.75rem; top: 0.75rem; }
+    .wrap { max-width: 1260px; margin: 0 auto; padding: 1.25rem 1rem 3rem; }
+    .masthead {
+      border-bottom: 2px solid var(--ink);
+      padding-bottom: 1rem;
+      margin-bottom: 1.25rem;
+    }
+    .masthead-top {
+      display: flex; flex-wrap: wrap; justify-content: space-between;
+      align-items: baseline; gap: 0.5rem 1.25rem;
+    }
+    .brand { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.55rem; }
+    .ver-pill {
+      font-family: var(--mono); font-size: 0.76rem; font-weight: 600;
+      padding: 0.1rem 0.45rem; border: 1px solid var(--line-strong);
+      background: var(--surface-alt); color: var(--muted);
+    }
+    h1, h2, h3 { font-family: var(--serif); font-weight: 700; margin: 0; color: var(--ink); }
+    h1 { font-size: 1.85rem; letter-spacing: -0.01em; }
+    h2 { font-size: 1.15rem; margin-bottom: 0.65rem; }
+    .subtitle { margin: 0.35rem 0 0; color: var(--muted); max-width: 82ch; }
+    .nav { display: flex; flex-wrap: wrap; gap: 0.85rem; font-size: 0.86rem; }
+    .nav a { text-decoration: none; border-bottom: 1px solid transparent; }
+    .nav a:hover { border-bottom-color: var(--accent); }
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 0.6rem;
+      margin-bottom: 1.25rem;
+    }
+    .metric {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      padding: 0.65rem 0.8rem;
+      min-width: 0;
+    }
+    .metric-label { font-size: 0.75rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.03em; }
+    .metric-val {
+      font-size: 1.22rem; font-weight: 700; font-variant-numeric: tabular-nums;
+      margin-top: 0.15rem; overflow-wrap: anywhere;
+    }
+    .metric-sub { font-size: 0.75rem; color: var(--muted); margin-top: 0.1rem; }
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1rem;
+      margin-bottom: 1.25rem;
+    }
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      padding: 1rem 1.1rem;
+      min-width: 0;
+    }
+    .spec-list { margin: 0; padding-left: 1.1rem; }
+    .spec-list li { margin-bottom: 0.42rem; }
+    .spec-list li:last-child { margin-bottom: 0; }
+    .notice {
+      background: var(--warn-bg);
+      border: 1px solid var(--warn-line);
+      padding: 0.6rem 0.75rem;
+      font-size: 0.85rem;
+      margin-top: 0.75rem;
+    }
+    .explorer {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      padding: 1rem 1.1rem;
+      margin-bottom: 1.25rem;
+    }
+    .explorer-head {
+      display: flex; flex-wrap: wrap; justify-content: space-between;
+      align-items: baseline; gap: 0.5rem 1rem; margin-bottom: 0.75rem;
+    }
+    .year-note { font-size: 0.83rem; color: var(--muted); margin: 0; }
+    .status {
+      font-size: 0.86rem; color: var(--muted);
+      padding: 0.45rem 0.65rem; background: var(--surface-alt);
+      border: 1px solid var(--line); margin-bottom: 0.75rem;
+    }
+    .status.is-error { background: var(--err-bg); border-color: var(--err-line); color: #701d1d; }
+    .hist-box {
+      border: 1px solid var(--line);
+      background: var(--bg);
+      padding: 0.6rem 0.75rem;
+      margin-bottom: 0.85rem;
+    }
+    .hist-head {
+      display: flex; flex-wrap: wrap; justify-content: space-between;
+      gap: 0.4rem; font-size: 0.8rem; color: var(--muted); margin-bottom: 0.45rem;
+    }
+    .hist-bars {
+      display: flex; align-items: flex-end; gap: 2px;
+      height: 62px; overflow-x: auto; max-width: 100%; padding-bottom: 2px;
+    }
+    .hist-bar {
+      flex: 1 0 9px; min-width: 9px; max-width: 24px;
+      background: #8aa4ba; border: 0; padding: 0; cursor: pointer;
+      min-height: 4px; transition: background-color 0.12s;
+    }
+    .hist-bar:hover { background: var(--accent); }
+    .hist-bar.is-active { background: var(--ink); }
+    .hist-bar.is-unknown {
+      margin-left: 8px; flex: 0 0 18px; min-width: 18px;
+      background: repeating-linear-gradient(-45deg, #c7bfae, #c7bfae 3px, #e3dfd4 3px, #e3dfd4 6px);
+      border: 1px solid var(--line-strong);
+    }
+    .hist-bar.is-unknown.is-active { border-color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); }
+    .controls {
+      display: grid;
+      grid-template-columns: minmax(210px, 2fr) repeat(4, minmax(0, 1fr));
+      gap: 0.65rem;
+      margin-bottom: 0.65rem;
+    }
+    .controls-row2 {
+      display: flex; flex-wrap: wrap; align-items: flex-end;
+      justify-content: space-between; gap: 0.65rem;
+      padding-bottom: 0.75rem; margin-bottom: 0.75rem;
+      border-bottom: 1px solid var(--line);
+    }
+    .controls-group { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 0.55rem; min-width: 0; }
+    .field { display: flex; flex-direction: column; gap: 0.22rem; min-width: 0; }
+    .field label { font-size: 0.78rem; font-weight: 600; color: var(--muted); }
+    input[type="search"], input[type="number"], select, button {
+      font: inherit; font-size: 0.87rem; color: var(--ink);
+      background: var(--surface); border: 1px solid var(--line-strong);
+      border-radius: 2px; padding: 0.4rem 0.55rem; max-width: 100%;
+    }
+    input[type="search"], select { width: 100%; }
+    button { cursor: pointer; background: var(--surface-alt); }
+    button:hover:not(:disabled) { background: var(--accent-soft); border-color: var(--accent); }
+    button:disabled { opacity: 0.45; cursor: not-allowed; }
+    .table-wrap { width: 100%; max-width: 100%; overflow-x: auto; }
+    table.data-table {
+      width: 100%; border-collapse: collapse; font-size: 0.85rem;
+      font-variant-numeric: tabular-nums;
+    }
+    .data-table th, .data-table td {
+      text-align: left; vertical-align: top;
+      padding: 0.52rem 0.55rem; border-bottom: 1px solid var(--line);
+      overflow-wrap: anywhere;
+    }
+    .data-table thead th {
+      background: var(--surface-alt); border-top: 1px solid var(--line-strong);
+      border-bottom: 2px solid var(--line-strong); font-weight: 700; white-space: nowrap;
+    }
+    .data-table tbody tr:hover { background: #f6f8fa; }
+    .sort-btn {
+      display: inline-flex; align-items: center; gap: 0.3rem;
+      background: transparent; border: 0; padding: 0; font-weight: 700;
+      font-size: 0.84rem; color: var(--ink); cursor: pointer;
+    }
+    .sort-btn:hover { background: transparent; color: var(--accent); }
+    .sort-ind { font-family: var(--mono); font-size: 0.78rem; color: var(--muted); }
+    th[aria-sort="ascending"] .sort-ind,
+    th[aria-sort="descending"] .sort-ind { color: var(--accent); }
+    .num-col { text-align: right; white-space: nowrap; }
+    .num-strong { font-weight: 700; font-variant-numeric: tabular-nums; }
+    .cell-head { display: flex; flex-wrap: wrap; align-items: center; gap: 0.3rem; }
+    .cell-main { font-weight: 500; }
+    .sub { font-size: 0.77rem; color: var(--muted); margin-top: 0.16rem; }
+    .tag-row { display: flex; flex-wrap: wrap; gap: 0.25rem; margin-top: 0.28rem; }
+    .mono { font-family: var(--mono); font-size: 0.81rem; }
+    .muted { color: var(--muted); }
+    .badge {
+      display: inline-block; font-size: 0.71rem; font-weight: 600;
+      padding: 0.05rem 0.34rem; border: 1px solid var(--line-strong);
+      background: var(--surface-alt); color: var(--ink);
+    }
+    .badge-ep { background: var(--accent-soft); border-color: #aac3d8; color: var(--accent); }
+    .badge-3d { background: var(--teal-soft); border-color: var(--teal-line); color: var(--teal-ink); }
+    .badge-h2l { background: var(--amber-soft); border-color: var(--amber-line); color: var(--amber-ink); }
+    .badge-muted { color: var(--muted); border-style: dashed; }
+    .empty-row td { text-align: center; padding: 1.4rem; color: var(--muted); }
+    .pager {
+      display: flex; flex-wrap: wrap; align-items: center;
+      justify-content: space-between; gap: 0.65rem;
+      margin-top: 0.85rem; font-size: 0.85rem;
+    }
+    .pager-btns { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem; }
+    .pager input[type="number"] { width: 4.5rem; text-align: center; }
+    .footer {
+      background: var(--surface); border: 1px solid var(--line);
+      padding: 1rem 1.1rem; font-size: 0.86rem;
+    }
+    .link-row { display: flex; flex-wrap: wrap; gap: 0.45rem 1.1rem; margin: 0.5rem 0 0.65rem; padding: 0; list-style: none; }
+    @media (max-width: 1080px) {
+      .controls { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 960px) {
+      .info-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 820px) {
+      .controls { grid-template-columns: 1fr; }
+      .data-table thead {
+        position: absolute; width: 1px; height: 1px; overflow: hidden;
+        clip: rect(0 0 0 0); white-space: nowrap;
+      }
+      .data-table, .data-table tbody, .data-table tr, .data-table td { display: block; width: 100%; }
+      .data-table tr {
+        border: 1px solid var(--line); margin-bottom: 0.7rem;
+        padding: 0.35rem 0.6rem; background: var(--surface);
+      }
+      .data-table td {
+        border-bottom: 1px dotted var(--line); padding: 0.35rem 0;
+        text-align: left; white-space: normal;
+      }
+      .data-table td:last-child { border-bottom: 0; }
+      .data-table td::before {
+        content: attr(data-label);
+        display: block; font-size: 0.73rem; font-weight: 700;
+        color: var(--muted); text-transform: uppercase; letter-spacing: 0.02em;
+        margin-bottom: 0.1rem;
+      }
+      .data-table .empty-row td::before { content: none; }
+    }
+    .sp-bench-publication { margin-top: .55rem; color: var(--ink); }
+    .sp-pub-summary { cursor: pointer; color: var(--accent); font-size: .82rem; font-weight: 650; }
+    .sp-pub-meta { margin: .55rem 0 0; padding: .55rem 0; border-top: 1px solid var(--line); font-size: .82rem; }
+    .sp-pub-term { font-weight: 650; }
+    .sp-pub-desc { margin: .1rem 0 .45rem; overflow-wrap: anywhere; }
+    .sp-pub-link { overflow-wrap: anywhere; }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#explorer">Skip to series explorer</a>
+  <div class="wrap">
+    <header class="masthead">
+      <div class="masthead-top">
+        <div class="brand">
+          <h1>SP_Bench</h1>
+          <span class="ver-pill">v1.0 · Offline Catalogue</span>
+        </div>
+        <nav class="nav" aria-label="Page sections">
+          <a href="#summary">Summary</a>
+          <a href="#curation">Curation criteria</a>
+          <a href="#protocol">Evaluation &amp; caveats</a>
+          <a href="#explorer">Series explorer</a>
+          <a href="#resources">Resources &amp; license</a>
+        </nav>
+      </div>
+      <p class="subtitle">Engine-independent within-assay small-molecule binding affinity benchmark curated from ChEMBL 37, with offline metadata explorer, X-ray witness mapping, experimental 3D ligand contacts, and provenance records.</p>
+    </header>
+
+    <main>
+      <section id="summary" aria-label="Summary counts">
+        <div class="metrics">
+          <div class="metric">
+            <div class="metric-label">Affinity Series</div>
+            <div class="metric-val" id="m-series">—</div>
+            <div class="metric-sub" id="m-h2l-sub">Hit-to-lead: —</div>
+          </div>
+          <div class="metric">
+            <div class="metric-label">Unique Ligands</div>
+            <div class="metric-val" id="m-ligands">—</div>
+            <div class="metric-sub">Full stereo InChIKey</div>
+          </div>
+          <div class="metric">
+            <div class="metric-label">Ligand–Series Medians</div>
+            <div class="metric-val" id="m-records">—</div>
+            <div class="metric-sub">131,740 raw ChEMBL rows</div>
+          </div>
+          <div class="metric">
+            <div class="metric-label">UniProt Targets</div>
+            <div class="metric-val" id="m-proteins">—</div>
+            <div class="metric-sub">Mammalian single-protein</div>
+          </div>
+          <div class="metric">
+            <div class="metric-label">Structural Witnesses</div>
+            <div class="metric-val">824 PDB</div>
+            <div class="metric-sub" id="m-3d-sub">1,321 series w/ 3D contact</div>
+          </div>
+          <div class="metric">
+            <div class="metric-label">Publication Year</div>
+            <div class="metric-val" id="m-years">—</div>
+            <div class="metric-sub">Known / Dataset-only</div>
+          </div>
+          <div class="metric">
+            <div class="metric-label">Attributed Groups</div>
+            <div class="metric-val" id="m-groups">—</div>
+            <div class="metric-sub">Primary-evidence series</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="info-grid" aria-label="Curation and protocol">
+        <article id="curation" class="panel">
+          <h2>Curation &amp; Filtering Criteria</h2>
+          <ul class="spec-list">
+            <li><strong>ChEMBL 37 scope:</strong> Direct binding assays (<code>assay_type = B</code>), direct target relationship (<code>D</code>), single-protein confidence score <code>9</code> (<code>B/D/9</code>).</li>
+            <li><strong>Exact endpoints:</strong> Strictly exact (<code>=</code>), positive, finite <code>Ki</code> and <code>Kd</code> values standardized to nM, kept in separate tracks and never pooled.</li>
+            <li><strong>Chemical identity &amp; replicates:</strong> Every accepted source SMILES independently reproduces its full standard InChIKey in RDKit. Replicates collapse to <code>median(9 − log10(nM))</code>.</li>
+            <li><strong>Series thresholds:</strong> At least <code>5</code> distinct ligands and <code>3</code> distinct <code>pK</code> levels; no heavy-atom or upper size cap. Series of <code>5–9</code> ligands are tagged <code>small_descriptive</code>.</li>
+            <li><strong>Subsets:</strong> Hit-to-lead (<code>congeneric</code>) requires <code>n ≥ 10</code>, <code>levels ≥ 10</code>, <code>levels/n ≥ 0.2</code>, population <code>SD(pK) ≥ 0.25</code>, and mean pairwise Morgan Tanimoto <code>≥ 0.25</code>. 100-fold span marks <code>ΔpK ≥ 2.0</code>.</li>
+            <li><strong>Structural mapping:</strong> Same-species mammalian UniProt accessions are paired with SIFTS-observed X-ray witnesses, plus a separate 30,614-entry scan for exact measured ligands within <code>5 Å</code> of target residues (<code>1,620</code> distinct ligands across <code>1,321</code> series).</li>
+          </ul>
+        </article>
+
+        <article id="protocol" class="panel">
+          <h2>Evaluation Protocol &amp; Scientific Caveats</h2>
+          <ul class="spec-list">
+            <li><strong>Engine-independent offline scoring:</strong> <code>tools/score.py</code> (Python stdlib only) evaluates within-series tie-adjusted <strong>Spearman ρ</strong> (primary equal-series median), <strong>Kendall τ<sub>b</sub></strong>, and <strong>Pearson r</strong>, plus <strong>per-target (UniProt accession) equal-weight medians</strong> and n-weighted averages.</li>
+            <li><strong>Receptor &amp; failure discipline:</strong> Comparable docking runs within a series should share a fixed receptor construct and search box, and report full denominators including missing or failed ligands transparently.</li>
+            <li><strong>Publication year separation:</strong> The publication year column reflects the source document/patent year in ChEMBL (separate from database deposit or PDB release dates). Dataset-source records without publication years always sort last.</li>
+            <li><strong>Caveats:</strong> Target-level X-ray witnesses do not by themselves verify assay construct, mutations, cofactors, or pocket readiness (<code>1,641</code> series link to witnesses &gt; 3.0 Å). Target representation is non-uniform (e.g., carbonic anhydrases and GPCRs), so report per-target metrics alongside equal-series medians. No universal ML held-out claim is made.</li>
+          </ul>
+          <p class="notice">This catalogue presents frozen benchmark metadata and provenance only—no model or docking scores are reported here.</p>
+        </article>
+      </section>
+
+      <section id="explorer" class="explorer" aria-labelledby="explorer-title">
+        <div class="explorer-head">
+          <h2 id="explorer-title">Series Explorer</h2>
+          <p class="year-note">Publication years reflect original ChEMBL source documents (1976–2025); dataset-source records without a publication year always sort last.</p>
+        </div>
+
+        <div id="status-bar" class="status" role="status" aria-live="polite">Loading catalogue data…</div>
+
+        <div id="hist-box" class="hist-box" hidden>
+          <div class="hist-head">
+            <span>Publication year distribution (click any bar to filter)</span>
+            <span id="hist-meta"></span>
+          </div>
+          <div id="hist-bars" class="hist-bars" role="group" aria-label="Publication year distribution"></div>
+        </div>
+
+        <div class="controls">
+          <div class="field">
+            <label for="f-q">Search metadata</label>
+            <input id="f-q" type="search" placeholder="Title, assay, target, UniProt, PDB, group, DOI, author..." autocomplete="off">
+          </div>
+          <div class="field">
+            <label for="f-year">Publication year</label>
+            <select id="f-year"><option value="">All years</option></select>
+          </div>
+          <div class="field">
+            <label for="f-endpoint">Endpoint</label>
+            <select id="f-endpoint"><option value="">All</option></select>
+          </div>
+          <div class="field">
+            <label for="f-subset">Benchmark subset</label>
+            <select id="f-subset"><option value="">All series</option></select>
+          </div>
+          <div class="field">
+            <label for="f-group">Measurement group / program</label>
+            <select id="f-group"><option value="">All</option></select>
+          </div>
+        </div>
+
+        <div class="controls-row2">
+          <div class="controls-group">
+            <div class="field">
+              <label for="f-sort">Sort by</label>
+              <select id="f-sort">
+                <option value="year">Publication year</option>
+                <option value="assay">Assay ID</option>
+                <option value="target">Target</option>
+                <option value="ligandCount">Series size</option>
+                <option value="group">Measurement group</option>
+              </select>
+            </div>
+            <button id="f-dir" type="button" aria-label="Toggle sort direction">Descending ↓</button>
+            <div class="field">
+              <label for="f-size">Rows per page</label>
+              <select id="f-size">
+                <option value="25">25</option>
+                <option value="50" selected>50</option>
+                <option value="100">100</option>
+                <option value="200">200</option>
+              </select>
+            </div>
+          </div>
+          <button id="f-reset" type="button">Reset filters</button>
+        </div>
+
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th scope="col" data-sort="year" aria-sort="descending"><button type="button" class="sort-btn">Year <span class="sort-ind" aria-hidden="true">↓</span></button></th>
+                <th scope="col" data-sort="assay" aria-sort="none"><button type="button" class="sort-btn">Assay &amp; Tags <span class="sort-ind" aria-hidden="true">↕</span></button></th>
+                <th scope="col" data-sort="target" aria-sort="none"><button type="button" class="sort-btn">Target &amp; Witness <span class="sort-ind" aria-hidden="true">↕</span></button></th>
+                <th scope="col" class="num-col" data-sort="ligandCount" aria-sort="none"><button type="button" class="sort-btn">Ligands <span class="sort-ind" aria-hidden="true">↕</span></button></th>
+                <th scope="col" data-sort="group" aria-sort="none"><button type="button" class="sort-btn">Measurement Group <span class="sort-ind" aria-hidden="true">↕</span></button></th>
+                <th scope="col">Source Document</th>
+              </tr>
+            </thead>
+            <tbody id="series-tbody"></tbody>
+          </table>
+        </div>
+
+        <nav class="pager" aria-label="Table pagination">
+          <div id="pager-info">0 series</div>
+          <div class="pager-btns">
+            <button id="p-first" type="button">First</button>
+            <button id="p-prev" type="button">Previous</button>
+            <label for="p-input">Page</label>
+            <input id="p-input" type="number" min="1" value="1" aria-label="Page number">
+            <span id="p-total">/ 1</span>
+            <button id="p-next" type="button">Next</button>
+            <button id="p-last" type="button">Last</button>
+          </div>
+        </nav>
+      </section>
+    </main>
+
+    <footer id="resources" class="footer">
+      <h2>Resources &amp; Licensing</h2>
+      <ul class="link-row">
+        <li data-local><a href="../README.md">Repository README</a></li>
+        <li data-local><a href="../data/series.csv.gz">Frozen series table (CSV.gz)</a></li>
+        <li data-local><a href="../LICENSE">License (MIT + Data Notices)</a></li>
+        <li data-local><a href="../CITATION.cff">Citation metadata (CITATION.cff)</a></li>
+        <li><a href="./series-catalog.csv.gz">Joined catalogue table (CSV.gz)</a></li>
+        <li><a href="./ChEMBL37-LICENSE.txt">ChEMBL 37 license (CC BY-SA 3.0)</a></li>
+        <li><a href="./ChEMBL37-REQUIRED.ATTRIBUTION.txt">ChEMBL 37 attribution</a></li>
+      </ul>
+      <p class="year-note">Code and original documentation are licensed under MIT. Bioactivity data are derived from ChEMBL 37 under CC BY-SA 3.0 Unported; PDB structural records follow wwPDB/RCSB CC0 usage with PDBe SIFTS and UniProt provenance. [<a href="https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_37/">ChEMBL 37</a>] [<a href="https://www.ebi.ac.uk/pdbe/docs/sifts/quick.html">PDBe SIFTS</a>] [<a href="https://www.wwpdb.org/">wwPDB</a>]</p>
+    </footer>
+  </div>
+
+  <script>
+    if (location.protocol !== 'file:') {
+      document.querySelectorAll('[data-local]').forEach(node => node.remove());
+    }
+    (function () {
+      const NF = new Intl.NumberFormat('en-US');
+      const COLLATOR = new Intl.Collator('en', { numeric: true, sensitivity: 'base' });
+      const fmt = (n) => (typeof n === 'number' && Number.isFinite(n) ? NF.format(n) : '—');
+      const str = (v) => (v == null ? '' : String(v).trim());
+      const stripInlineTags = (s) => String(s == null ? '' : s).replace(/<\/?(?:sub|sup|i|em|b)>/gi, '');
+      const parseYear = (v) => {
+        if (v === null || v === undefined || v === '') return null;
+        const n = Number(v);
+        return Number.isFinite(n) && n > 0 ? Math.trunc(n) : null;
+      };
+      const parseCount = (v) => {
+        if (v === null || v === undefined || v === '') return null;
+        const n = Number(v);
+        return Number.isFinite(n) && n >= 0 ? n : null;
+      };
+      const norm = (v) => String(v == null ? '' : v)
+        .toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+      const safeHttpUrl = (raw) => {
+        const s = str(raw);
+        if (!s) return null;
+        try {
+          const u = new URL(s);
+          return u.protocol === 'http:' || u.protocol === 'https:' ? u.href : null;
+        } catch { return null; }
+      };
+      const el = (tag, cls, text) => {
+        const node = document.createElement(tag);
+        if (cls) node.className = cls;
+        if (text != null) node.textContent = text;
+        return node;
+      };
+      const extLink = (rawUrl, label, cls, rich) => {
+        const href = safeHttpUrl(rawUrl);
+        if (!href) return null;
+        const a = el('a', cls);
+        a.href = href;
+        a.target = '_blank';
+        a.rel = 'noopener noreferrer';
+        if (rich && typeof window.spBenchAppendRichText === 'function') {
+          window.spBenchAppendRichText(a, label);
+        } else {
+          a.textContent = label;
+        }
+        return a;
+      };
+      const emptyRow = (msg) => {
+        const tr = el('tr', 'empty-row');
+        const td = el('td', '', msg);
+        td.colSpan = 6;
+        tr.appendChild(td);
+        return tr;
+      };
+
+      function init() {
+        const $ = (id) => document.getElementById(id);
+        const statusEl = $('status-bar');
+        const tbody = $('series-tbody');
+        const qInput = $('f-q');
+        const yearSel = $('f-year');
+        const epSel = $('f-endpoint');
+        const subSel = $('f-subset');
+        const grpSel = $('f-group');
+        const sortSel = $('f-sort');
+        const dirBtn = $('f-dir');
+        const sizeSel = $('f-size');
+        const resetBtn = $('f-reset');
+        const pagerInfo = $('pager-info');
+        const pInput = $('p-input');
+        const pTotal = $('p-total');
+        const pFirst = $('p-first');
+        const pPrev = $('p-prev');
+        const pNext = $('p-next');
+        const pLast = $('p-last');
+        const histBox = $('hist-box');
+        const histBars = $('hist-bars');
+        const histMeta = $('hist-meta');
+        const sortHeaders = Array.from(document.querySelectorAll('th[data-sort]'));
+
+        const raw = window.SP_BENCH_DATA;
+        if (!raw || !Array.isArray(raw.series)) {
+          statusEl.textContent = 'Failed to load data: window.SP_BENCH_DATA.series was not found in ./series-data.js.';
+          statusEl.classList.add('is-error');
+          tbody.replaceChildren(emptyRow('Local catalogue bundle (./series-data.js) could not be loaded.'));
+          [pFirst, pPrev, pNext, pLast].forEach((b) => { b.disabled = true; });
+          return;
+        }
+
+        const rows = raw.series.map((item, idx) => {
+          const year = parseYear(item && item.year);
+          const group = str(item && item.group);
+          const congeneric = Boolean(item && item.congeneric);
+          const spans100Fold = Boolean(item && item.spans100Fold);
+          const smallDescriptive = Boolean(item && item.smallDescriptive);
+          const exp3dCount = parseCount(item && item.exp3dCount) || 0;
+          const resVal = item && typeof item.resolution === 'number' && Number.isFinite(item.resolution)
+            ? item.resolution : null;
+          const row = {
+            _idx: idx,
+            id: str(item && item.id),
+            title: str(item && item.title),
+            year,
+            yearBasis: str(item && item.yearBasis),
+            documentType: str(item && item.documentType),
+            assay: str(item && item.assay),
+            endpoint: str(item && item.endpoint),
+            ligandCount: parseCount(item && item.ligandCount),
+            congeneric,
+            spans100Fold,
+            smallDescriptive,
+            exp3dCount,
+            accession: str(item && item.accession),
+            target: str(item && item.target),
+            species: str(item && item.species),
+            pdb: str(item && item.pdb),
+            resolution: resVal,
+            group,
+            groupEvidence: str(item && item.groupEvidence),
+            authors: str(item && item.authors),
+            journal: str(item && item.journal),
+            doi: str(item && item.doi),
+            pmid: str(item && item.pmid),
+            patent: str(item && item.patent),
+            document: str(item && item.document),
+            sourceUrl: str(item && item.sourceUrl),
+            assayUrl: str(item && item.assayUrl)
+          };
+          const yTok = year === null ? 'unknown dataset unavailable' : String(year);
+          const gTok = group ? `${group} ${row.groupEvidence}` : 'unassigned unknown';
+          const tagTok = [
+            congeneric ? 'hit-to-lead congeneric analog' : '',
+            spans100Fold ? '100-fold span' : '',
+            exp3dCount > 0 ? '3d crystal contact' : '',
+            smallDescriptive ? 'small descriptive' : ''
+          ].join(' ');
+          row._search = norm([
+            row.id, stripInlineTags(row.title), yTok, row.yearBasis, row.documentType,
+            row.assay, row.endpoint, row.accession, row.target, row.species,
+            row.pdb, gTok, tagTok, row.authors, row.journal, row.doi, row.pmid, row.patent, row.document
+          ].join(' '));
+          return row;
+        });
+
+        const counts = raw.counts || {};
+        let yKnownCalc = 0, yUnknownCalc = 0, gKnownCalc = 0;
+        let h2lCalc = 0, spanCalc = 0, h2lSpanCalc = 0, exp3dCalc = 0, smallCalc = 0, ge10Calc = 0;
+        const epCounts = new Map();
+        const grpCounts = new Map();
+        const yearMap = new Map();
+        let unknownYearCount = 0;
+
+        for (const r of rows) {
+          if (r.year === null) { yUnknownCalc++; unknownYearCount++; }
+          else { yKnownCalc++; yearMap.set(r.year, (yearMap.get(r.year) || 0) + 1); }
+          if (r.endpoint) epCounts.set(r.endpoint, (epCounts.get(r.endpoint) || 0) + 1);
+          if (r.group) { gKnownCalc++; grpCounts.set(r.group, (grpCounts.get(r.group) || 0) + 1); }
+          if (r.congeneric) h2lCalc++;
+          if (r.spans100Fold) spanCalc++;
+          if (r.congeneric && r.spans100Fold) h2lSpanCalc++;
+          if (r.exp3dCount > 0) exp3dCalc++;
+          if (r.smallDescriptive) smallCalc++;
+          if (r.ligandCount != null && r.ligandCount >= 10) ge10Calc++;
+        }
+
+        const yearDist = new Map();
+        let distUnknown = 0;
+        if (Array.isArray(raw.years) && raw.years.length > 0) {
+          for (const entry of raw.years) {
+            const y = parseYear(entry && entry.year);
+            const c = parseCount(entry && entry.series) || 0;
+            if (y === null) distUnknown += c;
+            else yearDist.set(y, (yearDist.get(y) || 0) + c);
+          }
+        } else {
+          for (const [y, c] of yearMap) yearDist.set(y, c);
+          distUnknown = unknownYearCount;
+        }
+
+        const cSeries = parseCount(counts.series) ?? rows.length;
+        const cLigands = parseCount(counts.ligands);
+        const cRecords = parseCount(counts.records);
+        const cProteins = parseCount(counts.proteins);
+        const cYearKnown = parseCount(counts.yearKnown) ?? yKnownCalc;
+        const cYearUnknown = parseCount(counts.yearUnknown) ?? yUnknownCalc;
+        const cGroupKnown = parseCount(counts.groupKnown) ?? gKnownCalc;
+        const cH2l = parseCount(counts.congeneric) ?? h2lCalc;
+        const cExp3d = parseCount(counts.exp3dSeries) ?? exp3dCalc;
+
+        $('m-series').textContent = fmt(cSeries);
+        $('m-h2l-sub').textContent = `Hit-to-lead: ${fmt(cH2l)}`;
+        $('m-ligands').textContent = fmt(cLigands);
+        $('m-records').textContent = fmt(cRecords);
+        $('m-proteins').textContent = fmt(cProteins);
+        $('m-3d-sub').textContent = `${fmt(cExp3d)} series w/ 3D contact`;
+        $('m-years').textContent = `${fmt(cYearKnown)} / ${fmt(cYearUnknown)}`;
+        $('m-groups').textContent = fmt(cGroupKnown);
+
+        const addOpt = (parent, val, label) => {
+          const opt = el('option', '', label);
+          opt.value = val;
+          parent.appendChild(opt);
+        };
+
+        const yearsDesc = Array.from(yearDist.entries()).sort((a, b) => b[0] - a[0]);
+        addOpt(yearSel, '__known__', `Publication year known (${fmt(yKnownCalc)})`);
+        addOpt(yearSel, '__unknown__', `No publication year / dataset (${fmt(yUnknownCalc)})`);
+        for (const [y, c] of yearsDesc) addOpt(yearSel, String(y), `${y} (${fmt(c)})`);
+
+        Array.from(epCounts.entries())
+          .sort((a, b) => COLLATOR.compare(a[0], b[0]))
+          .forEach(([ep, c]) => addOpt(epSel, ep, `${ep} (${fmt(c)})`));
+
+        addOpt(subSel, 'hit_to_lead', `Hit-to-lead / congeneric (${fmt(h2lCalc)})`);
+        addOpt(subSel, 'spans_100_fold', `100-fold affinity span, ΔpK ≥ 2 (${fmt(spanCalc)})`);
+        addOpt(subSel, 'h2l_and_100', `Hit-to-lead & ΔpK ≥ 2 (${fmt(h2lSpanCalc)})`);
+        addOpt(subSel, 'exp3d', `Experimental 3D ligand contact ≤ 5 Å (${fmt(exp3dCalc)})`);
+        addOpt(subSel, 'n_ge_10', `Series size n ≥ 10 (${fmt(ge10Calc)})`);
+        addOpt(subSel, 'small_descriptive', `Small descriptive, n = 5–9 (${fmt(smallCalc)})`);
+
+        addOpt(grpSel, 'status:known', `Attributed group / program (${fmt(gKnownCalc)})`);
+        addOpt(grpSel, 'status:unknown', `Unassigned group (${fmt(rows.length - gKnownCalc)})`);
+        if (grpCounts.size > 0) {
+          const og = el('optgroup');
+          og.label = 'Specific group / provider / program';
+          Array.from(grpCounts.entries())
+            .sort((a, b) => (b[1] - a[1]) || COLLATOR.compare(a[0], b[0]))
+            .forEach(([g, c]) => addOpt(og, `exact:${g}`, `${g} (${fmt(c)})`));
+          grpSel.appendChild(og);
+        }
+
+        const state = {
+          q: '', year: '', endpoint: '', subset: '', group: '',
+          sortKey: 'year', sortDir: 'desc', page: 1, pageSize: 50
+        };
+
+        const histEntries = Array.from(yearDist.entries())
+          .sort((a, b) => a[0] - b[0])
+          .map(([y, c]) => ({ val: String(y), label: String(y), count: c, unknown: false }));
+        if (distUnknown > 0) {
+          histEntries.push({ val: '__unknown__', label: 'No year (dataset)', count: distUnknown, unknown: true });
+        }
+        const barEls = [];
+        if (histEntries.length > 0) {
+          const maxC = Math.max(1, ...histEntries.map((d) => d.count));
+          const numYears = histEntries.filter((d) => !d.unknown);
+          const spanText = numYears.length
+            ? `${numYears[0].label}–${numYears[numYears.length - 1].label} · Dataset-only: ${fmt(distUnknown)}`
+            : `Dataset-only: ${fmt(distUnknown)}`;
+          histMeta.textContent = spanText;
+          const frag = document.createDocumentFragment();
+          for (const d of histEntries) {
+            const btn = el('button', d.unknown ? 'hist-bar is-unknown' : 'hist-bar');
+            btn.type = 'button';
+            btn.style.height = `${Math.max(7, Math.round((d.count / maxC) * 100))}%`;
+            btn.title = `${d.label}: ${fmt(d.count)} series`;
+            btn.setAttribute('aria-label', `${d.label}: ${fmt(d.count)} series`);
+            btn.setAttribute('aria-pressed', 'false');
+            btn.dataset.val = d.val;
+            btn.addEventListener('click', () => {
+              state.year = state.year === d.val ? '' : d.val;
+              yearSel.value = state.year;
+              state.page = 1;
+              render();
+            });
+            barEls.push(btn);
+            frag.appendChild(btn);
+          }
+          histBars.replaceChildren(frag);
+          histBox.hidden = false;
+        }
+
+        function compareRows(a, b, key, dir) {
+          const mul = dir === 'desc' ? -1 : 1;
+          if (key === 'year' || key === 'ligandCount') {
+            const av = a[key], bv = b[key];
+            const am = av === null, bm = bv === null;
+            if (am !== bm) return am ? 1 : -1;
+            if (!am && av !== bv) return (av - bv) * mul;
+            return a._idx - b._idx;
+          }
+          const av = a[key], bv = b[key];
+          const am = !av, bm = !bv;
+          if (am !== bm) return am ? 1 : -1;
+          if (!am) {
+            const cmp = COLLATOR.compare(av, bv);
+            if (cmp !== 0) return cmp * mul;
+          }
+          return a._idx - b._idx;
+        }
+
+        function syncSortUi() {
+          sortSel.value = state.sortKey;
+          dirBtn.textContent = state.sortDir === 'desc' ? 'Descending ↓' : 'Ascending ↑';
+          for (const th of sortHeaders) {
+            const k = th.dataset.sort;
+            const ind = th.querySelector('.sort-ind');
+            if (k === state.sortKey) {
+              th.setAttribute('aria-sort', state.sortDir === 'desc' ? 'descending' : 'ascending');
+              if (ind) ind.textContent = state.sortDir === 'desc' ? '↓' : '↑';
+            } else {
+              th.setAttribute('aria-sort', 'none');
+              if (ind) ind.textContent = '↕';
+            }
+          }
+        }
+
+        function buildRow(r) {
+          const tr = el('tr');
+
+          const tdYear = el('td');
+          tdYear.dataset.label = 'Publication year';
+          tdYear.appendChild(r.year !== null ? el('span', 'num-strong', String(r.year)) : el('span', 'badge badge-muted', 'Dataset'));
+          if (r.year !== null) tdYear.appendChild(el('div', 'sub', r.documentType === 'PATENT' ? 'Patent' : 'Publication'));
+          tr.appendChild(tdYear);
+
+          const tdAssay = el('td');
+          tdAssay.dataset.label = 'Assay & Tags';
+          const head = el('div', 'cell-head');
+          const aLabel = r.assay || r.id || '—';
+          const aLink = extLink(r.assayUrl, aLabel, 'mono', false);
+          head.appendChild(aLink || el('span', 'mono', aLabel));
+          if (r.endpoint) head.appendChild(el('span', 'badge badge-ep', r.endpoint));
+          tdAssay.appendChild(head);
+          if (r.id && r.id !== aLabel) tdAssay.appendChild(el('div', 'sub mono', r.id));
+          const tags = el('div', 'tag-row');
+          if (r.congeneric) tags.appendChild(el('span', 'badge badge-h2l', 'Hit-to-lead'));
+          if (r.spans100Fold) tags.appendChild(el('span', 'badge', 'ΔpK ≥ 2'));
+          if (r.exp3dCount > 0) tags.appendChild(el('span', 'badge badge-3d', `3D ×${r.exp3dCount}`));
+          if (r.smallDescriptive) tags.appendChild(el('span', 'badge badge-muted', 'Small (5–9)'));
+          if (tags.childNodes.length) tdAssay.appendChild(tags);
+          tr.appendChild(tdAssay);
+
+          const tdTarget = el('td');
+          tdTarget.dataset.label = 'Target & Witness';
+          tdTarget.appendChild(el('div', 'cell-main', r.target || '—'));
+          const metaParts = [];
+          if (r.accession) metaParts.push(r.accession);
+          if (r.species) metaParts.push(r.species);
+          if (r.pdb) metaParts.push(r.resolution != null ? `PDB: ${r.pdb} (${r.resolution.toFixed(2)} Å)` : `PDB: ${r.pdb}`);
+          if (metaParts.length) tdTarget.appendChild(el('div', 'sub', metaParts.join(' · ')));
+          tr.appendChild(tdTarget);
+
+          const tdSize = el('td', 'num-col');
+          tdSize.dataset.label = 'Ligands';
+          tdSize.appendChild(el('span', 'num-strong', fmt(r.ligandCount)));
+          tr.appendChild(tdSize);
+
+          const tdGrp = el('td');
+          tdGrp.dataset.label = 'Measurement Group';
+          tdGrp.appendChild(r.group ? el('div', 'cell-main', r.group) : el('span', 'muted', 'Unassigned'));
+          const evidenceLabels = {
+            named_team_and_method: 'Named team & assay method',
+            named_provider_in_study: 'Named provider in study',
+            named_program_in_source: 'Named program in source',
+            matched_reviewed_series: 'Matched reviewed series'
+          };
+          if (evidenceLabels[r.groupEvidence]) tdGrp.appendChild(el('div', 'sub', evidenceLabels[r.groupEvidence]));
+          tr.appendChild(tdGrp);
+
+          const tdDoc = el('td');
+          tdDoc.dataset.label = 'Source Document';
+          const docMain = el('div', 'cell-main');
+          const sLink = extLink(r.sourceUrl, r.title || 'Source document', '', true);
+          if (sLink) {
+            docMain.appendChild(sLink);
+          } else if (r.title) {
+            window.spBenchAppendRichText(docMain, r.title);
+          } else {
+            docMain.textContent = '—';
+          }
+          tdDoc.appendChild(docMain);
+          if (r.journal) tdDoc.appendChild(el('div', 'sub', r.journal));
+          tdDoc.appendChild(window.spBenchPublication(r));
+          tr.appendChild(tdDoc);
+
+          return tr;
+        }
+
+        function render() {
+          syncSortUi();
+          for (const b of barEls) {
+            const active = b.dataset.val === state.year;
+            b.classList.toggle('is-active', active);
+            b.setAttribute('aria-pressed', active ? 'true' : 'false');
+          }
+
+          const tokens = norm(state.q).split(/\s+/).filter(Boolean);
+          const filtered = rows.filter((r) => {
+            if (state.year === '__known__' && r.year === null) return false;
+            if (state.year === '__unknown__' && r.year !== null) return false;
+            if (state.year && state.year !== '__known__' && state.year !== '__unknown__' && r.year !== Number(state.year)) return false;
+            if (state.endpoint && r.endpoint !== state.endpoint) return false;
+            if (state.subset === 'hit_to_lead' && !r.congeneric) return false;
+            if (state.subset === 'spans_100_fold' && !r.spans100Fold) return false;
+            if (state.subset === 'h2l_and_100' && !(r.congeneric && r.spans100Fold)) return false;
+            if (state.subset === 'exp3d' && r.exp3dCount <= 0) return false;
+            if (state.subset === 'n_ge_10' && !(r.ligandCount != null && r.ligandCount >= 10)) return false;
+            if (state.subset === 'small_descriptive' && !r.smallDescriptive) return false;
+            if (state.group === 'status:known' && !r.group) return false;
+            if (state.group === 'status:unknown' && r.group) return false;
+            if (state.group.startsWith('exact:') && r.group !== state.group.slice(6)) return false;
+            if (tokens.length && !tokens.every((t) => r._search.includes(t))) return false;
+            return true;
+          });
+
+          filtered.sort((a, b) => compareRows(a, b, state.sortKey, state.sortDir));
+
+          const total = filtered.length;
+          const totalPages = Math.max(1, Math.ceil(total / state.pageSize));
+          if (state.page > totalPages) state.page = totalPages;
+          if (state.page < 1) state.page = 1;
+
+          const start = (state.page - 1) * state.pageSize;
+          const slice = filtered.slice(start, start + state.pageSize);
+
+          if (slice.length === 0) {
+            tbody.replaceChildren(emptyRow('No series match the selected filters.'));
+          } else {
+            const frag = document.createDocumentFragment();
+            for (const r of slice) frag.appendChild(buildRow(r));
+            tbody.replaceChildren(frag);
+          }
+
+          const from = total ? start + 1 : 0;
+          const to = start + slice.length;
+          statusEl.textContent = `${fmt(total)} / ${fmt(rows.length)} series matched · Showing ${fmt(from)}–${fmt(to)}`;
+          pagerInfo.textContent = `Page ${fmt(state.page)} / ${fmt(totalPages)} (${fmt(total)} series)`;
+          pInput.max = String(totalPages);
+          pInput.value = String(state.page);
+          pTotal.textContent = `/ ${fmt(totalPages)}`;
+          pFirst.disabled = state.page <= 1;
+          pPrev.disabled = state.page <= 1;
+          pNext.disabled = state.page >= totalPages;
+          pLast.disabled = state.page >= totalPages;
+        }
+
+        let searchTimer = null;
+        qInput.addEventListener('input', () => {
+          clearTimeout(searchTimer);
+          searchTimer = setTimeout(() => {
+            state.q = qInput.value;
+            state.page = 1;
+            render();
+          }, 120);
+        });
+        yearSel.addEventListener('change', () => { state.year = yearSel.value; state.page = 1; render(); });
+        epSel.addEventListener('change', () => { state.endpoint = epSel.value; state.page = 1; render(); });
+        subSel.addEventListener('change', () => { state.subset = subSel.value; state.page = 1; render(); });
+        grpSel.addEventListener('change', () => { state.group = grpSel.value; state.page = 1; render(); });
+        sortSel.addEventListener('change', () => {
+          state.sortKey = sortSel.value;
+          state.sortDir = (state.sortKey === 'year' || state.sortKey === 'ligandCount') ? 'desc' : 'asc';
+          state.page = 1;
+          render();
+        });
+        dirBtn.addEventListener('click', () => {
+          state.sortDir = state.sortDir === 'desc' ? 'asc' : 'desc';
+          state.page = 1;
+          render();
+        });
+        sizeSel.addEventListener('change', () => {
+          state.pageSize = Number(sizeSel.value) || 50;
+          state.page = 1;
+          render();
+        });
+        resetBtn.addEventListener('click', () => {
+          qInput.value = '';
+          yearSel.value = '';
+          epSel.value = '';
+          subSel.value = '';
+          grpSel.value = '';
+          sizeSel.value = '50';
+          Object.assign(state, {
+            q: '', year: '', endpoint: '', subset: '', group: '',
+            sortKey: 'year', sortDir: 'desc', page: 1, pageSize: 50
+          });
+          render();
+        });
+
+        for (const th of sortHeaders) {
+          const btn = th.querySelector('.sort-btn');
+          if (!btn) continue;
+          btn.addEventListener('click', () => {
+            const key = th.dataset.sort;
+            if (state.sortKey === key) {
+              state.sortDir = state.sortDir === 'desc' ? 'asc' : 'desc';
+            } else {
+              state.sortKey = key;
+              state.sortDir = (key === 'year' || key === 'ligandCount') ? 'desc' : 'asc';
+            }
+            state.page = 1;
+            render();
+          });
+        }
+
+        const goPage = (n) => {
+          const maxP = Number(pInput.max) || 1;
+          state.page = Math.min(maxP, Math.max(1, Math.trunc(n) || 1));
+          render();
+        };
+        pFirst.addEventListener('click', () => goPage(1));
+        pPrev.addEventListener('click', () => goPage(state.page - 1));
+        pNext.addEventListener('click', () => goPage(state.page + 1));
+        pLast.addEventListener('click', () => goPage(Number(pInput.max) || 1));
+        pInput.addEventListener('change', () => goPage(Number(pInput.value)));
+
+        render();
+      }
+
+      if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+      else init();
+    })();
+  </script>
+</body>
+</html>

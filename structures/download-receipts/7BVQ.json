@@ -1,0 +1,11 @@
+{
+  "id": "7BVQ",
+  "file": "mmcif/7BVQ.cif.gz",
+  "bytes": 220806,
+  "sha256_gzip": "923780eb63d36cdac829c6aa968bee4c2ba47483dfe8e3353bb06d96b539f18f",
+  "sha256_decompressed": "619b5796587131abfb24c8a02bc902616db41cd02bfc30e73a179351ae465977",
+  "source_url": "https://files.rcsb.org/download/7BVQ.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 16:54:40 GMT",
+  "etag": "\"d5f4bed201c4ed7aadea83ecb0fdeb1b-gz\"",
+  "obtained_utc": "2026-12-01T04:43:03Z"
+}

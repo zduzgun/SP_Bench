@@ -1,0 +1,11 @@
+{
+  "id": "3LU9",
+  "file": "mmcif/3LU9.cif.gz",
+  "bytes": 298369,
+  "sha256_gzip": "64e34caf06eb4b3195075d3c5996c337f9313071ae8854d13092622d2dac8c18",
+  "sha256_decompressed": "e696ec8f029e6eb7aa3816b018d23f7b4ef838f50a7f46b1f1662894d8646bb5",
+  "source_url": "https://files.rcsb.org/download/3LU9.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:23:15 GMT",
+  "etag": "\"3ebd76cc478c7b7caa613626362f9280-gz\"",
+  "obtained_utc": "2026-12-01T04:42:15Z"
+}

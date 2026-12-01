@@ -1,0 +1,11 @@
+{
+  "id": "1MKX",
+  "file": "mmcif/1MKX.cif.gz",
+  "bytes": 140993,
+  "sha256_gzip": "ac72c37fc6019a6c8bb61c9075b17c290406d73bf864d3749ed1e063ba1703b2",
+  "sha256_decompressed": "4600f9aa377a8b26dae88c4a12af6c2f63b0fd03e8cbbbba310a314d337fc788",
+  "source_url": "https://files.rcsb.org/download/1MKX.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:25:02 GMT",
+  "etag": "\"35b8491115e270024b0e5417a52bdc6d-gz\"",
+  "obtained_utc": "2026-12-01T04:41:54Z"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "1MRQ",
+  "file": "mmcif/1MRQ.cif.gz",
+  "bytes": 88957,
+  "sha256_gzip": "7316a24bdf9e528135dd51077081789eac2880be933e27aa00bc0bdb853495c2",
+  "sha256_decompressed": "2df13f434dd1c52e16a3582fa0eb992ece4ea67f2f39f3995613a5ebe129cc50",
+  "source_url": "https://files.rcsb.org/download/1MRQ.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:25:32 GMT",
+  "etag": "\"cf003663e2178a9089d154dfb86ab63a-gz\"",
+  "obtained_utc": "2026-12-01T04:41:54Z"
+}

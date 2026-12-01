@@ -1,0 +1,27 @@
+{
+  "series": 7487,
+  "series_with_group_or_program": 501,
+  "unique_ligands_with_group_or_program": 525,
+  "groups": {
+    "source_document_and_assay": {
+      "series": 6986,
+      "distinct_ligands": 73709
+    },
+    "named_provider_in_study": {
+      "series": 285,
+      "distinct_ligands": 39
+    },
+    "named_team_and_method": {
+      "series": 184,
+      "distinct_ligands": 221
+    },
+    "named_program_in_source": {
+      "series": 23,
+      "distinct_ligands": 134
+    },
+    "matched_reviewed_series": {
+      "series": 9,
+      "distinct_ligands": 158
+    }
+  }
+}

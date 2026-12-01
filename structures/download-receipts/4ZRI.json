@@ -1,0 +1,11 @@
+{
+  "id": "4ZRI",
+  "file": "mmcif/4ZRI.cif.gz",
+  "bytes": 261406,
+  "sha256_gzip": "a3b585d8b85cdc05eecaa9ac4025e95505a1d317bb4cea3dc3d5136668f813b0",
+  "sha256_decompressed": "ef8bc33c3de431c5ab52cc8acee87f55fb1c78b02b604983af94940577c40c60",
+  "source_url": "https://files.rcsb.org/download/4ZRI.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:57:23 GMT",
+  "etag": "\"9353ec91aa5677d72c49e3444e8640c5-gz\"",
+  "obtained_utc": "2026-12-01T04:42:36Z"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "47LZ",
+  "file": "mmcif/47LZ.cif.gz",
+  "bytes": 168442,
+  "sha256_gzip": "a37de1f721ffa1c83739437b6a7755e8c39899ccd896d8e24a4fdc12d8abe55e",
+  "sha256_decompressed": "ae28b1d2caa9992ab065b70b3d2b20b67af5258b1234c8cfde36e66f34ebcb06",
+  "source_url": "https://files.rcsb.org/download/47LZ.cif.gz",
+  "last_modified": "Sat, 21 Nov 2026 21:45:42 GMT",
+  "etag": "\"a34d531326efe4469d550ea24390364e-gz\"",
+  "obtained_utc": "2026-12-01T04:42:22Z"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "4NIF",
+  "file": "mmcif/4NIF.cif.gz",
+  "bytes": 582870,
+  "sha256_gzip": "b7647b3c69eb5c9c24071f6862f00e95c8e87fe38a1641d97da4dde38d7d19e1",
+  "sha256_decompressed": "4fd8ddda2d75e5b55be96e2a36b9238a09755c57018ca6b2b2d00170f187aa5b",
+  "source_url": "https://files.rcsb.org/download/4NIF.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:27:25 GMT",
+  "etag": "\"4faef331ac76768c639c81947ec9423d-gz\"",
+  "obtained_utc": "2026-12-01T04:42:30Z"
+}

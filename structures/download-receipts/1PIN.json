@@ -1,0 +1,11 @@
+{
+  "id": "1PIN",
+  "file": "mmcif/1PIN.cif.gz",
+  "bytes": 52024,
+  "sha256_gzip": "ccf2ba0de059d8a5ffe7b334795f354d20e4c6a5744129fd07d3fbc64ad43047",
+  "sha256_decompressed": "3060c3ca9dfff3af572d754a50c819eb400dfa0e9bf9065e72e1175f3814e375",
+  "source_url": "https://files.rcsb.org/download/1PIN.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:32:33 GMT",
+  "etag": "\"57c697c23c9c6c67efbdb3af252b3188-gz\"",
+  "obtained_utc": "2026-12-01T04:41:58Z"
+}

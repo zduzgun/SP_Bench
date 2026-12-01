@@ -1,0 +1,11 @@
+{
+  "id": "4MQS",
+  "file": "mmcif/4MQS.cif.gz",
+  "bytes": 95300,
+  "sha256_gzip": "6d65a5d89b20c928b7d1b4d9bef4fc1ce2cef0b432672fc1329e89a1a07c8e1e",
+  "sha256_decompressed": "ffa02f41badf80f86e1e961933835269ac1d88989faf8922105ddf8ee649fa6d",
+  "source_url": "https://files.rcsb.org/download/4MQS.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:25:29 GMT",
+  "etag": "\"cf2d50a59ed18b30d0e07622a6790368-gz\"",
+  "obtained_utc": "2026-12-01T04:42:29Z"
+}

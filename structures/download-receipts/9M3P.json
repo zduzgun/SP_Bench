@@ -1,0 +1,11 @@
+{
+  "id": "9M3P",
+  "file": "mmcif/9M3P.cif.gz",
+  "bytes": 181380,
+  "sha256_gzip": "fc8f318cda4a5e9152a825e05308116d41f72c2ea725729cabcb912816b79751",
+  "sha256_decompressed": "bdfb9be2593593477ab030c4b3786f77f625cc281a068a0b8646b46fea5ec3fc",
+  "source_url": "https://files.rcsb.org/download/9M3P.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:23:55 GMT",
+  "etag": "\"1df93ad3f1a2e81a5121c69b8bcc8c5e-gz\"",
+  "obtained_utc": "2026-12-01T04:43:18Z"
+}

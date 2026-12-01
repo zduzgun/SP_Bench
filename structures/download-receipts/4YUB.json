@@ -1,0 +1,11 @@
+{
+  "id": "4YUB",
+  "file": "mmcif/4YUB.cif.gz",
+  "bytes": 204307,
+  "sha256_gzip": "20d0a8dbf6445d1f12d743975bedd69306c16d6e31877d8a378b48b854bff163",
+  "sha256_decompressed": "1295478b679f9894400a0247f2f47132d16f818117c6a94131e06d6083251d12",
+  "source_url": "https://files.rcsb.org/download/4YUB.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:55:07 GMT",
+  "etag": "\"4d3bfa442aaaa8af907b5a8c3870a25c-gz\"",
+  "obtained_utc": "2026-12-01T04:42:35Z"
+}

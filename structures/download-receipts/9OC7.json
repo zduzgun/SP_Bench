@@ -1,0 +1,11 @@
+{
+  "id": "9OC7",
+  "file": "mmcif/9OC7.cif.gz",
+  "bytes": 246276,
+  "sha256_gzip": "3993013c3c8cea5ec933b5394df76617f2f3cb6ef170b8bb721e9764a24bf5ef",
+  "sha256_decompressed": "9692fb570b11d895cef6ff5a9c17237af731f00235dd5dfee31801cedc2acf2c",
+  "source_url": "https://files.rcsb.org/download/9OC7.cif.gz",
+  "last_modified": "Sat, 20 Dec 2025 09:44:48 GMT",
+  "etag": "\"2964e77ff3c1a32fc515f505b426cdb3-gz\"",
+  "obtained_utc": "2026-12-01T04:43:19Z"
+}

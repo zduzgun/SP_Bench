@@ -1,0 +1,11 @@
+{
+  "id": "4NEE",
+  "file": "mmcif/4NEE.cif.gz",
+  "bytes": 1076427,
+  "sha256_gzip": "39ee53a3f3047bf1058fcc5342a7fbdc2470e167a7163b305c8c78edf2ac784f",
+  "sha256_decompressed": "aeba529bea164bb85d4d48dc0ceeef15b2656e7197e0b29a2b91d3601fd506d6",
+  "source_url": "https://files.rcsb.org/download/4NEE.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:27:10 GMT",
+  "etag": "\"d310e77dc385eda1a253009efab69c39-gz\"",
+  "obtained_utc": "2026-12-01T04:42:30Z"
+}

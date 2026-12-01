@@ -1,0 +1,11 @@
+{
+  "id": "1C5M",
+  "file": "mmcif/1C5M.cif.gz",
+  "bytes": 160052,
+  "sha256_gzip": "ab5782e918c5e2a8092543ba7aa668007e8c61c61809dc49e6ba898057a9771b",
+  "sha256_decompressed": "f68e3862def8dfcb17ab3b651155cc2bc7efc5e2c31c097a73585fb16e40bafc",
+  "source_url": "https://files.rcsb.org/download/1C5M.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 16:55:23 GMT",
+  "etag": "\"d464131b17069926d375e3d8bfb8ae60-gz\"",
+  "obtained_utc": "2026-12-01T04:41:47Z"
+}

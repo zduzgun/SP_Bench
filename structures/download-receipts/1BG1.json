@@ -1,0 +1,11 @@
+{
+  "id": "1BG1",
+  "file": "mmcif/1BG1.cif.gz",
+  "bytes": 144327,
+  "sha256_gzip": "c93071a32b755598f7c0c96a0daa5f6d27a97b1a988500bb484c33150a644633",
+  "sha256_decompressed": "13f8f1189596586a9ac03c450905d5ac619ec8e298fc2025e31afb7d8f9978fb",
+  "source_url": "https://files.rcsb.org/download/1BG1.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 16:53:27 GMT",
+  "etag": "\"3b8d276112ef2defd891096116df4213-gz\"",
+  "obtained_utc": "2026-12-01T04:41:46Z"
+}

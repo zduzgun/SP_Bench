@@ -1,0 +1,11 @@
+{
+  "id": "9EJW",
+  "file": "mmcif/9EJW.cif.gz",
+  "bytes": 92051,
+  "sha256_gzip": "082ef4367cf4049749b4d8db549a7604cfe46134d25af337838800203a3165a8",
+  "sha256_decompressed": "fa58673dd404e4f05778159d10f6a2473c571850e4494d33bb0d6bdc3b81f0a6",
+  "source_url": "https://files.rcsb.org/download/9EJW.cif.gz",
+  "last_modified": "Fri, 27 Mar 2026 21:14:59 GMT",
+  "etag": "\"8756dfe4579601e523fd934399b134a8-gz\"",
+  "obtained_utc": "2026-12-01T04:43:16Z"
+}

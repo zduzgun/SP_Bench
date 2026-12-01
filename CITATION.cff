@@ -1,0 +1,55 @@
+cff-version: 1.2.0
+title: "SP_Bench: Spearman-Pearson Benchmark for Within-Assay Ligand Affinity Ranking"
+message: "If you use SP_Bench in your research, please cite this repository along with ChEMBL 37, wwPDB, SIFTS, and the primary experimental sources."
+type: dataset
+version: "1.0.0"
+date-released: "2026-12-01"
+authors:
+  - family-names: "Düzgün"
+    given-names: "Zekeriya"
+repository-code: "https://github.com/zduzgun/SP_Bench"
+url: "https://github.com/zduzgun/SP_Bench"
+license: MIT
+keywords:
+  - molecular docking
+  - binding affinity
+  - virtual screening
+  - scoring functions
+  - benchmark
+  - ChEMBL
+  - Spearman correlation
+  - Pearson correlation
+  - Kendall tau
+references:
+  - type: article
+    title: "ChEMBL: towards direct deposition of bioassay data"
+    authors:
+      - family-names: "Mendez"
+        given-names: "David"
+      - family-names: "Gaulton"
+        given-names: "Anna"
+      - family-names: "Bento"
+        given-names: "A. Patrícia"
+    journal: "Nucleic Acids Research"
+    year: 2019
+    volume: 47
+    issue: "D1"
+    start: "D930"
+    end: "D940"
+    doi: "10.1093/nar/gky1075"
+  - type: article
+    title: "SIFTS: updated Structure Integration with Function, Taxonomy and Sequences resource allows 40-fold increase in coverage of structure-based annotations for proteins"
+    authors:
+      - family-names: "Dana"
+        given-names: "Jose M."
+      - family-names: "Gutmanas"
+        given-names: "Aleksandras"
+      - family-names: "Tyagi"
+        given-names: "Nidhi"
+    journal: "Nucleic Acids Research"
+    year: 2019
+    volume: 47
+    issue: "D1"
+    start: "D482"
+    end: "D489"
+    doi: "10.1093/nar/gky1114"

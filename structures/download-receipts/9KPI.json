@@ -1,0 +1,11 @@
+{
+  "id": "9KPI",
+  "file": "mmcif/9KPI.cif.gz",
+  "bytes": 137103,
+  "sha256_gzip": "3af2e43c20fffd4ea9c0c97904a730fe2c53477f5844b246096ac52e97e7a7ed",
+  "sha256_decompressed": "cd8a39e091d13b0132d502720d2c63437ad8a6a89ccd32e9acdb6bc5904dfb5e",
+  "source_url": "https://files.rcsb.org/download/9KPI.cif.gz",
+  "last_modified": "Sat, 27 Sep 2025 06:40:26 GMT",
+  "etag": "\"fe12e1115b63858d1ea2b9b75d7b22cd-gz\"",
+  "obtained_utc": "2026-12-01T04:43:18Z"
+}

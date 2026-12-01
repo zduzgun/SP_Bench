@@ -1,0 +1,11 @@
+{
+  "id": "7YQE",
+  "file": "mmcif/7YQE.cif.gz",
+  "bytes": 154681,
+  "sha256_gzip": "d7602d4008941e1c88ca8b17d7c9e909868ce6d6573e530ece517cbe384e067f",
+  "sha256_decompressed": "f472efff0572cdfdf4498bd2595c5f83420f7601822bbc1ed0d1f3e0d9bb06f6",
+  "source_url": "https://files.rcsb.org/download/7YQE.cif.gz",
+  "last_modified": "Sat, 28 Feb 2026 07:57:54 GMT",
+  "etag": "\"01beca10f87416652cca997a989f20e4-gz\"",
+  "obtained_utc": "2026-12-01T04:43:10Z"
+}

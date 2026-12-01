@@ -1,0 +1,11 @@
+{
+  "id": "3G0W",
+  "file": "mmcif/3G0W.cif.gz",
+  "bytes": 70438,
+  "sha256_gzip": "68a9db367fc302175fa99706455226d3f5ecedcb1ed5eb76202e57e92a100c6e",
+  "sha256_decompressed": "d23248aab8e2405334e51a3b847647aa9d50ca7138b35cd5978e37a5bce869c3",
+  "source_url": "https://files.rcsb.org/download/3G0W.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:07:23 GMT",
+  "etag": "\"6949246a2d20c6ebbc7eda21952df0d1-gz\"",
+  "obtained_utc": "2026-12-01T04:42:12Z"
+}

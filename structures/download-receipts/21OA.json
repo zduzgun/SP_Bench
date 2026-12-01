@@ -1,0 +1,11 @@
+{
+  "id": "21OA",
+  "file": "mmcif/21OA.cif.gz",
+  "bytes": 479118,
+  "sha256_gzip": "191e297b0938936d8dcf17b6cc0751b6d1e2551f1526f5ce2b6d562f9c475813",
+  "sha256_decompressed": "a8ebf08deb9ec339d6bcd0f001af309d1a0b680761260573e44dec5f252e1fed",
+  "source_url": "https://files.rcsb.org/download/21OA.cif.gz",
+  "last_modified": "Sat, 24 Oct 2026 06:01:44 GMT",
+  "etag": "\"2546cd2db50bbc11e12374b722af16f1-gz\"",
+  "obtained_utc": "2026-12-01T04:42:01Z"
+}

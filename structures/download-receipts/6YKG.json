@@ -1,0 +1,11 @@
+{
+  "id": "6YKG",
+  "file": "mmcif/6YKG.cif.gz",
+  "bytes": 223991,
+  "sha256_gzip": "ad05a7e9a807c12002c6148c8399ef8558762c3667f6fc3b59564ce98e0fdb3a",
+  "sha256_decompressed": "3a82bdaba9e3b78453ce97560432cd3dc39e6209705c24ec7abb5ab1f99c075a",
+  "source_url": "https://files.rcsb.org/download/6YKG.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:54:32 GMT",
+  "etag": "\"e13fee84634e7979b774525980ce5a6e-gz\"",
+  "obtained_utc": "2026-12-01T04:43:02Z"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "5DVX",
+  "file": "mmcif/5DVX.cif.gz",
+  "bytes": 252682,
+  "sha256_gzip": "c3d230264dd632dfc2267c8a1586d352f5d3d4642b5b7f15df0c0872a5df8b64",
+  "sha256_decompressed": "81a2893b6d155bad170e740e6d43a14f958723fd0f905f21cba0240241429e9d",
+  "source_url": "https://files.rcsb.org/download/5DVX.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:00:50 GMT",
+  "etag": "\"c68cd31a0aaa179250bf8bea6d8a2a56-gz\"",
+  "obtained_utc": "2026-12-01T04:42:37Z"
+}

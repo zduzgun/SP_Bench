@@ -1,0 +1,11 @@
+{
+  "id": "5YWY",
+  "file": "mmcif/5YWY.cif.gz",
+  "bytes": 309502,
+  "sha256_gzip": "c3a4450386a0e2168ec3211856cb91a8eaf5f674f9bb2dd57d29a5f1746b59e7",
+  "sha256_decompressed": "c20469a2742c498edbaffa81d32786e7328eb778c7c7f26426172ffec3bf8341",
+  "source_url": "https://files.rcsb.org/download/5YWY.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:55:16 GMT",
+  "etag": "\"d0eefb87c16a6624c59bd551acf178e1-gz\"",
+  "obtained_utc": "2026-12-01T04:42:48Z"
+}

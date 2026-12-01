@@ -1,0 +1,11 @@
+{
+  "id": "6D0A",
+  "file": "mmcif/6D0A.cif.gz",
+  "bytes": 220358,
+  "sha256_gzip": "1ffd4ca0f886cdee731afc2ee871a4fe5d6a7a75eeb585b7a1c5547bb0e49969",
+  "sha256_decompressed": "ef65e999831687d8df24cdf74424f3e675fb2b0a9ff67fcceda7cc9b032fb3c0",
+  "source_url": "https://files.rcsb.org/download/6D0A.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 16:58:24 GMT",
+  "etag": "\"a6833906590b6231d5303c97309f6ffe-gz\"",
+  "obtained_utc": "2026-12-01T04:42:50Z"
+}

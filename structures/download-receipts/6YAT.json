@@ -1,0 +1,11 @@
+{
+  "id": "6YAT",
+  "file": "mmcif/6YAT.cif.gz",
+  "bytes": 245330,
+  "sha256_gzip": "2ce643676b7dcbb625ff6e91b9e173c0028bcbae5fe912eefbbe4fea5aa4882b",
+  "sha256_decompressed": "c35797909745140179f278f33bab65eec6a7c929ce28848743d1f9d86800d385",
+  "source_url": "https://files.rcsb.org/download/6YAT.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:53:56 GMT",
+  "etag": "\"7d302fb5ebfd1a9558aa6a25c4d8e46b-gz\"",
+  "obtained_utc": "2026-12-01T04:43:02Z"
+}

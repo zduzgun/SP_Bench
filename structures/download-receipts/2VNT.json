@@ -1,0 +1,11 @@
+{
+  "id": "2VNT",
+  "file": "mmcif/2VNT.cif.gz",
+  "bytes": 337807,
+  "sha256_gzip": "eeccfb13b3f1b71ed5593bab105e679553279e59339dd8ceb67f6f43eebfbd82",
+  "sha256_decompressed": "c096df401fb825b351c7b0ff6f355caa97cf5eff8525680eb12947e922e11d64",
+  "source_url": "https://files.rcsb.org/download/2VNT.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:47:38 GMT",
+  "etag": "\"cb83d44971eb326790fc06c6a81941fc-gz\"",
+  "obtained_utc": "2026-12-01T04:42:06Z"
+}

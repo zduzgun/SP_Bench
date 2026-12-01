@@ -1,0 +1,11 @@
+{
+  "id": "4KFN",
+  "file": "mmcif/4KFN.cif.gz",
+  "bytes": 424619,
+  "sha256_gzip": "c1ab5337b307a493418ce3883eb9dd3fe96c0b599c6a91b2c2be22ff04c8e855",
+  "sha256_decompressed": "639a8cdebde12396a868fa403a10c436cbd348262a59eb1390ab1dee5065430e",
+  "source_url": "https://files.rcsb.org/download/4KFN.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:19:43 GMT",
+  "etag": "\"2f956513cacddb21463e56260038dcc2-gz\"",
+  "obtained_utc": "2026-12-01T04:42:28Z"
+}

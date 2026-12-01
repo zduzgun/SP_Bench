@@ -1,0 +1,11 @@
+{
+  "id": "CCD",
+  "file": "ccd/components.cif.gz",
+  "bytes": 121205181,
+  "sha256_gzip": "2cd246269e8ab1d48a4e6ba640b6a926a2523f71209fb1667a4724f0192a7396",
+  "sha256_decompressed": "381c4b94747d3097ccee9b641a9d69e6530e920b5ce279b2ac9afbbfbbfae0bb",
+  "source_url": "https://files.wwpdb.org/pub/pdb/data/monomers/components.cif.gz",
+  "last_modified": "Sat, 21 Nov 2026 19:46:54 GMT",
+  "etag": "\"b7bdd58f385bff136a2bbca6508f49d1-15\"",
+  "obtained_utc": "2026-12-01T04:41:59Z"
+}

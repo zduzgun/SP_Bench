@@ -1,0 +1,11 @@
+{
+  "id": "1ETA",
+  "file": "mmcif/1ETA.cif.gz",
+  "bytes": 70837,
+  "sha256_gzip": "f507dbc0fd9c6428e03ada41fe7337dd184a155fdf68896f1f1e5954885e197f",
+  "sha256_decompressed": "b3b6a6d8e266335b125057ae3d52ebb4c8d09ace736387c51763a93574dc0eb5",
+  "source_url": "https://files.rcsb.org/download/1ETA.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:03:38 GMT",
+  "etag": "\"e31d2398dcd795e0dd364d718deb0039-gz\"",
+  "obtained_utc": "2026-12-01T04:41:47Z"
+}

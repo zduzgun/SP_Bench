@@ -1,0 +1,11 @@
+{
+  "id": "3E4C",
+  "file": "mmcif/3E4C.cif.gz",
+  "bytes": 125259,
+  "sha256_gzip": "2cfb784e9fa7e2eb1728424f8eb850939bdb2dd848a971169a8ef8960f165119",
+  "sha256_decompressed": "96e0e12d8f7bbf9aacd41cdbce79536bef55357a7b76598a4d97e89bde932130",
+  "source_url": "https://files.rcsb.org/download/3E4C.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:01:33 GMT",
+  "etag": "\"7889dc0ba92918e0d32041d18d388bf3-gz\"",
+  "obtained_utc": "2026-12-01T04:42:12Z"
+}

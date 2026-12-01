@@ -1,0 +1,11 @@
+{
+  "id": "5EBZ",
+  "file": "mmcif/5EBZ.cif.gz",
+  "bytes": 1622555,
+  "sha256_gzip": "29f043cbca26069a5335ed29d3b4cc96eef71a2e64306eb79706b8a184eb5f36",
+  "sha256_decompressed": "72f2fb1a04a0a4f999214e82b90a87eb89c77c57380f13c7930096b4a6ac52b3",
+  "source_url": "https://files.rcsb.org/download/5EBZ.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:02:10 GMT",
+  "etag": "\"28a2f3652fd7e0678d54e47bb19f6347-gz\"",
+  "obtained_utc": "2026-12-01T04:42:37Z"
+}

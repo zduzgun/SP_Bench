@@ -1,0 +1,11 @@
+{
+  "id": "4YFI",
+  "file": "mmcif/4YFI.cif.gz",
+  "bytes": 434328,
+  "sha256_gzip": "d9e51427fe074893ce620f499d1b17d4d64c8fdbb19caf884c13759af368bd65",
+  "sha256_decompressed": "2e596b9c15f717641b06f262b247520331d057dc17cf3f27b9dce98e0aebbac2",
+  "source_url": "https://files.rcsb.org/download/4YFI.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:54:12 GMT",
+  "etag": "\"1446f00dd699ad11ac15344937bf2069-gz\"",
+  "obtained_utc": "2026-12-01T04:42:35Z"
+}

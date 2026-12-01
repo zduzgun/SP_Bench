@@ -1,0 +1,11 @@
+{
+  "id": "1IE9",
+  "file": "mmcif/1IE9.cif.gz",
+  "bytes": 70795,
+  "sha256_gzip": "6183cda56f518fa788132d6b238a6f15415aea66b0962daed412f0c5baa60376",
+  "sha256_decompressed": "e431491f15b6da859bf42a4a0db0b7b46fa1a2e5db93a79e36fb692bd4d4ecd8",
+  "source_url": "https://files.rcsb.org/download/1IE9.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:14:16 GMT",
+  "etag": "\"ecd8cb09cf7373fe00a30c8a650d0cde-gz\"",
+  "obtained_utc": "2026-12-01T04:41:51Z"
+}

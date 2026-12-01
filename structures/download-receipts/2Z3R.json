@@ -1,0 +1,11 @@
+{
+  "id": "2Z3R",
+  "file": "mmcif/2Z3R.cif.gz",
+  "bytes": 317598,
+  "sha256_gzip": "5991d0c2fbbc98265e822f3978cd74abff5b743011bfe7ce1200f7a3a14381d3",
+  "sha256_decompressed": "45a2693d7fe8f6dd711aa6925731aceb68a91b7c8160182093018de5ac906c53",
+  "source_url": "https://files.rcsb.org/download/2Z3R.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:55:44 GMT",
+  "etag": "\"21d3894ff07547c7b096687b24aae63e-gz\"",
+  "obtained_utc": "2026-12-01T04:42:09Z"
+}

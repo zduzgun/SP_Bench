@@ -1,0 +1,11 @@
+{
+  "id": "7N3T",
+  "file": "mmcif/7N3T.cif.gz",
+  "bytes": 419820,
+  "sha256_gzip": "769ece2d129e311856b6a094172ede3dcf46a05ba1366b4960f55df579cfb7e1",
+  "sha256_decompressed": "ff336ae8e59d347abdba39e8453bb5f8ecf3fe318f7d50f0ff923cd0441e0a40",
+  "source_url": "https://files.rcsb.org/download/7N3T.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:26:26 GMT",
+  "etag": "\"fd58691c966e00fac8fe3d788aa7bc6d-gz\"",
+  "obtained_utc": "2026-12-01T04:43:07Z"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "3D80",
+  "file": "mmcif/3D80.cif.gz",
+  "bytes": 67618,
+  "sha256_gzip": "ebd170cec48f2ff2924943569503ef10d2a04e8ac3f2e47db27d70fbc6c45a7e",
+  "sha256_decompressed": "b6878bbf8f7781da88a18762bd55eb8a7941fdd2e1af0f82841fd9351edf0b3d",
+  "source_url": "https://files.rcsb.org/download/3D80.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 16:59:00 GMT",
+  "etag": "\"8117b6dfc2aa099b579dd69899f374d0-gz\"",
+  "obtained_utc": "2026-12-01T04:42:11Z"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "9FMR",
+  "file": "mmcif/9FMR.cif.gz",
+  "bytes": 2097675,
+  "sha256_gzip": "641d9c76fc5099f2a10bf6a1f6e3a0e9a3ac9f226297663c6272645f1712d157",
+  "sha256_decompressed": "a16da741a933b9f75bf73a814a04d5d41e6a8cf32395f97036ce2526efb053ce",
+  "source_url": "https://files.rcsb.org/download/9FMR.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:06:13 GMT",
+  "etag": "\"a49a22d50469364adf1f01c1f829e923-gz\"",
+  "obtained_utc": "2026-12-01T04:43:18Z"
+}

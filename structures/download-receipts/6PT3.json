@@ -1,0 +1,11 @@
+{
+  "id": "6PT3",
+  "file": "mmcif/6PT3.cif.gz",
+  "bytes": 309197,
+  "sha256_gzip": "904bb09a5cff4555746a845cd793c57e19684c1852bb13839ac201ec0d9e7ae6",
+  "sha256_decompressed": "878bc475653f68362113bc99224f977d62e4f8881359816c83818058dd3d2f58",
+  "source_url": "https://files.rcsb.org/download/6PT3.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:33:25 GMT",
+  "etag": "\"475b736cc3a0304491d03a013d2b816e-gz\"",
+  "obtained_utc": "2026-12-01T04:42:57Z"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "1BZY",
+  "file": "mmcif/1BZY.cif.gz",
+  "bytes": 194024,
+  "sha256_gzip": "08f9e194f20261e8c47dcc955a6dae6e5e336a3f18adbe7e81ece6adecec776f",
+  "sha256_decompressed": "82e90c02ab0cbc6e549ea2d40f76d013c59fcd80f0c68b59f3821c1c8a78c9f0",
+  "source_url": "https://files.rcsb.org/download/1BZY.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 16:54:56 GMT",
+  "etag": "\"9fab4b1894a2c85521c704e3acd9e32f-gz\"",
+  "obtained_utc": "2026-12-01T04:41:46Z"
+}

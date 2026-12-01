@@ -1,0 +1,11 @@
+{
+  "id": "4COF",
+  "file": "mmcif/4COF.cif.gz",
+  "bytes": 706515,
+  "sha256_gzip": "36244741fe744fa25af43d9c2e7214f551b9491994533089657b67353a3d05fe",
+  "sha256_decompressed": "1c3a16edfdc8bc2e7f549d1520fd15d15f270513ce07dac83cc721653a823079",
+  "source_url": "https://files.rcsb.org/download/4COF.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 16:57:15 GMT",
+  "etag": "\"58c32b198368fbf7d7e2e8b54d2d6a63-gz\"",
+  "obtained_utc": "2026-12-01T04:42:23Z"
+}

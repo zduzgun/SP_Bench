@@ -1,0 +1,11 @@
+{
+  "id": "27RD",
+  "file": "mmcif/27RD.cif.gz",
+  "bytes": 280439,
+  "sha256_gzip": "7bd7c6e1a84c617a1a1485fb6b2ead58c0e2d459c7ff3b6730fc0f1a98f0f005",
+  "sha256_decompressed": "a981845fc802f6ae77d53e33c7c752b7924ff15cefe93c9a9a2dd4ada13b14c8",
+  "source_url": "https://files.rcsb.org/download/27RD.cif.gz",
+  "last_modified": "Sat, 18 Jul 2026 05:21:29 GMT",
+  "etag": "\"19e27c46fcba8871b12434389db5f757-gz\"",
+  "obtained_utc": "2026-12-01T04:42:01Z"
+}

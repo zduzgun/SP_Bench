@@ -1,0 +1,11 @@
+{
+  "id": "2ETR",
+  "file": "mmcif/2ETR.cif.gz",
+  "bytes": 176853,
+  "sha256_gzip": "f742f7c815e4f001829f6e7f61f7e57d5de0dd0702a06833cec05a32376c1209",
+  "sha256_decompressed": "27253e6ee25c3894cfcfa93fc2bad15d8f293da33ab107a18f6efbeca1e81e0c",
+  "source_url": "https://files.rcsb.org/download/2ETR.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:03:39 GMT",
+  "etag": "\"ffe789239d02fb4728aa85342ed593d3-gz\"",
+  "obtained_utc": "2026-12-01T04:42:02Z"
+}

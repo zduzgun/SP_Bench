@@ -1,0 +1,11 @@
+{
+  "id": "5O0Y",
+  "file": "mmcif/5O0Y.cif.gz",
+  "bytes": 141343,
+  "sha256_gzip": "173533ee8ceaa7897863a8a9616f5e6830b1258ea3fd554129ace0c49098022c",
+  "sha256_decompressed": "70fc136dbe2a812549b5e7d31336db9c5d00d6b30a63bf553848423360b9006d",
+  "source_url": "https://files.rcsb.org/download/5O0Y.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:28:37 GMT",
+  "etag": "\"a12e750284ec5abdc595fc693a6c722e-gz\"",
+  "obtained_utc": "2026-12-01T04:42:43Z"
+}

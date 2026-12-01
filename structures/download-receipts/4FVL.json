@@ -1,0 +1,11 @@
+{
+  "id": "4FVL",
+  "file": "mmcif/4FVL.cif.gz",
+  "bytes": 192004,
+  "sha256_gzip": "6aaf351b9226cd18ad03494a496e12f2094d4cf367b43b7dce2bd3da3ffbe6a8",
+  "sha256_decompressed": "01a11125896ec2634b95cff08b9c12f30b581b5b13b0d96e7b9ec125d557d7d9",
+  "source_url": "https://files.rcsb.org/download/4FVL.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:06:57 GMT",
+  "etag": "\"0f524171fd657bb18e9c48d9994c7cba-gz\"",
+  "obtained_utc": "2026-12-01T04:42:25Z"
+}

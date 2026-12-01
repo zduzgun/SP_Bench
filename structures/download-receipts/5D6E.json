@@ -1,0 +1,11 @@
+{
+  "id": "5D6E",
+  "file": "mmcif/5D6E.cif.gz",
+  "bytes": 193321,
+  "sha256_gzip": "dcc3567c276c9dccca6de8c9ca23ef6635afef0875333c8266fff449cae6563a",
+  "sha256_decompressed": "0e3d03c03c67f5b8bdfc25465b375565b1f635e6a7be581cd6660fea1041627e",
+  "source_url": "https://files.rcsb.org/download/5D6E.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 16:58:52 GMT",
+  "etag": "\"597edb907f941c176033a3a6dcd1713b-gz\"",
+  "obtained_utc": "2026-12-01T04:42:37Z"
+}

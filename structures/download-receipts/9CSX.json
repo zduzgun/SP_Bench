@@ -1,0 +1,11 @@
+{
+  "id": "9CSX",
+  "file": "mmcif/9CSX.cif.gz",
+  "bytes": 132881,
+  "sha256_gzip": "a9827961bbe7cc85580dcd28ceb1ef425625a8cc8184b9340d93d73698fd184e",
+  "sha256_decompressed": "ceedb1a332fe0a6694bc67a1a65e506e6e447dac42f32f2984510451c4a8814c",
+  "source_url": "https://files.rcsb.org/download/9CSX.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 16:57:44 GMT",
+  "etag": "\"4a9fe646e2a0ec873b9f5cf59b8f86d3-gz\"",
+  "obtained_utc": "2026-12-01T04:43:15Z"
+}

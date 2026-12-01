@@ -1,0 +1,11 @@
+{
+  "id": "1BZM",
+  "file": "mmcif/1BZM.cif.gz",
+  "bytes": 70640,
+  "sha256_gzip": "22a66d840218716d172c566d9d9a20910ea664b3808bf82100a64d4da616d1e5",
+  "sha256_decompressed": "4c1264e859528b19d862fba3dbb177d7279c6b139fceb4d30e6e6f379a4d3c52",
+  "source_url": "https://files.rcsb.org/download/1BZM.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 16:54:55 GMT",
+  "etag": "\"77eacadffadd69e1f60c6a23bcf95b5c-gz\"",
+  "obtained_utc": "2026-12-01T04:41:46Z"
+}

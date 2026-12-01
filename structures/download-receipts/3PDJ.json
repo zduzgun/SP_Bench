@@ -1,0 +1,11 @@
+{
+  "id": "3PDJ",
+  "file": "mmcif/3PDJ.cif.gz",
+  "bytes": 128050,
+  "sha256_gzip": "995db677a30d02d6389d177773da5ab54151bc967bf9f5064883782feafca4ff",
+  "sha256_decompressed": "ccd95d04a44d58bafa7bdebcf8e6030218b876a7b08573c275842e489dcce66c",
+  "source_url": "https://files.rcsb.org/download/3PDJ.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:32:12 GMT",
+  "etag": "\"352f7a60d478d9dd9a9346f7c5a4f965-gz\"",
+  "obtained_utc": "2026-12-01T04:42:17Z"
+}

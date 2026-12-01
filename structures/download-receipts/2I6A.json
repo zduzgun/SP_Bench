@@ -1,0 +1,11 @@
+{
+  "id": "2I6A",
+  "file": "mmcif/2I6A.cif.gz",
+  "bytes": 290192,
+  "sha256_gzip": "828c07723e85631097adf24ace40397550b69214542b386b8eedb5450b55f951",
+  "sha256_decompressed": "e247e2d22a47845dce6ce248d8dcf99c430e949de34bfa80eb9130d2e358db48",
+  "source_url": "https://files.rcsb.org/download/2I6A.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:13:41 GMT",
+  "etag": "\"732a421bb416e446f213169da1d68fe4-gz\"",
+  "obtained_utc": "2026-12-01T04:42:03Z"
+}

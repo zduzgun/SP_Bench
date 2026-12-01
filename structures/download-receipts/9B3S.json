@@ -1,0 +1,11 @@
+{
+  "id": "9B3S",
+  "file": "mmcif/9B3S.cif.gz",
+  "bytes": 139491,
+  "sha256_gzip": "6c43c13566f465b2c0f98eef029ca825d33f0755ce18510182c34783fe154e94",
+  "sha256_decompressed": "f8546e45441f5d748dc3fa8352804cb669ea09da19dbb1e3c1d1b68a0227f900",
+  "source_url": "https://files.rcsb.org/download/9B3S.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 16:52:31 GMT",
+  "etag": "\"57eb55ebd8649b31330fa8e1c9de8bd7-gz\"",
+  "obtained_utc": "2026-12-01T04:43:15Z"
+}

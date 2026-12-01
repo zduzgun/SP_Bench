@@ -1,0 +1,11 @@
+{
+  "id": "9D50",
+  "file": "mmcif/9D50.cif.gz",
+  "bytes": 288533,
+  "sha256_gzip": "893c84f3646ccb9b00cbd92b686ea4550a27b9f40c13c90ed12fae6973d82f9b",
+  "sha256_decompressed": "9f8b0c199a81732241d58ef8a15c90cab3f0e486dc4afeb7f79b1bd7990798c2",
+  "source_url": "https://files.rcsb.org/download/9D50.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 16:58:49 GMT",
+  "etag": "\"b7aecf075419bb59bbb90d5bd7c09773-gz\"",
+  "obtained_utc": "2026-12-01T04:43:16Z"
+}

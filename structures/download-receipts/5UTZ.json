@@ -1,0 +1,11 @@
+{
+  "id": "5UTZ",
+  "file": "mmcif/5UTZ.cif.gz",
+  "bytes": 899166,
+  "sha256_gzip": "c69db88cbdecfc0aed56958991bec18d10899992d6728eeb07bdcf8d61be7121",
+  "sha256_decompressed": "7e5c14b1075e75994cf8bcdd58e1af22cdf893f14df145df183bedca50d49939",
+  "source_url": "https://files.rcsb.org/download/5UTZ.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:45:30 GMT",
+  "etag": "\"f6e5b2aaa03661e867af9e47fdd9a762-gz\"",
+  "obtained_utc": "2026-12-01T04:42:46Z"
+}

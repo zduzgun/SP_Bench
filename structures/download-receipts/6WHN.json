@@ -1,0 +1,11 @@
+{
+  "id": "6WHN",
+  "file": "mmcif/6WHN.cif.gz",
+  "bytes": 340121,
+  "sha256_gzip": "259cf1b767931dad8c6eb3e16ae74db2f35594b3f4b5de0b2d75680dcb8bc6a9",
+  "sha256_decompressed": "8a98f6dc0683885af08094648fa18860f6bb66ff94626223b3f83c3b53d413fa",
+  "source_url": "https://files.rcsb.org/download/6WHN.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:49:40 GMT",
+  "etag": "\"de757e3448327c1226b5336bb4d7ff66-gz\"",
+  "obtained_utc": "2026-12-01T04:43:01Z"
+}

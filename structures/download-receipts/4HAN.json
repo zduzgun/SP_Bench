@@ -1,0 +1,11 @@
+{
+  "id": "4HAN",
+  "file": "mmcif/4HAN.cif.gz",
+  "bytes": 266078,
+  "sha256_gzip": "18014c872e779c18ad57792d639e62034501568b6d057b7dc361361465b21e73",
+  "sha256_decompressed": "200d2d323e58d32404c50e78ab7b846f5fe5d3fde80a5a5084b5a5db09aed0de",
+  "source_url": "https://files.rcsb.org/download/4HAN.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:11:07 GMT",
+  "etag": "\"4c850eb8e71b2e8c43d19c7a1767fc23-gz\"",
+  "obtained_utc": "2026-12-01T04:42:26Z"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "2AAX",
+  "file": "mmcif/2AAX.cif.gz",
+  "bytes": 130049,
+  "sha256_gzip": "7781a9a736c2918eac94d054b6e739c365057fef9d86b50d37d265df7a9a39fe",
+  "sha256_decompressed": "3535c5e89dccc2b4f911d15b77c312829a2bc062df54924e5d7fa0e50aafe9c8",
+  "source_url": "https://files.rcsb.org/download/2AAX.cif.gz",
+  "last_modified": "Sat, 28 Feb 2026 07:52:49 GMT",
+  "etag": "\"0a2dbc6e43b6c260ba34a6c3d230b603-gz\"",
+  "obtained_utc": "2026-12-01T04:42:00Z"
+}

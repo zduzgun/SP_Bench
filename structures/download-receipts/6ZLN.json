@@ -1,0 +1,11 @@
+{
+  "id": "6ZLN",
+  "file": "mmcif/6ZLN.cif.gz",
+  "bytes": 167862,
+  "sha256_gzip": "e8641ca85603ddc16dbcb1b6a4505d8645656c0eb994a9b85975c0ac55289402",
+  "sha256_decompressed": "c727835c2fb04c136b8d934275ec84b61911b7cab7d82753d318cccdd631047c",
+  "source_url": "https://files.rcsb.org/download/6ZLN.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:56:59 GMT",
+  "etag": "\"7f5d616e8bbb2576310f1781b398af6f-gz\"",
+  "obtained_utc": "2026-12-01T04:43:03Z"
+}

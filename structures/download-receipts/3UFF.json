@@ -1,0 +1,11 @@
+{
+  "id": "3UFF",
+  "file": "mmcif/3UFF.cif.gz",
+  "bytes": 80054,
+  "sha256_gzip": "861e6178031c6f694a4099409b75f9c3bc9c3ae30181ba790a7d5a35250bb76a",
+  "sha256_decompressed": "42e99bab6c7ffc85b9a2ff41930728d9a719a25f7312598d3f0b9a9353b53206",
+  "source_url": "https://files.rcsb.org/download/3UFF.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:44:35 GMT",
+  "etag": "\"a89f50621d72e6d358ac7689d862b05d-gz\"",
+  "obtained_utc": "2026-12-01T04:42:20Z"
+}

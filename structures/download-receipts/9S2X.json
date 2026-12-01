@@ -1,0 +1,11 @@
+{
+  "id": "9S2X",
+  "file": "mmcif/9S2X.cif.gz",
+  "bytes": 179818,
+  "sha256_gzip": "228538a5f787781ab663cb7fb06781cb2b22ff5f01702a21db9ee225d22af00a",
+  "sha256_decompressed": "86f2e10e3d4c90e5810325eb9cac50c6d79aa544107f1c875d9145c893609a04",
+  "source_url": "https://files.rcsb.org/download/9S2X.cif.gz",
+  "last_modified": "Sun, 10 May 2026 11:37:39 GMT",
+  "etag": "\"86e04a0b93a3b0b869d881a217a5da45-gz\"",
+  "obtained_utc": "2026-12-01T04:43:20Z"
+}

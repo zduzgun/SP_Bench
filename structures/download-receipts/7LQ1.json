@@ -1,0 +1,11 @@
+{
+  "id": "7LQ1",
+  "file": "mmcif/7LQ1.cif.gz",
+  "bytes": 495224,
+  "sha256_gzip": "1ef84c9f2c391cd15d0a188a014a75c0dfe0a65cc2434a46803b294cb045f203",
+  "sha256_decompressed": "c203374a7c5643f247d9655d420f608e752ed152421a060ddabe00e1446d96d9",
+  "source_url": "https://files.rcsb.org/download/7LQ1.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:23:00 GMT",
+  "etag": "\"a068ae161fa5d61cc42a3877b2fb3d0e-gz\"",
+  "obtained_utc": "2026-12-01T04:43:06Z"
+}

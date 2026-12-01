@@ -1,0 +1,11 @@
+{
+  "id": "7RY1",
+  "file": "mmcif/7RY1.cif.gz",
+  "bytes": 537223,
+  "sha256_gzip": "a7f6228b3453c7517a7b4bb6446671e7036e5698f4a59a40f8e8288e7f94d7a1",
+  "sha256_decompressed": "4c7e9d93949f1293dd322d54ee9687ee5c0e768720432625df16ccb682315093",
+  "source_url": "https://files.rcsb.org/download/7RY1.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:39:10 GMT",
+  "etag": "\"f8a3db24ae265bbccdc6f321ffd1c4c2-gz\"",
+  "obtained_utc": "2026-12-01T04:43:08Z"
+}

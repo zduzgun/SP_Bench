@@ -1,0 +1,11 @@
+{
+  "id": "4BB9",
+  "file": "mmcif/4BB9.cif.gz",
+  "bytes": 145492,
+  "sha256_gzip": "312f26d3f63d38e226339a7ae213b6653815667bff53a3dcc9d0c65a6a8fcc47",
+  "sha256_decompressed": "a6dd72f11ba5bb718f30ea2d2135b01666b16c7c1496373eb46dd8bd501c2077",
+  "source_url": "https://files.rcsb.org/download/4BB9.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 16:53:06 GMT",
+  "etag": "\"5e5a9dc8ca73c6040cd53c8945cf3c62-gz\"",
+  "obtained_utc": "2026-12-01T04:42:23Z"
+}

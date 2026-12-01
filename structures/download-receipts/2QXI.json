@@ -1,0 +1,11 @@
+{
+  "id": "2QXI",
+  "file": "mmcif/2QXI.cif.gz",
+  "bytes": 120106,
+  "sha256_gzip": "be2a7b42b87bfb34187c10b299c885c7c89000b35f7aabc5265c0a30caf5a97d",
+  "sha256_decompressed": "c9ee73b8275a065d19892264cb82629dc997551c2b98d75a4cf55d17790468b4",
+  "source_url": "https://files.rcsb.org/download/2QXI.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:36:25 GMT",
+  "etag": "\"3e9607cc486e1876a8780f61bf59176c-gz\"",
+  "obtained_utc": "2026-12-01T04:42:05Z"
+}

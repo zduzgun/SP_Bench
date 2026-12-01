@@ -1,0 +1,11 @@
+{
+  "id": "2JAM",
+  "file": "mmcif/2JAM.cif.gz",
+  "bytes": 262708,
+  "sha256_gzip": "da49200264d16e145d6682a82b23da53ec668cdcdabc74fbd09df7cd5271a4da",
+  "sha256_decompressed": "dec78b8a4430365f6cd260cb97308bf864770d6c47b6416243a2b40e58d53584",
+  "source_url": "https://files.rcsb.org/download/2JAM.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:16:33 GMT",
+  "etag": "\"c481d47af2cb7177f2fb7b9813e3b86d-gz\"",
+  "obtained_utc": "2026-12-01T04:42:04Z"
+}

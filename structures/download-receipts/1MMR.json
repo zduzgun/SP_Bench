@@ -1,0 +1,11 @@
+{
+  "id": "1MMR",
+  "file": "mmcif/1MMR.cif.gz",
+  "bytes": 49419,
+  "sha256_gzip": "c6f2dd26f152a0a764760681282286e874c73a296d63bb558ea28679436e9907",
+  "sha256_decompressed": "d3a32b3f0b2c05d0db22369b225783fb49bb975a65c40a0b7705abd283c57a6e",
+  "source_url": "https://files.rcsb.org/download/1MMR.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:25:10 GMT",
+  "etag": "\"3bac109282669fa4c268a94f908117a9-gz\"",
+  "obtained_utc": "2026-12-01T04:41:55Z"
+}

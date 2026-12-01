@@ -1,0 +1,11 @@
+{
+  "id": "8EG3",
+  "file": "mmcif/8EG3.cif.gz",
+  "bytes": 249777,
+  "sha256_gzip": "4d4c32ccb93a56b02a5b58cde003124cd03e40c7af55512a30e5d48e17dad8ba",
+  "sha256_decompressed": "123af937d8c1346fb6bc2d840d84d5c49a707e73460825a8e62d59104ac30519",
+  "source_url": "https://files.rcsb.org/download/8EG3.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:02:35 GMT",
+  "etag": "\"b268159139567884659c41cea5c5de5a-gz\"",
+  "obtained_utc": "2026-12-01T04:43:12Z"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "6N50",
+  "file": "mmcif/6N50.cif.gz",
+  "bytes": 642652,
+  "sha256_gzip": "d1def33a548764456c436eeb9c9a990aacca0de2318f93fd0022dfff1888a427",
+  "sha256_decompressed": "16d846ac16c7668d8d21437a530620cc16ffffd87daa8ec08ae0f68882d49d0e",
+  "source_url": "https://files.rcsb.org/download/6N50.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:26:33 GMT",
+  "etag": "\"7a46715096b2763bed66d7ffda998b74-gz\"",
+  "obtained_utc": "2026-12-01T04:42:56Z"
+}

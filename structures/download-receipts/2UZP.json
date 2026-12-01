@@ -1,0 +1,11 @@
+{
+  "id": "2UZP",
+  "file": "mmcif/2UZP.cif.gz",
+  "bytes": 122488,
+  "sha256_gzip": "4c2657a209acd6d3a2d5c6ca3ef6ea224914b8caece2722c46c1a9b5e55a49a6",
+  "sha256_decompressed": "b4d40f11f897aa8f8f79528af4a34210c43dece3f881649c675fdffc4ff060d5",
+  "source_url": "https://files.rcsb.org/download/2UZP.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:45:55 GMT",
+  "etag": "\"f5c2a423773ae5ad5a8b60a0fa793187-gz\"",
+  "obtained_utc": "2026-12-01T04:42:06Z"
+}

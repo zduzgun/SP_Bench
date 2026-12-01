@@ -1,0 +1,16 @@
+{
+  "series": 181,
+  "accessions": 105,
+  "different_ligands": 132,
+  "pdb_entries": 384,
+  "target_ligand_pairs": 243,
+  "named_groups": [
+    "Ambit Biosciences",
+    "Bristol Myers Squibb · Princeton",
+    "Ciulli group · Dundee / Cambridge",
+    "Kuster Lab",
+    "NIMH Psychoactive Drug Screening Program",
+    "Philipps-Universität Marburg · Klebe group"
+  ],
+  "ligands_with_verified_representative_sdf_graph": 131
+}

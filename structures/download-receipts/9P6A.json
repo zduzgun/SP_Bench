@@ -1,0 +1,11 @@
+{
+  "id": "9P6A",
+  "file": "mmcif/9P6A.cif.gz",
+  "bytes": 118318,
+  "sha256_gzip": "93654a3068e4e4af7f610dd8a7ac0b492955ea7ae22ffc7654aa559bce63e221",
+  "sha256_decompressed": "2a0a16a73d42cd2aeb02b90f33253636714bc9bd80c8af9278a7a1068fa471f1",
+  "source_url": "https://files.rcsb.org/download/9P6A.cif.gz",
+  "last_modified": "Sat, 17 Jan 2026 10:26:55 GMT",
+  "etag": "\"d6eaafb004840ac4658cb88a1d0f5377-gz\"",
+  "obtained_utc": "2026-12-01T04:43:19Z"
+}

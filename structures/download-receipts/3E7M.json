@@ -1,0 +1,11 @@
+{
+  "id": "3E7M",
+  "file": "mmcif/3E7M.cif.gz",
+  "bytes": 203789,
+  "sha256_gzip": "2f7ef16ee1fd13d1e260b7c3cd3555756442b0dbe5efd8733eb52961b11d9257",
+  "sha256_decompressed": "e1efdfbcecc2c75fe24364bdb149a93dd9fd7f32428ffafc23910ee90f93b125",
+  "source_url": "https://files.rcsb.org/download/3E7M.cif.gz",
+  "last_modified": "Sun, 16 Aug 2026 00:46:54 GMT",
+  "etag": "\"5073f2105279ee296e6d484c93b2be74-gz\"",
+  "obtained_utc": "2026-12-01T04:42:11Z"
+}

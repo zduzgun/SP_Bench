@@ -1,0 +1,9 @@
+# Optional upstream wwPDB dictionary cache. Source URL and digest are tracked.
+/structures/ccd/components.cif.gz
+# Optional local workspaces for external downstream experiments.
+/external/
+/boltz/
+**/__pycache__/
+*.py[cod]
+*.part
+/external/*/work/

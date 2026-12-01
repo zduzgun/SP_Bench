@@ -1,0 +1,11 @@
+{
+  "id": "5XS2",
+  "file": "mmcif/5XS2.cif.gz",
+  "bytes": 151366,
+  "sha256_gzip": "c7dd897c5e4e46ff8fbcf747460f68f46c3db2e981166edf4e732a7174a2d831",
+  "sha256_decompressed": "4beae6e459130aba0c8af272efe18bb63b2bf8c10138d9fca47cc202858ff74a",
+  "source_url": "https://files.rcsb.org/download/5XS2.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:52:47 GMT",
+  "etag": "\"7ef85fb41887737e1120279a9b4ede80-gz\"",
+  "obtained_utc": "2026-12-01T04:42:47Z"
+}

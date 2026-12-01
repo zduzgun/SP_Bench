@@ -1,0 +1,11 @@
+{
+  "id": "5LHD",
+  "file": "mmcif/5LHD.cif.gz",
+  "bytes": 1569781,
+  "sha256_gzip": "2e3df5835c97b0e75d6c887daf5f9868774a909bd093f31ad285a165ab426584",
+  "sha256_decompressed": "675d45b4fd07d32ce0cce8a2fb13da0a0c485e1e09971a63f8fc44a0093bb615",
+  "source_url": "https://files.rcsb.org/download/5LHD.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:22:23 GMT",
+  "etag": "\"cadf25b30704d747e22aead51499aea9-gz\"",
+  "obtained_utc": "2026-12-01T04:42:43Z"
+}

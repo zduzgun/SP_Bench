@@ -1,0 +1,11 @@
+{
+  "id": "3FXX",
+  "file": "mmcif/3FXX.cif.gz",
+  "bytes": 89508,
+  "sha256_gzip": "c55a004eecd57ca12759d3fd483c8ea76b69aa67a6af3f49297a2ad3baa624b8",
+  "sha256_decompressed": "03a1d4f202d563baaa0dd2689aaf52dd8441a49ee0c220dca7cb45950b7ecff7",
+  "source_url": "https://files.rcsb.org/download/3FXX.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:07:07 GMT",
+  "etag": "\"9b9fd63bc39f743a8b7145685d67721c-gz\"",
+  "obtained_utc": "2026-12-01T04:42:13Z"
+}

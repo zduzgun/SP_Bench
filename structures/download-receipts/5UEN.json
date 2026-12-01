@@ -1,0 +1,11 @@
+{
+  "id": "5UEN",
+  "file": "mmcif/5UEN.cif.gz",
+  "bytes": 322599,
+  "sha256_gzip": "6ff20c44f59a4555c6a6e636f1ed7766357733dcef1334678ccdcffcd90c08b5",
+  "sha256_decompressed": "ea567b27c5fde6d91914ee9484efd5d2ecb433d64fad534dbd101152b0576a93",
+  "source_url": "https://files.rcsb.org/download/5UEN.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:44:32 GMT",
+  "etag": "\"80b032cb5e3041baf3bd74bbb5fa1a83-gz\"",
+  "obtained_utc": "2026-12-01T04:42:45Z"
+}

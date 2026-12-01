@@ -1,0 +1,11 @@
+{
+  "id": "7LV3",
+  "file": "mmcif/7LV3.cif.gz",
+  "bytes": 594607,
+  "sha256_gzip": "70c8399ade7e30f245ff64dcd6a3dc690bcfa4218a160a23bffe61bb674a738a",
+  "sha256_decompressed": "00ec0fa90c05cc09b549ac33140626509a91fd57093021cd92ece97c0ac2a598",
+  "source_url": "https://files.rcsb.org/download/7LV3.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:23:21 GMT",
+  "etag": "\"21a4da81369b71449b6390061b1a07cd-gz\"",
+  "obtained_utc": "2026-12-01T04:43:06Z"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "1TGS",
+  "file": "mmcif/1TGS.cif.gz",
+  "bytes": 66458,
+  "sha256_gzip": "a0ca0f51ba5ba4164acbb78b7098e3357b28c09f41ac4c1329c5f4e637dda49a",
+  "sha256_decompressed": "500e59973fdac35759f577dfd491d7a9c8218fa1133f21be416687454e595234",
+  "source_url": "https://files.rcsb.org/download/1TGS.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:42:14 GMT",
+  "etag": "\"535ee92fb6bffa7afe64d2ddb8ec0eff-gz\"",
+  "obtained_utc": "2026-12-01T04:41:58Z"
+}

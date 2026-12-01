@@ -1,0 +1,11 @@
+{
+  "id": "4IQR",
+  "file": "mmcif/4IQR.cif.gz",
+  "bytes": 312662,
+  "sha256_gzip": "cc76f04f2b6184dc81fca65e937ed1fa4c8ba1a9a493afcb17e2987d3269cac6",
+  "sha256_decompressed": "d2b80c980b277f85168af64b722d8d0ed99094feff6c3b8ad3d8fa852277fabc",
+  "source_url": "https://files.rcsb.org/download/4IQR.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:15:07 GMT",
+  "etag": "\"f137c64205bb043e0fcfe75965616ef7-gz\"",
+  "obtained_utc": "2026-12-01T04:42:27Z"
+}

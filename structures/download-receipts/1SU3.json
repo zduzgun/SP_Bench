@@ -1,0 +1,11 @@
+{
+  "id": "1SU3",
+  "file": "mmcif/1SU3.cif.gz",
+  "bytes": 199316,
+  "sha256_gzip": "19b46163a7ef98c4b6348b544e2a397cb9ce8b33e79fdf0960264c426ef3e5be",
+  "sha256_decompressed": "2f35f1790d574836deb4383a1920c12518e0f386e5a8c7f0021deafeeb7d0cc7",
+  "source_url": "https://files.rcsb.org/download/1SU3.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:40:58 GMT",
+  "etag": "\"220f7350cce94d5f1b9bf1ff8cc2f456-gz\"",
+  "obtained_utc": "2026-12-01T04:41:58Z"
+}

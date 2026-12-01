@@ -1,0 +1,11 @@
+{
+  "id": "4YXL",
+  "file": "mmcif/4YXL.cif.gz",
+  "bytes": 123906,
+  "sha256_gzip": "e63eab638dd8a9d046a31d54f4c0040296ca024804490aa28deaf8e7e729acca",
+  "sha256_decompressed": "5828bb20a3e26213e0982303768d02ccf95b6526a7647312da3593bfb908bbc4",
+  "source_url": "https://files.rcsb.org/download/4YXL.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:55:20 GMT",
+  "etag": "\"358889da27f9631937c55962b0a8732d-gz\"",
+  "obtained_utc": "2026-12-01T04:42:35Z"
+}

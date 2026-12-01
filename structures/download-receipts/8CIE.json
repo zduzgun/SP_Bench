@@ -1,0 +1,11 @@
+{
+  "id": "8CIE",
+  "file": "mmcif/8CIE.cif.gz",
+  "bytes": 155725,
+  "sha256_gzip": "e1ecfbca800b86401ea9f8ebe655a715e3f02166404a97606f4ab091e7a68679",
+  "sha256_decompressed": "f7046ba0253fe409a8f8133098d672c69fa650f96dfe803483ba94286ebf8a36",
+  "source_url": "https://files.rcsb.org/download/8CIE.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 16:56:40 GMT",
+  "etag": "\"d0ae2bff7f2542e1ee7da02372fdd351-gz\"",
+  "obtained_utc": "2026-12-01T04:43:11Z"
+}

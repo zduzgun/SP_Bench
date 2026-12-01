@@ -1,0 +1,11 @@
+{
+  "id": "6GVJ",
+  "file": "mmcif/6GVJ.cif.gz",
+  "bytes": 133380,
+  "sha256_gzip": "722e887cd8ecd2de92b7b742c7e23d01ea45c7e2b38025a705751526932e5d62",
+  "sha256_decompressed": "5c55ace341f27424774a12e2e6e15c19c71eba8f30e63f2bea3c49ed217244d5",
+  "source_url": "https://files.rcsb.org/download/6GVJ.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:09:56 GMT",
+  "etag": "\"6e8705dfd0792d2217327db4be26aabe-gz\"",
+  "obtained_utc": "2026-12-01T04:42:53Z"
+}

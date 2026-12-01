@@ -1,0 +1,11 @@
+{
+  "id": "5KXI",
+  "file": "mmcif/5KXI.cif.gz",
+  "bytes": 776904,
+  "sha256_gzip": "14d72b7825f8d719add4e84ad0b2177e5a2d63c5f23548998a919f0656fc1ba3",
+  "sha256_decompressed": "104863b9a01fadf941be0225e062d90a828a71c49698b1feb6c03bea0df17a83",
+  "source_url": "https://files.rcsb.org/download/5KXI.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:21:01 GMT",
+  "etag": "\"85d7e75687d1db4ccecf0f4b30a30e3f-gz\"",
+  "obtained_utc": "2026-12-01T04:42:41Z"
+}

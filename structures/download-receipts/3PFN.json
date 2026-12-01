@@ -1,0 +1,11 @@
+{
+  "id": "3PFN",
+  "file": "mmcif/3PFN.cif.gz",
+  "bytes": 490096,
+  "sha256_gzip": "7884947f59b5a631009de6ca0d68312012f581d04155738dda58541a47de3dbd",
+  "sha256_decompressed": "95508e270dee9109a516b8ecab44daef9414bccecec9f022a8003b371e35d3c5",
+  "source_url": "https://files.rcsb.org/download/3PFN.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:32:20 GMT",
+  "etag": "\"c75942c2f1a74e28af295bcfe163e760-gz\"",
+  "obtained_utc": "2026-12-01T04:42:18Z"
+}

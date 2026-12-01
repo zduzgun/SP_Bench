@@ -1,0 +1,11 @@
+{
+  "id": "7A79",
+  "file": "mmcif/7A79.cif.gz",
+  "bytes": 200011,
+  "sha256_gzip": "357b14825ded55c7e6318eb78fe154ea6732c47eb810d8e67f12666ae036e281",
+  "sha256_decompressed": "27f3de7618f891674eec46e67f98a818056d9875d4123ab401a080fad791c4ce",
+  "source_url": "https://files.rcsb.org/download/7A79.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 16:50:07 GMT",
+  "etag": "\"d4f1db47d9fd49548aa3b7f99727a7ce-gz\"",
+  "obtained_utc": "2026-12-01T04:43:03Z"
+}

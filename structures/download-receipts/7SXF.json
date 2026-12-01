@@ -1,0 +1,11 @@
+{
+  "id": "7SXF",
+  "file": "mmcif/7SXF.cif.gz",
+  "bytes": 195750,
+  "sha256_gzip": "2ee3c57710cce58652bdc9e14b11c509e975a3c3e751a959d5c3c5e9f2c87690",
+  "sha256_decompressed": "ed2317fc6f007f885db92675223fc8507783b8ba3e93da3730d792597131fc7e",
+  "source_url": "https://files.rcsb.org/download/7SXF.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:41:11 GMT",
+  "etag": "\"8a67f5fcad65077faf6040023245fb1d-gz\"",
+  "obtained_utc": "2026-12-01T04:43:08Z"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "4NY0",
+  "file": "mmcif/4NY0.cif.gz",
+  "bytes": 275144,
+  "sha256_gzip": "e3f832212723cf0e88fb1d2d06097e97ed89f48959fcf62ead665cf1f6450c39",
+  "sha256_decompressed": "1a1be0fe82afa6fb5fb01a77a27937502c9b0c9617b5e314317c02b7da51d4af",
+  "source_url": "https://files.rcsb.org/download/4NY0.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:28:28 GMT",
+  "etag": "\"9b9f281711ea8e5ab6a1289cde017c8b-gz\"",
+  "obtained_utc": "2026-12-01T04:42:30Z"
+}

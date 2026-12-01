@@ -1,0 +1,11 @@
+{
+  "id": "6I44",
+  "file": "mmcif/6I44.cif.gz",
+  "bytes": 165766,
+  "sha256_gzip": "49ecfad89d1dca212c118d50957bc31ed792bf90e38ee6bb2ec81cd234498ced",
+  "sha256_decompressed": "a9c949f57611c5ab3a513b60ba7db46000f81848371075c566af132d22acffe6",
+  "source_url": "https://files.rcsb.org/download/6I44.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:13:33 GMT",
+  "etag": "\"6dd001360b026215b93951206c741e22-gz\"",
+  "obtained_utc": "2026-12-01T04:42:53Z"
+}

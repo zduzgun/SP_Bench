@@ -1,0 +1,11 @@
+{
+  "id": "4UJB",
+  "file": "mmcif/4UJB.cif.gz",
+  "bytes": 178972,
+  "sha256_gzip": "a018af35eeeaf6b07b60fce8b607225b8858c41043b57f0b268a7cf4034d6a95",
+  "sha256_decompressed": "db6163a3c72519d4426a6472aeef414619eba450040c7739ffea3e7f43745c53",
+  "source_url": "https://files.rcsb.org/download/4UJB.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:44:51 GMT",
+  "etag": "\"5c40abe755909e31afd0722b1d139a7b-gz\"",
+  "obtained_utc": "2026-12-01T04:42:33Z"
+}

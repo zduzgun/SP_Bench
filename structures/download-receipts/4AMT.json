@@ -1,0 +1,11 @@
+{
+  "id": "4AMT",
+  "file": "mmcif/4AMT.cif.gz",
+  "bytes": 158392,
+  "sha256_gzip": "44fe3f4835df099355aceaafed561a3d9477189aa30f1ebcb5941b6359c0a6dc",
+  "sha256_decompressed": "55b038d95d56127d0ca2604a19a4213c8b6a09730f6a734aae31b6ad09859c91",
+  "source_url": "https://files.rcsb.org/download/4AMT.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 16:51:08 GMT",
+  "etag": "\"763f921327d45b16b2edcec6b2a0aede-gz\"",
+  "obtained_utc": "2026-12-01T04:42:22Z"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "8V2F",
+  "file": "mmcif/8V2F.cif.gz",
+  "bytes": 271089,
+  "sha256_gzip": "ab3c51ecda956bb56286f82a4ec2352a93d6ee28f60a04bd90835ce839b8aa3b",
+  "sha256_decompressed": "14169d32a246564fd04d7edf1c0bf3e0957131826a7828d7dd32500aa0353544",
+  "source_url": "https://files.rcsb.org/download/8V2F.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:46:11 GMT",
+  "etag": "\"225d4b62c542bb0a11d887bfac1431cb-gz\"",
+  "obtained_utc": "2026-12-01T04:43:14Z"
+}

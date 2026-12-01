@@ -1,0 +1,11 @@
+{
+  "id": "1GXD",
+  "file": "mmcif/1GXD.cif.gz",
+  "bytes": 327414,
+  "sha256_gzip": "523d082a873e80a9678892b0d9234f7a0bc578b4ac1dbc2dc42aec56bb105f7b",
+  "sha256_decompressed": "0db778fa63bf56de144fb2c3596ab8fc48b94fd7ced6fcd2441b159c0e8bd16a",
+  "source_url": "https://files.rcsb.org/download/1GXD.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:10:03 GMT",
+  "etag": "\"9a4ef38bfe950995a951030813342979-gz\"",
+  "obtained_utc": "2026-12-01T04:41:50Z"
+}

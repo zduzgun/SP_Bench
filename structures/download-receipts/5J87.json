@@ -1,0 +1,11 @@
+{
+  "id": "5J87",
+  "file": "mmcif/5J87.cif.gz",
+  "bytes": 252118,
+  "sha256_gzip": "e153a47a0c2df384894d42f1e651d3a9cc2b49b0158a7afd48418f5fbbe2e0c6",
+  "sha256_decompressed": "5684b555c7c0370a781576c5ebcbd32bd33e83ce5e30f23a009fd8bfdbddbe6d",
+  "source_url": "https://files.rcsb.org/download/5J87.cif.gz",
+  "last_modified": "Sat, 26 Sep 2026 10:05:51 GMT",
+  "etag": "\"d2a73b719d52a2095e3f24ef5a6bc0b1-gz\"",
+  "obtained_utc": "2026-12-01T04:42:39Z"
+}

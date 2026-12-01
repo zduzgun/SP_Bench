@@ -1,0 +1,11 @@
+{
+  "id": "4NBL",
+  "file": "mmcif/4NBL.cif.gz",
+  "bytes": 225564,
+  "sha256_gzip": "2d2a1823509facac86b3c10eb7ced1e90450b0ee09367986de1f361c00e946c2",
+  "sha256_decompressed": "9e6abd045f98a8056802291ba4e7f638e2634aa2c1d8374ad4ab2f16b88d45be",
+  "source_url": "https://files.rcsb.org/download/4NBL.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:26:58 GMT",
+  "etag": "\"85259e2a0391e4d60b878c7aad0c7e7e-gz\"",
+  "obtained_utc": "2026-12-01T04:42:30Z"
+}

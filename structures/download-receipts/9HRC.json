@@ -1,0 +1,11 @@
+{
+  "id": "9HRC",
+  "file": "mmcif/9HRC.cif.gz",
+  "bytes": 78994,
+  "sha256_gzip": "1b5cd4a05fb9bded052c12a738f69ed8483922d8b9576220ad459736ba8e614a",
+  "sha256_decompressed": "3c817aecfdde2fc29e17ac9378e229381c0b0ad3efcfcbf24e8cb644c3b8c3b6",
+  "source_url": "https://files.rcsb.org/download/9HRC.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:12:33 GMT",
+  "etag": "\"0e39021224614f2973f29ed1a7f14273-gz\"",
+  "obtained_utc": "2026-12-01T04:43:18Z"
+}

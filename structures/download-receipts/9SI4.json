@@ -1,0 +1,11 @@
+{
+  "id": "9SI4",
+  "file": "mmcif/9SI4.cif.gz",
+  "bytes": 113816,
+  "sha256_gzip": "31721256d3fa045122df991562800650ebad907c40775f294cfb8eb518a87965",
+  "sha256_decompressed": "f8fb2cf8d9c4bd30010e21a9857ce32196179db888779761a618b1fb47e620ad",
+  "source_url": "https://files.rcsb.org/download/9SI4.cif.gz",
+  "last_modified": "Sat, 20 Dec 2025 09:45:50 GMT",
+  "etag": "\"ce3b60a990cf36c66a97bcd412b92e99-gz\"",
+  "obtained_utc": "2026-12-01T04:43:20Z"
+}

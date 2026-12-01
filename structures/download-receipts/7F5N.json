@@ -1,0 +1,11 @@
+{
+  "id": "7F5N",
+  "file": "mmcif/7F5N.cif.gz",
+  "bytes": 207584,
+  "sha256_gzip": "6202cc70555c2b241650f35c646fd32ba8b518e56469d299e50fe0e4dd91e866",
+  "sha256_decompressed": "fd2b604af81feedc2b3c024fa663d0266b223b389331dca7618ed23be90519a7",
+  "source_url": "https://files.rcsb.org/download/7F5N.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:04:43 GMT",
+  "etag": "\"bd99e1c503028b0ba11934a5277d8c9e-gz\"",
+  "obtained_utc": "2026-12-01T04:43:04Z"
+}

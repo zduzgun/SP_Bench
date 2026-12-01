@@ -1,0 +1,11 @@
+{
+  "id": "5MXX",
+  "file": "mmcif/5MXX.cif.gz",
+  "bytes": 101540,
+  "sha256_gzip": "0523744019e95ec73ce44c94da7e7fdef1d38545ea90aaa9dd3de6dcd7beeaab",
+  "sha256_decompressed": "eabe1d49a1024fbd4dfa0becf09a49da6c5b67a36d7fcc1ee409b840f66b40cc",
+  "source_url": "https://files.rcsb.org/download/5MXX.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:26:00 GMT",
+  "etag": "\"0b3e851f0782d47290581778b686a3fa-gz\"",
+  "obtained_utc": "2026-12-01T04:42:42Z"
+}

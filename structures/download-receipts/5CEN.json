@@ -1,0 +1,11 @@
+{
+  "id": "5CEN",
+  "file": "mmcif/5CEN.cif.gz",
+  "bytes": 79183,
+  "sha256_gzip": "909eda13f155ab1925ad2603bede6098d410925bcb6ac0495f9de809846d1857",
+  "sha256_decompressed": "dba9d7fec00d4539126cb9a7d8c749b7c2b973d577a13dd6b74cf06383881263",
+  "source_url": "https://files.rcsb.org/download/5CEN.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 16:56:13 GMT",
+  "etag": "\"1d5e9e9763feead0a03810bd8047f80d-gz\"",
+  "obtained_utc": "2026-12-01T04:42:36Z"
+}

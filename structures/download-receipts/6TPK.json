@@ -1,0 +1,11 @@
+{
+  "id": "6TPK",
+  "file": "mmcif/6TPK.cif.gz",
+  "bytes": 214593,
+  "sha256_gzip": "b33879bafd346fe1def8e69e5fdfaaf09f5d56df7c3c7c1a93c2d4ae236c12d6",
+  "sha256_decompressed": "96744b2d2f25bc35bfda60dfee93cb235197dd2fb9b35e11bb5d51cacf00b8e3",
+  "source_url": "https://files.rcsb.org/download/6TPK.cif.gz",
+  "last_modified": "Sat, 28 Feb 2026 07:57:03 GMT",
+  "etag": "\"74668e04d268b09643775dacaf631bc1-gz\"",
+  "obtained_utc": "2026-12-01T04:43:00Z"
+}

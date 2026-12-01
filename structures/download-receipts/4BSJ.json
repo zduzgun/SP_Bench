@@ -1,0 +1,11 @@
+{
+  "id": "4BSJ",
+  "file": "mmcif/4BSJ.cif.gz",
+  "bytes": 59425,
+  "sha256_gzip": "a37c95b7305f4f787fba76a9e21b4af0b24f724df0ac7c25962ad250a50f7593",
+  "sha256_decompressed": "3b514cdb2f20d79e3413d1b043cd6ba56b5dbc4f1af61b1241264269bb8ab84f",
+  "source_url": "https://files.rcsb.org/download/4BSJ.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 16:54:23 GMT",
+  "etag": "\"2c219888064c70392643eec1f08423af-gz\"",
+  "obtained_utc": "2026-12-01T04:42:23Z"
+}

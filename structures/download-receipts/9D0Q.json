@@ -1,0 +1,11 @@
+{
+  "id": "9D0Q",
+  "file": "mmcif/9D0Q.cif.gz",
+  "bytes": 242559,
+  "sha256_gzip": "a6c5b56533640a8f1862299a8d602a942d089cdc5f4c23b4440034713f0265c0",
+  "sha256_decompressed": "d8f8426bf9ad3a76d5442651f299bb1af0c3a2dc18592ea1ff4dcc257c70ece4",
+  "source_url": "https://files.rcsb.org/download/9D0Q.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 16:58:26 GMT",
+  "etag": "\"636152ded1010c9b03d11c296a88a99e-gz\"",
+  "obtained_utc": "2026-12-01T04:43:15Z"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "4LEV",
+  "file": "mmcif/4LEV.cif.gz",
+  "bytes": 335799,
+  "sha256_gzip": "7368c471f7ac731a842f11a5b0f2392ec5d60366e63341152d00b8e4812a85f3",
+  "sha256_decompressed": "b241108c4719790a46a5eb8c01f07603f118921095427252684a8f755ddc22c3",
+  "source_url": "https://files.rcsb.org/download/4LEV.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:22:10 GMT",
+  "etag": "\"f09b91f7b9809c85186192a35302d765-gz\"",
+  "obtained_utc": "2026-12-01T04:42:29Z"
+}

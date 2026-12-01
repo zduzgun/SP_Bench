@@ -1,0 +1,11 @@
+{
+  "id": "3O8Y",
+  "file": "mmcif/3O8Y.cif.gz",
+  "bytes": 530768,
+  "sha256_gzip": "ec8b2ae877e66f9c034e6680849f922179d44e2265c5bc2c161014a92772a217",
+  "sha256_decompressed": "6fa3d947493ea1cae4baffb55383074822e05a3fbe0dca50c9699b9fc241a862",
+  "source_url": "https://files.rcsb.org/download/3O8Y.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:29:08 GMT",
+  "etag": "\"df45b7ba256d59957648556b4d7c7db6-gz\"",
+  "obtained_utc": "2026-12-01T04:42:17Z"
+}

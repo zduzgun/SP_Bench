@@ -1,0 +1,11 @@
+{
+  "id": "5U8R",
+  "file": "mmcif/5U8R.cif.gz",
+  "bytes": 536929,
+  "sha256_gzip": "6155d3f9ae600e0076b800d52ff904259c11079b80e4a51eb2fbf5a78fd47dda",
+  "sha256_decompressed": "cbb1b8eec9d5512820801de830e3fffe214e816ebb5c3d4384a0a1e44b48f065",
+  "source_url": "https://files.rcsb.org/download/5U8R.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:44:09 GMT",
+  "etag": "\"d71dfd5b183c6462e18cefb56c085d13-gz\"",
+  "obtained_utc": "2026-12-01T04:42:45Z"
+}

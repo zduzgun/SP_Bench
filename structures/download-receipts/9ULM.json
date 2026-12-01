@@ -1,0 +1,11 @@
+{
+  "id": "9ULM",
+  "file": "mmcif/9ULM.cif.gz",
+  "bytes": 464189,
+  "sha256_gzip": "c2cf7d0d7e12989cd5c59d02d2cda4987444e1d0eccfa96baa1bc50a4a7e82f9",
+  "sha256_decompressed": "0e5d4952cf3258ae7d9aee16bc1a46a4e47199f901866b28d63b177c13d89e7f",
+  "source_url": "https://files.rcsb.org/download/9ULM.cif.gz",
+  "last_modified": "Sun, 26 Apr 2026 12:53:07 GMT",
+  "etag": "\"9cf2ec329340fe53a445df95ff1b6a5d-gz\"",
+  "obtained_utc": "2026-12-01T04:43:21Z"
+}

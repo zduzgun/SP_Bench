@@ -1,0 +1,11 @@
+{
+  "id": "1PRW",
+  "file": "mmcif/1PRW.cif.gz",
+  "bytes": 48833,
+  "sha256_gzip": "2edc2f03c2aa07f7cb30102a5a1c349fb509add4220dcccf7070d956c4fc12cc",
+  "sha256_decompressed": "5f963f7682dc5a5a942da0e6c85df1d6dc0f9e454799392b6a41b9155354881e",
+  "source_url": "https://files.wwpdb.org/pub/pdb/data/structures/divided/mmCIF/pr/1prw.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:33:14 GMT",
+  "etag": "\"665a5622db2a3949abc046ee97beae08\"",
+  "obtained_utc": "2026-12-01T04:41:56Z"
+}

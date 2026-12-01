@@ -1,0 +1,11 @@
+{
+  "id": "7P8X",
+  "file": "mmcif/7P8X.cif.gz",
+  "bytes": 153840,
+  "sha256_gzip": "cfdb84a39343069fb092dfac13ee20979358535345744dd3068e096f1c47aca4",
+  "sha256_decompressed": "feed6517893761caacf06cb1423073498b0129d0ecba6d65ce076a0e1537e8c0",
+  "source_url": "https://files.rcsb.org/download/7P8X.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:31:52 GMT",
+  "etag": "\"692925e21529abfb4bbedda56b4cb52e-gz\"",
+  "obtained_utc": "2026-12-01T04:43:07Z"
+}

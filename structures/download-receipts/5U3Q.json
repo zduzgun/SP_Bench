@@ -1,0 +1,11 @@
+{
+  "id": "5U3Q",
+  "file": "mmcif/5U3Q.cif.gz",
+  "bytes": 382062,
+  "sha256_gzip": "10c7fdefd4b9945f8b48dd57fb3c0df8e07950e018fc237e1e88b7c7d577b3a7",
+  "sha256_decompressed": "8eea10d905bb4eb9ed7be4db1890377ece93a1c4f0cd9fdfecd23bc4ace8de6c",
+  "source_url": "https://files.rcsb.org/download/5U3Q.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:43:47 GMT",
+  "etag": "\"cc67e15dfa626cf3717cd003e003ea6c-gz\"",
+  "obtained_utc": "2026-12-01T04:42:45Z"
+}

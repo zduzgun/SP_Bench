@@ -1,0 +1,11 @@
+{
+  "id": "7TV0",
+  "file": "mmcif/7TV0.cif.gz",
+  "bytes": 166194,
+  "sha256_gzip": "47636ac59caf029ebafe6bdb055026aa7566d6788a2579246b0c5a224e1f2057",
+  "sha256_decompressed": "3bae9dd0b63e230858e13a92f0cc80b9696bafbb86d91017e6d847b2d88004ed",
+  "source_url": "https://files.rcsb.org/download/7TV0.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:43:15 GMT",
+  "etag": "\"e03f4308c23d066ae42294902d35ac2c-gz\"",
+  "obtained_utc": "2026-12-01T04:43:08Z"
+}

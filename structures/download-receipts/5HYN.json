@@ -1,0 +1,11 @@
+{
+  "id": "5HYN",
+  "file": "mmcif/5HYN.cif.gz",
+  "bytes": 1755539,
+  "sha256_gzip": "658d2a6d16b919a8d749981a1df1445e3a8b59997a98d2a0bbc4afd1f927f076",
+  "sha256_decompressed": "846677b9c9df5d7c50d2d4cdf937d66afe507b36b7e932666f7c9163f22324e0",
+  "source_url": "https://files.rcsb.org/download/5HYN.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:13:05 GMT",
+  "etag": "\"6353d58a587b9f09c9ffc80313a2cc81-gz\"",
+  "obtained_utc": "2026-12-01T04:42:40Z"
+}

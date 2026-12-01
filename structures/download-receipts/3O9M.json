@@ -1,0 +1,11 @@
+{
+  "id": "3O9M",
+  "file": "mmcif/3O9M.cif.gz",
+  "bytes": 219869,
+  "sha256_gzip": "c28693403c2dbfeb0d21e6aeccc67b5001cf6f7b43fe8f83f06137a3d315ac4f",
+  "sha256_decompressed": "82bfe9f8fce120074fd255b6b4583b3c2e6de0102f309d7a7e5ae253bea4b8c4",
+  "source_url": "https://files.rcsb.org/download/3O9M.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:29:11 GMT",
+  "etag": "\"91f63712a4ffcd9e916cb797b9382e3c-gz\"",
+  "obtained_utc": "2026-12-01T04:42:17Z"
+}

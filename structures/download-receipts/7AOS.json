@@ -1,0 +1,11 @@
+{
+  "id": "7AOS",
+  "file": "mmcif/7AOS.cif.gz",
+  "bytes": 254759,
+  "sha256_gzip": "60dd70d935845145892c7de05b8acc687e8fb52f967ace72363624c7a31f165d",
+  "sha256_decompressed": "30febf371a016a766d0d68867a8c572b112a2d9a8b6cd691ee7bfe6fd634edc1",
+  "source_url": "https://files.rcsb.org/download/7AOS.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 16:51:17 GMT",
+  "etag": "\"49c11e44737adcf95058ec56ded2578a-gz\"",
+  "obtained_utc": "2026-12-01T04:43:03Z"
+}

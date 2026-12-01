@@ -1,0 +1,11 @@
+{
+  "id": "5V54",
+  "file": "mmcif/5V54.cif.gz",
+  "bytes": 168350,
+  "sha256_gzip": "189997479e59187b44a43159de1e6497125bcec687d209d72d7b74b09bfc73aa",
+  "sha256_decompressed": "da78420edb015f25c8b23440046b904228a326ba96992617a5c6c5353590d4b3",
+  "source_url": "https://files.rcsb.org/download/5V54.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:46:23 GMT",
+  "etag": "\"d747b759d25729cef9ead19e74728da8-gz\"",
+  "obtained_utc": "2026-12-01T04:42:46Z"
+}

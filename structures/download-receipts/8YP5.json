@@ -1,0 +1,11 @@
+{
+  "id": "8YP5",
+  "file": "mmcif/8YP5.cif.gz",
+  "bytes": 81549,
+  "sha256_gzip": "9f8a486db1accf71cb03b9bb8800aa0f2b28a90b855a60df5fbb015e400873b5",
+  "sha256_decompressed": "15543a2d03362c9e31e2d1047b57c26602f866db91f099b4d220bdbcdf0341b5",
+  "source_url": "https://files.rcsb.org/download/8YP5.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:54:51 GMT",
+  "etag": "\"85d97e2311dcb9b05c6e58467edb81f7-gz\"",
+  "obtained_utc": "2026-12-01T04:43:15Z"
+}

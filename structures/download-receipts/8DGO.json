@@ -1,0 +1,11 @@
+{
+  "id": "8DGO",
+  "file": "mmcif/8DGO.cif.gz",
+  "bytes": 240475,
+  "sha256_gzip": "9861355fc74deee32390f292d52a2367e844488680a7338cdf2c1f207629d008",
+  "sha256_decompressed": "f590280f6c37cb31e0936a61fdcd9c986f67aba9fe6036446c40817e971272a2",
+  "source_url": "https://files.rcsb.org/download/8DGO.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 16:59:41 GMT",
+  "etag": "\"a49926db6e8ca3036649efeb60b21e1b-gz\"",
+  "obtained_utc": "2026-12-01T04:43:11Z"
+}

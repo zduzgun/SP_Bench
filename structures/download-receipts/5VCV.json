@@ -1,0 +1,11 @@
+{
+  "id": "5VCV",
+  "file": "mmcif/5VCV.cif.gz",
+  "bytes": 187239,
+  "sha256_gzip": "9aaf1215f1b57e0ce18226bad046362b0291d89507d8c55a39ca676e85305db2",
+  "sha256_decompressed": "6a636c392c561e2dfaf97eaa4c88f882a067deeed1c6ff2142da7ccbef467ea7",
+  "source_url": "https://files.rcsb.org/download/5VCV.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:46:57 GMT",
+  "etag": "\"75ced7e4c40de4c98eb180057b78b9d5-gz\"",
+  "obtained_utc": "2026-12-01T04:42:46Z"
+}

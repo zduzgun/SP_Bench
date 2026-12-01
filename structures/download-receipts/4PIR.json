@@ -1,0 +1,11 @@
+{
+  "id": "4PIR",
+  "file": "mmcif/4PIR.cif.gz",
+  "bytes": 1069651,
+  "sha256_gzip": "cc3af45b882a27c1be70eaf25071d5e25ee22d52afc27ea024f2dd2fe3a5649c",
+  "sha256_decompressed": "3c2983cba1180cc9d8ea68761874661d17005fa0797cb431bcdf5e983eb175c3",
+  "source_url": "https://files.rcsb.org/download/4PIR.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:32:34 GMT",
+  "etag": "\"aeb4e4a44dafc0267aa0f947353a2494-gz\"",
+  "obtained_utc": "2026-12-01T04:42:31Z"
+}

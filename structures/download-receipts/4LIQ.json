@@ -1,0 +1,11 @@
+{
+  "id": "4LIQ",
+  "file": "mmcif/4LIQ.cif.gz",
+  "bytes": 376694,
+  "sha256_gzip": "b6b3cc57144026911c7fec24f7a4b2b965a51974f720ccda94b6806bff1c38de",
+  "sha256_decompressed": "468317c0fc6d5bf193bcf71973ece866763c073936766f37470ebf91d2c0a48d",
+  "source_url": "https://files.rcsb.org/download/4LIQ.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:22:27 GMT",
+  "etag": "\"065a2b968092db1c44c7afd1b859d2d4-gz\"",
+  "obtained_utc": "2026-12-01T04:42:29Z"
+}

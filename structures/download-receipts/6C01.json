@@ -1,0 +1,11 @@
+{
+  "id": "6C01",
+  "file": "mmcif/6C01.cif.gz",
+  "bytes": 1012051,
+  "sha256_gzip": "13212a0fabde95d1393af90b6782a57e54db6a394a1109aa56764a5f41b48529",
+  "sha256_decompressed": "50e7579fd71630df82327c54077d0920223ce1baff7b858551ca9507d4016848",
+  "source_url": "https://files.rcsb.org/download/6C01.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 16:55:03 GMT",
+  "etag": "\"90a0f9ec484ff48f62de53a3ac307bc8-gz\"",
+  "obtained_utc": "2026-12-01T04:42:49Z"
+}

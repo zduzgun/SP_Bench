@@ -1,0 +1,11 @@
+{
+  "id": "7U9U",
+  "file": "mmcif/7U9U.cif.gz",
+  "bytes": 286294,
+  "sha256_gzip": "c51d08038f79883b4b140d22426c951139bb1f60d41395bbfd941e18468d0f92",
+  "sha256_decompressed": "1f6a5fbddb4eede60175bf1001e30fc563c117b66bb0cdcd38319d30cff0f168",
+  "source_url": "https://files.rcsb.org/download/7U9U.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:44:14 GMT",
+  "etag": "\"e944f5ff20c85e4fac2601a0d6809ee2-gz\"",
+  "obtained_utc": "2026-12-01T04:43:09Z"
+}

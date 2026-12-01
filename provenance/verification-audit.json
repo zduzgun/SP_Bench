@@ -1,0 +1,39 @@
+{
+  "benchmark": "SP_Bench",
+  "version": "1.0",
+  "release_date": "2026-12-01",
+  "chemical_identity_audit": {
+    "rdkit_version": "2025.09.5",
+    "unique_ligands": 74094,
+    "series": 7487,
+    "uniprot_accessions": 830,
+    "ligand_series_medians": 128507,
+    "accepted_chembl_measurements": 131740,
+    "assay_ids": 7482,
+    "source_documents": 3972,
+    "published_2d_molfiles_matching_source_inchikey": 74094,
+    "ligand_source_smiles_sha256": "dec4903449ce5560032b5b5b7791b50e28e6f7f8a0a460a5fc647a2e79963a88",
+    "observation_keys_values_sha256": "e834e865f4c392d7eade63991c92f8d3a54e0f7b63dfa095f9c9580be9b05ff8"
+  },
+  "structural_audit": {
+    "checked_witness_xray_mmcif_files": 824,
+    "witness_target_chains": 830,
+    "sifts_xray_entries_scanned": 30614,
+    "series_with_experimental_3d_ligand_contact": 1321,
+    "distinct_ligands_within_5A_of_target": 1620,
+    "verified_experimental_3d_ligand_pairs": 1934,
+    "verified_experimental_3d_distinct_ligands": 1605
+  },
+  "scorer_audit": {
+    "reference_library": "scipy.stats",
+    "verified_cases": [
+      "complete",
+      "partial",
+      "complete_constant_prediction",
+      "tied_spearman_and_kendall_tau_b",
+      "per_target_equal_weight_aggregation",
+      "blank_template_zero_coverage"
+    ],
+    "template_rows": 128507
+  }
+}

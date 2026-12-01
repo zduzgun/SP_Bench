@@ -1,0 +1,11 @@
+{
+  "id": "6S1F",
+  "file": "mmcif/6S1F.cif.gz",
+  "bytes": 248912,
+  "sha256_gzip": "ba2a17502a511697c94c4ef8992f06db3cf085e818d457e16059203bb254c27f",
+  "sha256_decompressed": "13fa3745c8210b228ebb2c4c75e201f7fad823056ec0600ce1f96391c1aa48ee",
+  "source_url": "https://files.rcsb.org/download/6S1F.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:39:21 GMT",
+  "etag": "\"5070243cdd7614fb8a50be73a589f440-gz\"",
+  "obtained_utc": "2026-12-01T04:42:58Z"
+}

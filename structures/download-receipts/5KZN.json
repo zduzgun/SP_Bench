@@ -1,0 +1,11 @@
+{
+  "id": "5KZN",
+  "file": "mmcif/5KZN.cif.gz",
+  "bytes": 217565,
+  "sha256_gzip": "3263f456c699d8993fd2b734319653c2da7ff6bac9c0b015baedae9c2af15fb1",
+  "sha256_decompressed": "5ff2124ed2d0799a7281b290fd6be83613c3308f3f4c58855d3fbb4fd5892729",
+  "source_url": "https://files.rcsb.org/download/5KZN.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:21:10 GMT",
+  "etag": "\"1ed2681234e76dd2d3d2bdafb2102b34-gz\"",
+  "obtained_utc": "2026-12-01T04:42:41Z"
+}

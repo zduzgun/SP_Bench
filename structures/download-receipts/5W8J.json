@@ -1,0 +1,11 @@
+{
+  "id": "5W8J",
+  "file": "mmcif/5W8J.cif.gz",
+  "bytes": 562604,
+  "sha256_gzip": "a04920f8b67aa338412a65e3511ef70c3d6dc81db8b6592303e8636e752765e9",
+  "sha256_decompressed": "e6d46c863dfec76470fa9c261e60094ab028c61cd81ec9bbf90f859aeaec855e",
+  "source_url": "https://files.rcsb.org/download/5W8J.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:49:00 GMT",
+  "etag": "\"46a6490f670a3575b10c61786c13a9c6-gz\"",
+  "obtained_utc": "2026-12-01T04:42:48Z"
+}

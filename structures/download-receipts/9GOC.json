@@ -1,0 +1,11 @@
+{
+  "id": "9GOC",
+  "file": "mmcif/9GOC.cif.gz",
+  "bytes": 774353,
+  "sha256_gzip": "95637dc45c41f2a728d04862dff6b07d70454851ddeacdcbdce8a5acd307c550",
+  "sha256_decompressed": "590b5d03344efbd659021f581ac70a37761dae41a1bcc31c840cb06b5a653de4",
+  "source_url": "https://files.rcsb.org/download/9GOC.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:09:23 GMT",
+  "etag": "\"b5759e6e69fc7733eb455a3345c199af-gz\"",
+  "obtained_utc": "2026-12-01T04:43:18Z"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "5MFA",
+  "file": "mmcif/5MFA.cif.gz",
+  "bytes": 421112,
+  "sha256_gzip": "65a41e79a23c64bc0895796862f43b634d83d900b70df421dbd19468feb49673",
+  "sha256_decompressed": "f4dc85bedfc32c3b2fb713e37c4ffc635bee2786fb2e5856a57abf150be397a7",
+  "source_url": "https://files.rcsb.org/download/5MFA.cif.gz",
+  "last_modified": "Sat, 29 Aug 2026 13:05:29 GMT",
+  "etag": "\"291057a81a8140af14900680f3d8f541-gz\"",
+  "obtained_utc": "2026-12-01T04:42:42Z"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "8SLS",
+  "file": "mmcif/8SLS.cif.gz",
+  "bytes": 159088,
+  "sha256_gzip": "104907336ed9a955bfeeb13ac48d6b62d740df410a9a258a2832aa95a62f40b8",
+  "sha256_decompressed": "6c3ed1b53dbba761ada90078bd6ba310b8759e6c918c608777a08e3c95e9d7fa",
+  "source_url": "https://files.rcsb.org/download/8SLS.cif.gz",
+  "last_modified": "Sat, 31 Jan 2026 10:06:07 GMT",
+  "etag": "\"f6d92da8975ed9c20fdd0304f73b88d6-gz\"",
+  "obtained_utc": "2026-12-01T04:43:14Z"
+}

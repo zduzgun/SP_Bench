@@ -1,0 +1,11 @@
+{
+  "id": "2QK4",
+  "file": "mmcif/2QK4.cif.gz",
+  "bytes": 179512,
+  "sha256_gzip": "fdc3d57852b568e0f54345ee9b60b9c150031ec02b7b3588a921f71371594305",
+  "sha256_decompressed": "fa0104f373cc4c77975b4f7492ca747013d99d6753223bf1bce8eaf826502720",
+  "source_url": "https://files.rcsb.org/download/2QK4.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:35:26 GMT",
+  "etag": "\"31ad8a4b2660b2a7dcfdb5880881ea4b-gz\"",
+  "obtained_utc": "2026-12-01T04:42:05Z"
+}

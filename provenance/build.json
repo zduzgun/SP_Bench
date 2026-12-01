@@ -1,0 +1,160 @@
+{
+  "benchmark": "SP_Bench",
+  "version": "1.0",
+  "counts": {
+    "accessions": 830,
+    "congeneric": {
+      "ligands": 63039,
+      "pairs": 97412,
+      "series": 4079
+    },
+    "doi_blanks": 315,
+    "doi_present": 7172,
+    "endpoints": {
+      "pairs": {
+        "Kd": 14527,
+        "Ki": 113980
+      },
+      "series": {
+        "Kd": 1034,
+        "Ki": 6453
+      }
+    },
+    "exceptions": {
+      "rows_read": 2605,
+      "unique_pairs": 2605
+    },
+    "experimental_3d_contact_series": 1321,
+    "hit_to_lead": {
+      "ligands": 63039,
+      "pairs": 97412,
+      "series": 4079
+    },
+    "ligands": 74094,
+    "manifest_rows_read": 14758,
+    "measurements": 131740,
+    "measurements_filter": {
+      "excluded_by_exceptions": 0,
+      "retained": 131740,
+      "scanned": 265152,
+      "skipped_non_chembl37": 133307,
+      "skipped_unselected": 105
+    },
+    "pairs": 128507,
+    "prediction_template_rows": 128507,
+    "series": 7487,
+    "small_descriptive_series": 2671,
+    "spans_100_fold_series": 4196,
+    "url_populated": {
+      "assay_url": 7487,
+      "document": 7487,
+      "pdb_url": 7487,
+      "source_url": 7487
+    }
+  },
+  "inputs": {
+    "archive": {
+      "bytes": 24515839,
+      "description": "Frozen ChEMBL 37 affinity and X-ray witness staging archive",
+      "members": {
+        "measurements": {
+          "basename": "measurements.csv",
+          "bytes": 51517024,
+          "sha256": "8694909df9317e72b5a1b511c9a5c80c9845a678badcf90d7cc94e0cd989b406"
+        },
+        "series": {
+          "basename": "series.csv",
+          "bytes": 8113554,
+          "sha256": "fa6e4562cfd92a38b172281fc2d6d2be980b596426218da99b170e77b3e0f5b4"
+        }
+      },
+      "sha256": "0e1c61dbb389d4cc88f01cce365255b628b47aeac541c9ce607f5f4e6aefb414"
+    },
+    "exceptions": {
+      "bytes": 456707,
+      "description": "Frozen SMILES-to-InChIKey mismatch exclusion list",
+      "sha256": "a41d0c24029133c24e16185f99ea92f292800fcb4e9c88cb8b958b6c02ce1743"
+    },
+    "filters": {
+      "v2-assay-manifest.csv.gz": {
+        "basename": "v2-assay-manifest.csv.gz",
+        "bytes": 1427067,
+        "sha256": "597d6abf65faf0dc829c66547c1c5e4856cf5c6e2fadeda36bef4d8689a6aac5"
+      },
+      "v2-direct-ligand-series.csv.gz": {
+        "basename": "v2-direct-ligand-series.csv.gz",
+        "bytes": 4049110,
+        "sha256": "9c528789f494cae2283feb171c729077a80e6620dd9677588572c40b8c926770"
+      },
+      "v2-hit-to-lead-ligands.csv.gz": {
+        "basename": "v2-hit-to-lead-ligands.csv.gz",
+        "bytes": 1758700,
+        "sha256": "2d41b6117cf6c4abd3ebee03d6cbcca76df7188cf6a307048404463d1b1b6c8f"
+      },
+      "verification.json": {
+        "basename": "verification.json",
+        "bytes": 993,
+        "sha256": "c967d12457455f05aa3841b8637ba1b766a21aae5f3ca017e41d22d025e0710a"
+      }
+    }
+  },
+  "outputs": {
+    "data/affinities.csv.gz": {
+      "columns": 5,
+      "rows": 128507
+    },
+    "data/ligands.csv.gz": {
+      "columns": 3,
+      "rows": 74094
+    },
+    "data/measurements.csv.gz": {
+      "columns": 13,
+      "rows": 131740
+    },
+    "data/series.csv.gz": {
+      "columns": 43,
+      "rows": 7487
+    },
+    "prediction-template.csv": {
+      "columns": 3,
+      "rows": 128507
+    }
+  },
+  "verification": {
+    "all_series_chembl37_direct_BD9": true,
+    "all_series_n_and_levels_ge_3_matched": true,
+    "frozen_sha256_checked": [
+      "v2-direct-ligand-series.csv.gz",
+      "v2-assay-manifest.csv.gz",
+      "v2-hit-to-lead-ligands.csv.gz"
+    ],
+    "hit_to_lead_subset_exact_match": true,
+    "manifest_archive_measurement_endpoints_matched": true,
+    "max_abs_median_pk_diff": 1.7763568394002505e-15,
+    "median_pk_tolerance": 1e-08,
+    "repeated_inchi_key_identical_smiles": true,
+    "strict_relation_required": "=",
+    "unambiguous_series_inchi_key_pairs": true
+  },
+  "xray_witness": {
+    "accepted_as_reported": true,
+    "condition_blank_marked_unreviewed": {
+      "binding_site_domain_status": 0,
+      "physical_measurement_site_status": 0
+    },
+    "condition_status_counts": {
+      "binding_site_domain_status": {
+        "unreviewed": 7487
+      },
+      "physical_measurement_site_status": {
+        "unreviewed": 7487
+      }
+    },
+    "pdb_counts_enforced": false,
+    "reported_reference_unique_pdb_chains": 830,
+    "reported_reference_unique_pdbs": 824,
+    "structural_readiness_verified": false,
+    "unique_pdb_chains": 830,
+    "unique_pdbs": 824
+  }
+}

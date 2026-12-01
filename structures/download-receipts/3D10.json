@@ -1,0 +1,11 @@
+{
+  "id": "3D10",
+  "file": "mmcif/3D10.cif.gz",
+  "bytes": 57776,
+  "sha256_gzip": "c6a423cf294e9fc8747c71faf78dccfc3c054d5ddfa1cf95e063d2bc06704568",
+  "sha256_decompressed": "a7e99bf074a42aa287ad4994dcf159f8c6658bafe22cf8bae7ce5bd1dbc60375",
+  "source_url": "https://files.rcsb.org/download/3D10.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 16:58:27 GMT",
+  "etag": "\"ecc1651a6f3f065cf2752ae2fbdc3179-gz\"",
+  "obtained_utc": "2026-12-01T04:42:10Z"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "5ERC",
+  "file": "mmcif/5ERC.cif.gz",
+  "bytes": 90607,
+  "sha256_gzip": "51c5c438ae29e1aa745600c32c08dace84025071aefb31ac8b0fc6c11e3f31e2",
+  "sha256_decompressed": "dd7aaa25d647730142dc83d926f7f5b7305ae74afeaa882a8b513697fc55d36c",
+  "source_url": "https://files.rcsb.org/download/5ERC.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:03:30 GMT",
+  "etag": "\"70d9f5549f976f56d178cd8dffc71704-gz\"",
+  "obtained_utc": "2026-12-01T04:42:37Z"
+}

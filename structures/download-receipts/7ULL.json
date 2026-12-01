@@ -1,0 +1,11 @@
+{
+  "id": "7ULL",
+  "file": "mmcif/7ULL.cif.gz",
+  "bytes": 104860,
+  "sha256_gzip": "00d5001069399f404daf81e0ec1e9239d3b9a73e6b171655e8910b94f734f3e8",
+  "sha256_decompressed": "b74129f4391d349d3d9061462cb253373de7b64ff07f07ed9c767cba61fecfe4",
+  "source_url": "https://files.rcsb.org/download/7ULL.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:45:00 GMT",
+  "etag": "\"760830b2a748951e0aaa9cca5ecbef76-gz\"",
+  "obtained_utc": "2026-12-01T04:43:09Z"
+}

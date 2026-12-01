@@ -1,0 +1,11 @@
+{
+  "id": "1QAB",
+  "file": "mmcif/1QAB.cif.gz",
+  "bytes": 170466,
+  "sha256_gzip": "3a1d137ed605a5ac0800c6c46e02bb0676f9112fc704c58f7a6185051b2f7abd",
+  "sha256_decompressed": "057cfce8edd68fc15f69e1777593ff2af22bf7a17a2b4f5f9f4aaccc5fa04273",
+  "source_url": "https://files.rcsb.org/download/1QAB.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:34:40 GMT",
+  "etag": "\"53658877719e031946dc35a3fdfbdf2c-gz\"",
+  "obtained_utc": "2026-12-01T04:41:56Z"
+}

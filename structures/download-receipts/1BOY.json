@@ -1,0 +1,11 @@
+{
+  "id": "1BOY",
+  "file": "mmcif/1BOY.cif.gz",
+  "bytes": 58400,
+  "sha256_gzip": "b6bf1154cf506e6ab497d98874fc9ae65d323c9d2dce19d97567220a9d17dfb3",
+  "sha256_decompressed": "c3148d5fd9fc6b33d57dbb40612acf853ec47bcb8dab35aad473b293608f9160",
+  "source_url": "https://files.rcsb.org/download/1BOY.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 16:54:02 GMT",
+  "etag": "\"45396913bc7e3d3b65792b612ba04209-gz\"",
+  "obtained_utc": "2026-12-01T04:41:46Z"
+}

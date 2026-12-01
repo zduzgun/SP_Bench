@@ -1,0 +1,11 @@
+{
+  "id": "5JMO",
+  "file": "mmcif/5JMO.cif.gz",
+  "bytes": 266728,
+  "sha256_gzip": "d4c88a6765958eb6027d2bc6f53b761586c419b5825ede6471d4a1b8a8078f87",
+  "sha256_decompressed": "dc214976996ae05db17d63a6049e4446d6902a7cc56645ee26b25993c3269929",
+  "source_url": "https://files.rcsb.org/download/5JMO.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:17:27 GMT",
+  "etag": "\"debee02fb9c11f3ee2c39c76358d9b19-gz\"",
+  "obtained_utc": "2026-12-01T04:42:40Z"
+}

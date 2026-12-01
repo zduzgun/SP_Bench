@@ -1,0 +1,11 @@
+{
+  "id": "4P5O",
+  "file": "mmcif/4P5O.cif.gz",
+  "bytes": 725940,
+  "sha256_gzip": "3fc6674791766cd2725f2892b64cab37d005d72a1351f1a881a65b0ff1328999",
+  "sha256_decompressed": "5166ea668067c7c9a8a5879758a6ff48e2a8c55fcbad1efbf359cc725480ef1f",
+  "source_url": "https://files.rcsb.org/download/4P5O.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:31:37 GMT",
+  "etag": "\"605837316ac54603bea1456c11c7d96a-gz\"",
+  "obtained_utc": "2026-12-01T04:42:31Z"
+}

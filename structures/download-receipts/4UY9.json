@@ -1,0 +1,11 @@
+{
+  "id": "4UY9",
+  "file": "mmcif/4UY9.cif.gz",
+  "bytes": 263502,
+  "sha256_gzip": "171edb6458eeeb2fa81893c60c9c6d83a31d049522e6aaccfcdb53fcacd51a31",
+  "sha256_decompressed": "835eaa5426e72ffc874f9c7455a66b7ec857d6a181ed0b0f63f02a69254c6041",
+  "source_url": "https://files.rcsb.org/download/4UY9.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:45:51 GMT",
+  "etag": "\"1b1b26d0d11ec23ae7cc62132d42233f-gz\"",
+  "obtained_utc": "2026-12-01T04:42:33Z"
+}

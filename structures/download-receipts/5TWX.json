@@ -1,0 +1,11 @@
+{
+  "id": "5TWX",
+  "file": "mmcif/5TWX.cif.gz",
+  "bytes": 200549,
+  "sha256_gzip": "8238b1a3d997d6d099deca149710a86a50d5ae0fc178f3fcfe381448356580fb",
+  "sha256_decompressed": "3366634b968f877d3b180bdf7bc02ec7f344e55e0fad8f214f89813d830cc15b",
+  "source_url": "https://files.rcsb.org/download/5TWX.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:43:19 GMT",
+  "etag": "\"303702dedae1367d000ed2eda7b6db78-gz\"",
+  "obtained_utc": "2026-12-01T04:42:45Z"
+}

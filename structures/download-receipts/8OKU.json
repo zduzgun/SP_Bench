@@ -1,0 +1,11 @@
+{
+  "id": "8OKU",
+  "file": "mmcif/8OKU.cif.gz",
+  "bytes": 151051,
+  "sha256_gzip": "b91c0ef930afd15c1c8fd07dc57066174f87ae802fd8378d0844523e9c76baa9",
+  "sha256_decompressed": "0395e8603b209aa15b87f7a2cdbdc0f39834fe1f6cc88935e32903bfa0d8a988",
+  "source_url": "https://files.rcsb.org/download/8OKU.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:30:02 GMT",
+  "etag": "\"544af634aa4593c98c45a896a3ba09e2-gz\"",
+  "obtained_utc": "2026-12-01T04:43:12Z"
+}

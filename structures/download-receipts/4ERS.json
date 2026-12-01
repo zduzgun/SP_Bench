@@ -1,0 +1,11 @@
+{
+  "id": "4ERS",
+  "file": "mmcif/4ERS.cif.gz",
+  "bytes": 126995,
+  "sha256_gzip": "bce2d9fff5e374a32a2d345c43f730213dd998d90374fe1dfd0e7b7e79cadf60",
+  "sha256_decompressed": "f47e4fdf156ad05fd17238769a8ffeaf7cb448b0ee7231b55cd472153fff7fda",
+  "source_url": "https://files.rcsb.org/download/4ERS.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:03:30 GMT",
+  "etag": "\"2ab48eb333b88d1497afd9dd8b539516-gz\"",
+  "obtained_utc": "2026-12-01T04:42:24Z"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "1UHL",
+  "file": "mmcif/1UHL.cif.gz",
+  "bytes": 110145,
+  "sha256_gzip": "768bca8dbe8a84951c7a2c410c2ecbfc52f2cd38de454b67d816e78365a17eb9",
+  "sha256_decompressed": "5a872745355e6f8445ae1252db8c84971088c527c2b488eff7daf46ccd882e9c",
+  "source_url": "https://files.rcsb.org/download/1UHL.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:44:43 GMT",
+  "etag": "\"3a28a2671022da8f05005b228ded62d3-gz\"",
+  "obtained_utc": "2026-12-01T04:41:58Z"
+}

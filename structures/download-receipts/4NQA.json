@@ -1,0 +1,11 @@
+{
+  "id": "4NQA",
+  "file": "mmcif/4NQA.cif.gz",
+  "bytes": 310640,
+  "sha256_gzip": "c02611829099156127a12ce546a73164e0dd44cf0d8874a80798b7bbcead8aac",
+  "sha256_decompressed": "8b28fe19e337cc2cc5ac27ae6fece97e617e69add53d21f609cda0f16367f950",
+  "source_url": "https://files.rcsb.org/download/4NQA.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:27:56 GMT",
+  "etag": "\"19a96d530027bce0121a36f58fd265c3-gz\"",
+  "obtained_utc": "2026-12-01T04:42:31Z"
+}

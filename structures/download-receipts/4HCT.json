@@ -1,0 +1,11 @@
+{
+  "id": "4HCT",
+  "file": "mmcif/4HCT.cif.gz",
+  "bytes": 123779,
+  "sha256_gzip": "ec3e3d8a1cd8c5ba8c44846e8b4a0de6cd35d783c8d1a99e5afd117c891e0b1c",
+  "sha256_decompressed": "a4f53947a32c9fa09e7c96c987e95ef8ee11a2dd2a5a66578f5ca80c1f991718",
+  "source_url": "https://files.rcsb.org/download/4HCT.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:11:17 GMT",
+  "etag": "\"08ef6c6ce5dee3a23ca3b2c5598c92f8-gz\"",
+  "obtained_utc": "2026-12-01T04:42:26Z"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "6OS0",
+  "file": "mmcif/6OS0.cif.gz",
+  "bytes": 124974,
+  "sha256_gzip": "9b3e51c9466f996762273766daf35655d2a9dfbdd592e27e3bdfe70c103736cf",
+  "sha256_decompressed": "0c31edfd97994486ca7233df60af75718f3c406fe0165dfa7280a7cdfe1ebf7e",
+  "source_url": "https://files.rcsb.org/download/6OS0.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:30:38 GMT",
+  "etag": "\"0bd770fd254a1cd49b76aa4b1713b298-gz\"",
+  "obtained_utc": "2026-12-01T04:42:57Z"
+}

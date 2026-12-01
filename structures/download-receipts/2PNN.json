@@ -1,0 +1,11 @@
+{
+  "id": "2PNN",
+  "file": "mmcif/2PNN.cif.gz",
+  "bytes": 65847,
+  "sha256_gzip": "d035ee107502fea0533cd0391734bda878c0a474700e0faf7245c6dae480c98d",
+  "sha256_decompressed": "3b2137d46b74a4739c3c4937ea02df3a579af1998dde2551b04ab69897875e8d",
+  "source_url": "https://files.rcsb.org/download/2PNN.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:32:56 GMT",
+  "etag": "\"1b814945265035f600843fa17327f43f-gz\"",
+  "obtained_utc": "2026-12-01T04:42:06Z"
+}

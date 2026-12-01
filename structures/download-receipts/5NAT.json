@@ -1,0 +1,11 @@
+{
+  "id": "5NAT",
+  "file": "mmcif/5NAT.cif.gz",
+  "bytes": 116631,
+  "sha256_gzip": "3317ad2078cf47605b3ad85304f3c8619accb091866b4c7a0436ca7f821a7b5d",
+  "sha256_decompressed": "157e167c6d6999681704b121f55f66dcb65aaffaf61ae6636444d9c276734ba1",
+  "source_url": "https://files.rcsb.org/download/5NAT.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:26:54 GMT",
+  "etag": "\"a1c0fbba46625bec84d2d88e8dcdcfcb-gz\"",
+  "obtained_utc": "2026-12-01T04:42:42Z"
+}

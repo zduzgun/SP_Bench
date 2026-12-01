@@ -1,0 +1,11 @@
+{
+  "id": "30PU",
+  "file": "mmcif/30PU.cif.gz",
+  "bytes": 677522,
+  "sha256_gzip": "933bf81cc17593526a715a3b198ca70831df31fccf424bb81433fc6d13facbda",
+  "sha256_decompressed": "7537ad6eeb255692c3ffcc29804fb0c723af3da9682d204db88cb78275cdd1fd",
+  "source_url": "https://files.rcsb.org/download/30PU.cif.gz",
+  "last_modified": "Sat, 07 Nov 2026 02:43:18 GMT",
+  "etag": "\"de987ac857e0496195790f1743234a72-gz\"",
+  "obtained_utc": "2026-12-01T04:42:10Z"
+}

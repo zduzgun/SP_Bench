@@ -1,0 +1,11 @@
+{
+  "id": "1AUT",
+  "file": "mmcif/1AUT.cif.gz",
+  "bytes": 105140,
+  "sha256_gzip": "7905659901b155094de0c58f1f7eb235e21cb0f6e7586e2491e026e3559d5a36",
+  "sha256_decompressed": "730935341609f1a0963669fae404dd038b83dab507f44611382cfed7bb0e8ec2",
+  "source_url": "https://files.rcsb.org/download/1AUT.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 16:51:42 GMT",
+  "etag": "\"a02653c457ee785d8cda52265c856e66-gz\"",
+  "obtained_utc": "2026-12-01T04:41:45Z"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "6RA7",
+  "file": "mmcif/6RA7.cif.gz",
+  "bytes": 144202,
+  "sha256_gzip": "79f1964583c30c96fd3c17a7d87158a3415f45922189cfb942528eb139c5e2f8",
+  "sha256_decompressed": "dab1b23e275f9ce74245b836bbc7d300c37f688978683fd01f563864cc510652",
+  "source_url": "https://files.rcsb.org/download/6RA7.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:37:27 GMT",
+  "etag": "\"54bc6420085e6ac88f07f49808ddcd6e-gz\"",
+  "obtained_utc": "2026-12-01T04:42:58Z"
+}

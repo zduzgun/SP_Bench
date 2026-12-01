@@ -1,0 +1,11 @@
+{
+  "id": "3NPC",
+  "file": "mmcif/3NPC.cif.gz",
+  "bytes": 163480,
+  "sha256_gzip": "de0199d6555ce368cedb3f190891befe670f488ca3dc0f5e8c8adcfb2731dbe7",
+  "sha256_decompressed": "99c6f602478d84f6ae19c82b9cb7396ce656c8f1ba75d2e893f3ec8eb50e58fc",
+  "source_url": "https://files.rcsb.org/download/3NPC.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:27:51 GMT",
+  "etag": "\"8a799427107241971c6e139a9885ea2a-gz\"",
+  "obtained_utc": "2026-12-01T04:42:17Z"
+}

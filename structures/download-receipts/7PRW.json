@@ -1,0 +1,11 @@
+{
+  "id": "7PRW",
+  "file": "mmcif/7PRW.cif.gz",
+  "bytes": 353582,
+  "sha256_gzip": "7eaa87ef1ff8adf293eb84759e0ee55df654c2df9d9a2102da4c90ded3bd2cd9",
+  "sha256_decompressed": "80d81794e9b992e709ebf3f95366e1a0e8c842b6576a503fe71c7ca66568ecd9",
+  "source_url": "https://files.rcsb.org/download/7PRW.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:33:17 GMT",
+  "etag": "\"46ca4e098260073c1ce9166c2433b42e-gz\"",
+  "obtained_utc": "2026-12-01T04:43:08Z"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "8X6P",
+  "file": "mmcif/8X6P.cif.gz",
+  "bytes": 112026,
+  "sha256_gzip": "938d5518b1faf0062995c811ae0c775580d909143542ece6b484178bf08ef7e9",
+  "sha256_decompressed": "235796240f8997b3fda4158e100065766ea18325dc27103c1cff1a3356898c96",
+  "source_url": "https://files.rcsb.org/download/8X6P.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:51:25 GMT",
+  "etag": "\"5893045973e4adccd926e13a58f26d92-gz\"",
+  "obtained_utc": "2026-12-01T04:43:15Z"
+}

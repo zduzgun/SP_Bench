@@ -1,0 +1,11 @@
+{
+  "id": "7FEZ",
+  "file": "mmcif/7FEZ.cif.gz",
+  "bytes": 92984,
+  "sha256_gzip": "bb486ddc623c5db57cd8bf8c5cbe8783282a74cd1a70c6dcfb42a43c15564ee6",
+  "sha256_decompressed": "ec5db59281cf8acf04e7f06703bee996871221c9d018e42ea663805b8cb30951",
+  "source_url": "https://files.rcsb.org/download/7FEZ.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:05:29 GMT",
+  "etag": "\"47298aefcfbce6c93d0e3387a35aef6d-gz\"",
+  "obtained_utc": "2026-12-01T04:43:04Z"
+}

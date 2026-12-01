@@ -1,0 +1,11 @@
+{
+  "id": "5MYV",
+  "file": "mmcif/5MYV.cif.gz",
+  "bytes": 600564,
+  "sha256_gzip": "9e65d9e8789831b7256af0b1fbfe453ef3d2b95b4f9ca01cc8be322de2c31faa",
+  "sha256_decompressed": "aa85c77ca1c82d227927378ed20ae4567ded8fffa9f96986eeaddcbdad4e2dcf",
+  "source_url": "https://files.rcsb.org/download/5MYV.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:26:04 GMT",
+  "etag": "\"4f6dfe8aaaacf557ef2f8d2f43c7f09d-gz\"",
+  "obtained_utc": "2026-12-01T04:42:43Z"
+}

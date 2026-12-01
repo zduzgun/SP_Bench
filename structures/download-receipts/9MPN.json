@@ -1,0 +1,11 @@
+{
+  "id": "9MPN",
+  "file": "mmcif/9MPN.cif.gz",
+  "bytes": 231548,
+  "sha256_gzip": "5c336e9326f114bd3c999199e779b4d32c6243347439b9557ba5a7b953a58b2e",
+  "sha256_decompressed": "8ae17092ffc3152833919a52dba29b6612e0c0fe96bd6c39acb5c947771271eb",
+  "source_url": "https://files.rcsb.org/download/9MPN.cif.gz",
+  "last_modified": "Sat, 11 Apr 2026 01:43:04 GMT",
+  "etag": "\"a70c73b515f8bcfab5e81a6f780ff625-gz\"",
+  "obtained_utc": "2026-12-01T04:43:19Z"
+}

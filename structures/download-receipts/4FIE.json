@@ -1,0 +1,11 @@
+{
+  "id": "4FIE",
+  "file": "mmcif/4FIE.cif.gz",
+  "bytes": 139774,
+  "sha256_gzip": "92d015d2bb9e459837ab37b951b1b6b5942e58cc6c26829fbc34af34b62c139e",
+  "sha256_decompressed": "4c397c644b1bbfbbfcd805e6b22ad7573b5137a0d17fb480603255f1261df819",
+  "source_url": "https://files.rcsb.org/download/4FIE.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:05:48 GMT",
+  "etag": "\"9ecd172c38bc2b926c1e1b147422bcb9-gz\"",
+  "obtained_utc": "2026-12-01T04:42:25Z"
+}

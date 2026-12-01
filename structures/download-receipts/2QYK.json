@@ -1,0 +1,11 @@
+{
+  "id": "2QYK",
+  "file": "mmcif/2QYK.cif.gz",
+  "bytes": 155339,
+  "sha256_gzip": "9fc7194cc73d1648ade5f36f2dae0fe5dd43add4a76fc95f902313cce5ea72bc",
+  "sha256_decompressed": "13eae0c773347fdda018a0a4535e3d9b0ec4c0ccdd6c3da37ffef97ee046518b",
+  "source_url": "https://files.rcsb.org/download/2QYK.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:36:29 GMT",
+  "etag": "\"f4df6090ab84be43e23ea183d3cec86c-gz\"",
+  "obtained_utc": "2026-12-01T04:42:05Z"
+}

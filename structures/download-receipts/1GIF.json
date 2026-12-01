@@ -1,0 +1,11 @@
+{
+  "id": "1GIF",
+  "file": "mmcif/1GIF.cif.gz",
+  "bytes": 80145,
+  "sha256_gzip": "078e78139d5bbecc3d5be65ae7b544223d831c9f4c3a5db6f254ce1890c22009",
+  "sha256_decompressed": "1892d8c94964f5f4e16e6104a8b59a2e9e9f534e8304b47d84ec8de4ea419845",
+  "source_url": "https://files.rcsb.org/download/1GIF.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:08:49 GMT",
+  "etag": "\"e3712d273543171513046757cddae663-gz\"",
+  "obtained_utc": "2026-12-01T04:41:50Z"
+}

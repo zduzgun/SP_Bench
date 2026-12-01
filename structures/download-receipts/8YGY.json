@@ -1,0 +1,11 @@
+{
+  "id": "8YGY",
+  "file": "mmcif/8YGY.cif.gz",
+  "bytes": 69886,
+  "sha256_gzip": "78e816641700349e913cae0bb3dde966b8b0bc0205f5b664df01909985b5a59d",
+  "sha256_decompressed": "c16152645e6bcb382aca3710895cfc1fd1c5ba27c2ec803c127f7b9b7ef7e936",
+  "source_url": "https://files.rcsb.org/download/8YGY.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:54:18 GMT",
+  "etag": "\"4ddcf2e6b464577200acc8c73a748206-gz\"",
+  "obtained_utc": "2026-12-01T04:43:15Z"
+}

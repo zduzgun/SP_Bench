@@ -1,0 +1,11 @@
+{
+  "id": "1ULA",
+  "file": "mmcif/1ULA.cif.gz",
+  "bytes": 69346,
+  "sha256_gzip": "c97bb47c11913c752d8fd2fe8681c218f21f485d4ef14a17527d1e4832fc4f88",
+  "sha256_decompressed": "d5892b414d1991933dfa5b3e62e94a83307a43798f8a785703a84d6dca8b0719",
+  "source_url": "https://files.rcsb.org/download/1ULA.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:44:57 GMT",
+  "etag": "\"3d3362704bb897c132d9fb32f652e608-gz\"",
+  "obtained_utc": "2026-12-01T04:41:59Z"
+}

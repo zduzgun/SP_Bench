@@ -1,0 +1,97 @@
+# SP_Bench (v1.0)
+
+**SP_Bench** (**S**pearman–**P**earson **Bench**mark) is an engine-independent, offline-reproducible benchmark for evaluating how accurately molecular docking engines, physics-based scoring functions, and machine-learning affinity models rank small molecules within the same experimental binding assay. All affinity labels are curated from **ChEMBL 37** without using any model predictions during selection.
+
+[Explore the offline catalogue](docs/index.html) · [Catalogue table (`series-catalog.csv.gz`)](docs/series-catalog.csv.gz) · [X-ray witness inventory](structures/README.md) · [Experimental 3D ligand complexes](provenance/experimental-complexes/README.md) · [Measurement-group provenance](provenance/laboratories/README.md)
+
+## Benchmark Summary
+
+| Subset | Series | Unique Ligands | Ligand–Series Medians | UniProt Accessions |
+| --- | ---: | ---: | ---: | ---: |
+| Full (`Ki` / `Kd`) | 7,487 (`6,453` / `1,034`) | 74,094 | 128,507 (`113,980` / `14,527`) | 830 |
+| Hit-to-lead (`congeneric`) | 4,079 | 63,039 | 97,412 | 473 |
+| 100-fold affinity span (`ΔpK ≥ 2`) | 4,196 | 58,367 | 89,150 | 663 |
+| Hit-to-lead & `ΔpK ≥ 2` | 2,771 | 52,768 | 73,503 | 395 |
+| Small descriptive (`n = 5–9`) | 2,671 | 10,800 | 18,040 | 602 |
+| Experimental 3D ligand contact (`≤ 5 Å`) | 1,321 | 14,958 | 22,317 | 362 |
+
+Series are source-defined `document × assay × single-protein target × species × endpoint` groups over mammalian UniProt accessions (`6,981` *Homo sapiens* and `506` other mammalian series), keyed by stereo-aware full 27-character standard InChIKeys. Source publication/patent years span **1976–2025** across 7,435 series (`7,120` publications, `315` patents), while `52` dataset-source series carry no publication year.
+
+## Curation & Filtering
+
+- **Assay filter (ChEMBL 37 `B/D/9`):** Binding (`assay_type = 'B'`), direct target assignment (`relationship_type = 'D'`), single-protein target confidence score `9`.
+- **Exact affinity endpoints:** Strictly exact (`relation = '='`), positive, finite `Ki` or `Kd` values standardized to nanomolar (`nM`). `Ki` and `Kd` are never pooled into the same series.
+- **Chemical identity verification:** Every accepted measurement's source SMILES was independently verified with RDKit to reproduce its full stereo-aware standard InChIKey. No heavy-atom cap or upper series-size cap is imposed.
+- **Replicate aggregation:** Within each `(series_id, inchi_key)` pair, replicate measurements are collapsed to `median_pK = median(9 - log10(nM))` (higher values indicate stronger binding).
+- **Series inclusion thresholds:** At least `5` distinct ligands and at least `3` distinct `pK` levels after replicate collapse. Series with `5–9` ligands are flagged `small_descriptive = 1`.
+- **Hit-to-lead (`congeneric`) tag:** Requires `n ≥ 10`, `levels ≥ 10`, `levels / n ≥ 0.2`, population `SD(pK) ≥ 0.25`, and mean all-unordered-distinct-pairs Tanimoto similarity `≥ 0.25` (RDKit 2048-bit Morgan fingerprints, radius 2, no chirality).
+- **100-fold span tag (`spans_100_fold`):** Series with observed `pK_span ≥ 2.0`.
+
+## Structures, Ligands & Scientific Caveats
+
+- **2D chemical library:** `data/ligands-2d.sdf.gz` contains all **74,094** measured molecules exported directly from ChEMBL 37 molfiles; every record's full standard InChIKey was independently reproduced with RDKit.
+- **Target-level X-ray witnesses (`structures/`):** Contains **824** deposited X-ray mmCIF structures covering all **830** target UniProt chains (median resolution `2.50 Å`; `1,641` series are linked to witnesses with resolution `> 3.0 Å`). These coordinates serve as structural discovery evidence and are **not** automatically pocket-verified docking receptors; inspect construct, isoform, mutations, cofactors, and pocket geometry before receptor preparation. See [structures/README.md](structures/README.md).
+- **Experimental 3D ligand contacts (`provenance/experimental-complexes/`):** A separate scan of **30,614** SIFTS-mapped X-ray entries identified **1,620** distinct benchmark ligands within `5 Å` of an observed target residue across **3,036** PDB entries and **1,321** series (`1,605` distinct ligands / `1,934` target–ligand pairs with RDKit full-InChIKey verified 3D SDF coordinates). See [provenance/experimental-complexes/README.md](provenance/experimental-complexes/README.md).
+- **Measurement-group provenance (`provenance/laboratories/`):** Every series preserves its native ChEMBL assay and document identifiers (`7,482` assays, `3,972` documents). Primary evidence assigns a named provider, research group, or screening program to **501** series (`181` of which also have experimental 3D ligand contact). Physical facility identity for the remaining series is intentionally left unassigned. See [provenance/laboratories/README.md](provenance/laboratories/README.md).
+- **Target-family concentration & overlap caveats:** Some targets contribute large numbers of series (e.g., carbonic anhydrases CA1/CA2/CA9/CA12 account for `902` series and major aminergic/adenosine GPCRs account for over `1,100` series). Accordingly, the scorer reports **per-target (UniProt accession) equal-weight medians** alongside equal-series medians. SP_Bench makes no universal held-out claim for external machine-learning models; users evaluating learned predictors should report protein, pocket, ligand, and temporal overlap separately.
+
+## Repository Layout
+
+- `data/series.csv.gz` — Series-level metadata, subset tags (`congeneric`, `spans_100_fold`, `small_descriptive`, `experimental_3d_ligand_count`), target/witness descriptors, and source URLs (`7,487` rows, `43` columns).
+- `data/ligands.csv.gz` — Canonical `inchi_key`, verified `smiles`, and `in_hit_to_lead` flag (`74,094` rows).
+- `data/ligands-2d.sdf.gz` — ChEMBL 37 2D chemical graphs and depictions for all `74,094` ligands.
+- `data/affinities.csv.gz` — Frozen reference `(series_id, inchi_key, endpoint, median_pK, hit_to_lead)` table (`128,507` rows).
+- `data/measurements.csv.gz` — All `131,740` accepted raw ChEMBL 37 measurements (`13` columns).
+- `prediction-template.csv` — Blank `(series_id, inchi_key, score)` submission template (`128,507` rows).
+- `structures/` — 824 witness mmCIF files, SHA-256 receipts, and target-witness index.
+- `docs/` — Self-contained offline HTML catalogue (`docs/index.html`) and joined catalogue CSV (`docs/series-catalog.csv.gz`).
+- `tools/` — Offline stdlib-only scorer (`score.py`), checksum verifier (`checksums.py`), builder (`build.py`), SDF exporter (`export_sdf.py`), and catalogue generator (`build_site_catalog.py`).
+- `provenance/` — Policy (`source-policy.json`), build provenance (`build.json`), verification audit (`verification-audit.json`), licenses, experimental 3D complexes, and laboratory attribution evidence.
+- `SHA256SUMS` — Deterministic byte-level manifest for all tracked benchmark files.
+
+## Offline Evaluation & Integrity Verification
+
+All evaluation and verification scripts use **Python ≥ 3.9 standard library only** (no third-party dependencies, no network calls).
+
+1. **Verify benchmark file integrity:**
+
+```bash
+python tools/checksums.py --root . --check
+```
+
+2. **Score predictions:** Fill a **copy** of `prediction-template.csv` (keeping header `series_id,inchi_key,score`) and write results to an external output directory. Use `--direction higher` when larger scores mean stronger binding (e.g., `pK`, CNN affinity), or `--direction lower` when more negative scores mean stronger binding (e.g., docking kcal/mol).
+
+```bash
+python tools/score.py /path/to/my-predictions.csv --direction lower --out /path/to/my-scores
+```
+
+The scorer writes `series_metrics.csv` and `summary.json` reporting:
+- **Primary metric:** Equal-series median within-series tie-adjusted **Spearman $\rho$** over complete evaluable series.
+- **Target-balanced metrics:** **Per-target (UniProt accession) equal-weight median** Spearman $\rho$, Kendall $\tau_b$, and Pearson $r$ (first taking the within-target median across series, then the median across targets) to control for target-family concentration.
+- **Secondary metrics:** Equal-series median and $n$-weighted mean **Kendall $\tau_b$** (tie-adjusted), **Pearson $r$**, and $n$-weighted Spearman $\rho$, with explicit handling of missing, blank, partial-coverage, and constant-prediction series.
+- **Stratified groups:** `all`, `Ki`, `Kd`, `hit_to_lead`, `spans_100_fold`, `hit_to_lead_and_100_fold`, `small_descriptive`, `n_ge_10`, and `experimental_3d_contact` (automatically populated from `data/series.csv.gz`, or configurable via `--series-metadata`).
+
+Scoring the unmodified `prediction-template.csv` acts as a dry run producing zero coverage. To rebuild `data/ligands-2d.sdf.gz` from the original ChEMBL 37 SQLite release, run:
+
+```bash
+python tools/export_sdf.py /path/to/chembl_37.db data/ligands.csv.gz data/ligands-2d.sdf.gz
+```
+
+## Licensing & Attribution
+
+- **Code, scripts, and original documentation:** Released under the [MIT License](LICENSE).
+- **Curated ChEMBL 37 data (`data/`, `docs/series-catalog.csv.gz`, `docs/series-data.js`, `provenance/laboratories/`):** Derived from **ChEMBL v37** under **CC BY-SA 3.0 Unported** ([license](provenance/licenses/ChEMBL37-LICENSE.txt), [required attribution](provenance/licenses/ChEMBL37-REQUIRED.ATTRIBUTION.txt)). Cite Mendez et al., *Nucleic Acids Research* 2019 ([10.1093/nar/gky1075](https://doi.org/10.1093/nar/gky1075)) and original primary studies linked per series.
+- **Structural coordinates (`structures/`, `provenance/experimental-complexes/`):** Deposited PDBx/mmCIF and SDF records follow **wwPDB / RCSB CC0** usage policies ([RCSB](https://www.rcsb.org/pages/usage-policy), [wwPDB](https://www.wwpdb.org/about/usage-policies)), mapped via **PDBe SIFTS** ([10.1093/nar/gky1114](https://doi.org/10.1093/nar/gky1114)) with **UniProt** attribution ([UniProt license](https://www.uniprot.org/help/license)).
+- **Optional CCD cache:** The full wwPDB Chemical Component Dictionary (`structures/ccd/components.cif.gz`) is git-ignored as an optional local cache; its upstream URL and SHA-256 digest are recorded in [structures/ccd/dictionary-sha256.csv](structures/ccd/dictionary-sha256.csv).
+
+## Boltz
+
+BoltzMol-1 is listed as a separate external evaluation of compounds selected for prospective testing. The track documents the source and protocol. It requires compound-level measurements and verified reuse terms before scoring can begin. [Boltz evaluation track](boltz/README.md)
+
+## External affinity benchmarks
+
+The external panels include separate crystal controls and docking workflows for the public GOLD, D3R, Roche, CASF and Schrödinger series. [External benchmark registry](external/README.md)
+
+## Citation
+
+If you use SP_Bench in academic work, please cite the dataset using [CITATION.cff](CITATION.cff) alongside the underlying ChEMBL 37, wwPDB, SIFTS, and primary experimental publications.

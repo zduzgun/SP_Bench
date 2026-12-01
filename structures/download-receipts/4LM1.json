@@ -1,0 +1,11 @@
+{
+  "id": "4LM1",
+  "file": "mmcif/4LM1.cif.gz",
+  "bytes": 158348,
+  "sha256_gzip": "821838b555d2882746babb637820bc7518dc0954c9e3511e0292645e497d73cc",
+  "sha256_decompressed": "17d0f058a4b7f6601060a5ea11e68c1e825c71faf7fccb73ec66776b1d69f6e0",
+  "source_url": "https://files.rcsb.org/download/4LM1.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:22:42 GMT",
+  "etag": "\"00345a379382fcfb719ca9af8bdd3cb3-gz\"",
+  "obtained_utc": "2026-12-01T04:42:29Z"
+}

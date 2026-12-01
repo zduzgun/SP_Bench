@@ -1,0 +1,11 @@
+{
+  "id": "6U2H",
+  "file": "mmcif/6U2H.cif.gz",
+  "bytes": 427289,
+  "sha256_gzip": "db493260668120d73f3230d0a9791c41176fb23e57a7da899877582ee761487d",
+  "sha256_decompressed": "fa6cc0cb94045ebabc61216facc738f3e78927f0c3c234210f0fc870815cead3",
+  "source_url": "https://files.rcsb.org/download/6U2H.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:43:43 GMT",
+  "etag": "\"a91a486a4e15388767134eebe5d69927-gz\"",
+  "obtained_utc": "2026-12-01T04:43:00Z"
+}

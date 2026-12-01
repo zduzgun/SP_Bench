@@ -1,0 +1,11 @@
+{
+  "id": "4NEU",
+  "file": "mmcif/4NEU.cif.gz",
+  "bytes": 243283,
+  "sha256_gzip": "9fa797d0fe6d33a3732425873a5ea5a68030a7fb17155b5c4524b48840a176d7",
+  "sha256_decompressed": "e7d5b63d103c53c21757620be4e190e2a90b0e1e4e7644e345bb4933bc3da31a",
+  "source_url": "https://files.rcsb.org/download/4NEU.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:27:10 GMT",
+  "etag": "\"2756e4c362fe352a2086132ea48da939-gz\"",
+  "obtained_utc": "2026-12-01T04:42:30Z"
+}

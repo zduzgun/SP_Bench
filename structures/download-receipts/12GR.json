@@ -1,0 +1,11 @@
+{
+  "id": "12GR",
+  "file": "mmcif/12GR.cif.gz",
+  "bytes": 171477,
+  "sha256_gzip": "bd4e0d1904a3c30fd33dc06d60c45e0d1d0e6cd106a775446ca823d83cd8b4b9",
+  "sha256_decompressed": "dd924fea53386a62a2883765ec5c5b3b2839bb70968066c0b8e0121aeac9e86e",
+  "source_url": "https://files.rcsb.org/download/12GR.cif.gz",
+  "last_modified": "Sat, 21 Nov 2026 21:45:36 GMT",
+  "etag": "\"95a0c9840397b918117df3018e7236b3-gz\"",
+  "obtained_utc": "2026-12-01T04:41:44Z"
+}

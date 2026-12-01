@@ -1,0 +1,11 @@
+{
+  "id": "1LHN",
+  "file": "mmcif/1LHN.cif.gz",
+  "bytes": 53129,
+  "sha256_gzip": "c71776edfe3d8bd2f84270279231a06bed825cec1b441b5680cd7b989ab5aaa0",
+  "sha256_decompressed": "0755828509fa58ed3afdb28a5b55b2c42c1ab50a05d50d65b0463a45692ea4d3",
+  "source_url": "https://files.rcsb.org/download/1LHN.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:22:21 GMT",
+  "etag": "\"593189c176b6dccd0e050d54251ca041-gz\"",
+  "obtained_utc": "2026-12-01T04:41:52Z"
+}

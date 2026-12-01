@@ -1,0 +1,2 @@
+﻿id,file,bytes,sha256_gzip,sha256_decompressed,source_url,last_modified,etag,obtained_utc
+CCD,ccd/components.cif.gz,121205181,2cd246269e8ab1d48a4e6ba640b6a926a2523f71209fb1667a4724f0192a7396,381c4b94747d3097ccee9b641a9d69e6530e920b5ce279b2ac9afbbfbbfae0bb,https://files.wwpdb.org/pub/pdb/data/monomers/components.cif.gz,"Sat, 21 Nov 2026 19:46:54 GMT","""b7bdd58f385bff136a2bbca6508f49d1-15""",2026-12-01T04:41:59Z

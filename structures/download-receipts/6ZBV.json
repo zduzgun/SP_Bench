@@ -1,0 +1,11 @@
+{
+  "id": "6ZBV",
+  "file": "mmcif/6ZBV.cif.gz",
+  "bytes": 261300,
+  "sha256_gzip": "4e465b3ad8eab7907b6e0ad9302819893bf7c7c99aab679e18df468ee203d977",
+  "sha256_decompressed": "5f53fb70792cb72058061c0d7a040fb8bf0a22870bdce9759ce4f5a27d4d7aba",
+  "source_url": "https://files.rcsb.org/download/6ZBV.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:56:18 GMT",
+  "etag": "\"df5c8938a7ca23c89629c34aaad9b3fd-gz\"",
+  "obtained_utc": "2026-12-01T04:43:03Z"
+}

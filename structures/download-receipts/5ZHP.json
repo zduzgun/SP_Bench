@@ -1,0 +1,11 @@
+{
+  "id": "5ZHP",
+  "file": "mmcif/5ZHP.cif.gz",
+  "bytes": 174843,
+  "sha256_gzip": "2c9d312ae7232a46bd46de30fbbd088a9b2e359ecb19434f2af06754370fc53a",
+  "sha256_decompressed": "5fd76e93a95606844fe96c4521875362ff04f5e66beb1cb09ca6441375354a6f",
+  "source_url": "https://files.rcsb.org/download/5ZHP.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:56:42 GMT",
+  "etag": "\"87060690d4435045f757f97e3cae07da-gz\"",
+  "obtained_utc": "2026-12-01T04:42:48Z"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "1J1B",
+  "file": "mmcif/1J1B.cif.gz",
+  "bytes": 169008,
+  "sha256_gzip": "ffd095d10c185a9b96890edea61f7d18764532104d86fb6333f17d10bd2ac87a",
+  "sha256_decompressed": "ebee54cdd5057e98c8ba25be6fae8b35421940e1faef4f69952c414eaf73832c",
+  "source_url": "https://files.rcsb.org/download/1J1B.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:15:54 GMT",
+  "etag": "\"9fc2a9e8a788dc5af83feea33e99fa5f-gz\"",
+  "obtained_utc": "2026-12-01T04:41:51Z"
+}

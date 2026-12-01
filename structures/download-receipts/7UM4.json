@@ -1,0 +1,11 @@
+{
+  "id": "7UM4",
+  "file": "mmcif/7UM4.cif.gz",
+  "bytes": 110960,
+  "sha256_gzip": "5cb73661b04e0ec9e1a8a78009625cb2e9ec72febd95aef09a94fcea9861b64e",
+  "sha256_decompressed": "c442b7666df823e7b63a4000aba665155dca7a1cb99fed929495daf8f0b016cf",
+  "source_url": "https://files.rcsb.org/download/7UM4.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:45:03 GMT",
+  "etag": "\"35dc0a941d608c7fca1abe56b2b026f3-gz\"",
+  "obtained_utc": "2026-12-01T04:43:09Z"
+}

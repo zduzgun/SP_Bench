@@ -1,0 +1,11 @@
+{
+  "id": "5WUK",
+  "file": "mmcif/5WUK.cif.gz",
+  "bytes": 180800,
+  "sha256_gzip": "323987f1d144d0abae3b746b898acde0eb47a95342e025ff458f24994b2f6e47",
+  "sha256_decompressed": "2ab5c972a3c6108fae46540d57ebf7110f90efa02a076ace01d4d85de4d0ca7a",
+  "source_url": "https://files.rcsb.org/download/5WUK.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:50:35 GMT",
+  "etag": "\"1f86d3fec19fa588646e89d85996b4ff-gz\"",
+  "obtained_utc": "2026-12-01T04:42:47Z"
+}

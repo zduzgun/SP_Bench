@@ -1,0 +1,11 @@
+{
+  "id": "3OLL",
+  "file": "mmcif/3OLL.cif.gz",
+  "bytes": 235232,
+  "sha256_gzip": "808357c3b3f07f6376b87d35f2e4ebd2f215aced84fb21bf822c96e1cb12e9d5",
+  "sha256_decompressed": "c27775c5762e1635bf5140f09d308f8e08627eadbfd221ea119fa04771da49dd",
+  "source_url": "https://files.rcsb.org/download/3OLL.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:30:04 GMT",
+  "etag": "\"91b12f350c12fa5ab7824d64c1de27bb-gz\"",
+  "obtained_utc": "2026-12-01T04:42:17Z"
+}

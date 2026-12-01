@@ -1,0 +1,11 @@
+{
+  "id": "3ML5",
+  "file": "mmcif/3ML5.cif.gz",
+  "bytes": 74097,
+  "sha256_gzip": "250d7a13f37c686f02486aa6ee7bd74dd4bd1b097ef0ea0501839056813f34f2",
+  "sha256_decompressed": "54449bc4828760898175d01866b8b886705ec8c9a2e830bb8b42a17e5ac41806",
+  "source_url": "https://files.rcsb.org/download/3ML5.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:25:07 GMT",
+  "etag": "\"3a4d5fa8ed99afed74beb4f02038f05f-gz\"",
+  "obtained_utc": "2026-12-01T04:42:16Z"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "2VQJ",
+  "file": "mmcif/2VQJ.cif.gz",
+  "bytes": 100319,
+  "sha256_gzip": "3131fa6317c9a6c8fec0d15bf5ba7adea43ce9bb42f645d45125f63e64f3df93",
+  "sha256_decompressed": "1a0da8b386d2b525de751eea7c4b27310e36ea0aac7c9112823d110c4975f2f3",
+  "source_url": "https://files.rcsb.org/download/2VQJ.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:47:49 GMT",
+  "etag": "\"8c0447011c61196826e844a5f7544c54-gz\"",
+  "obtained_utc": "2026-12-01T04:42:07Z"
+}

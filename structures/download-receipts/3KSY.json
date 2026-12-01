@@ -1,0 +1,11 @@
+{
+  "id": "3KSY",
+  "file": "mmcif/3KSY.cif.gz",
+  "bytes": 287251,
+  "sha256_gzip": "4cdaa3090b6e02e3db038458e1ad1efd277773046d1ef89fde5e2176906ad64b",
+  "sha256_decompressed": "425260bfa4cfcaa4a0894788d51aecd7087ce49c03295efd02d3057f598e47c6",
+  "source_url": "https://files.rcsb.org/download/3KSY.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:20:40 GMT",
+  "etag": "\"7b8cebfb8b291a90b1b917da538aabce-gz\"",
+  "obtained_utc": "2026-12-01T04:42:15Z"
+}

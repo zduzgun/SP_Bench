@@ -1,0 +1,11 @@
+{
+  "id": "5VDK",
+  "file": "mmcif/5VDK.cif.gz",
+  "bytes": 125940,
+  "sha256_gzip": "7af1d028294646a229f591c6f671e5bf9191616e6722030a476453252540d95c",
+  "sha256_decompressed": "0f78c8b9c95a97ed94157a9143bbd603688278baf6d2bdcd00f10d6bbf38ef23",
+  "source_url": "https://files.rcsb.org/download/5VDK.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:47:01 GMT",
+  "etag": "\"7131e23a89698884abb4a2a8d196a5fc-gz\"",
+  "obtained_utc": "2026-12-01T04:42:46Z"
+}

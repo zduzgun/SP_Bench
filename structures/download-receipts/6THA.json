@@ -1,0 +1,11 @@
+{
+  "id": "6THA",
+  "file": "mmcif/6THA.cif.gz",
+  "bytes": 198314,
+  "sha256_gzip": "c3feb7d9252557630b597ecd68e295c950193c4718be9b997a942ccac0ebee1b",
+  "sha256_decompressed": "6ebf844acedc1afd2c6ca0e768220076c2c0e43fde9f28fe80a6c22a25c94302",
+  "source_url": "https://files.rcsb.org/download/6THA.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:42:19 GMT",
+  "etag": "\"be42bf96109d5468e01a5f81d126588c-gz\"",
+  "obtained_utc": "2026-12-01T04:42:59Z"
+}

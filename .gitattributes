@@ -1,0 +1,2 @@
+# The byte manifest must be stable across Windows and Linux checkouts.
+* -text

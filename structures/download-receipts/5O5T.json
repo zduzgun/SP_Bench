@@ -1,0 +1,11 @@
+{
+  "id": "5O5T",
+  "file": "mmcif/5O5T.cif.gz",
+  "bytes": 358026,
+  "sha256_gzip": "7000f45b68da0944dc36df742efd535820137fea0670c97b327cdc79dc88bf0a",
+  "sha256_decompressed": "6c7ce0e66f94cc6a6fdec7bcf1be300cc38a7855d47919356c3f6e21ddec9251",
+  "source_url": "https://files.rcsb.org/download/5O5T.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:28:57 GMT",
+  "etag": "\"be5d836dd0033f5393715dfe34f8886e-gz\"",
+  "obtained_utc": "2026-12-01T04:42:43Z"
+}

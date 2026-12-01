@@ -1,0 +1,11 @@
+{
+  "id": "1OZ2",
+  "file": "mmcif/1OZ2.cif.gz",
+  "bytes": 96531,
+  "sha256_gzip": "8c01357414a04498b3c13528bac27d7542d3b197fdcae7c9ff6280b645ceeb17",
+  "sha256_decompressed": "e99ba562ab67459eac367b6e9de97e6693aff649ab1e2bf4d48c401f97b6276c",
+  "source_url": "https://files.rcsb.org/download/1OZ2.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:31:07 GMT",
+  "etag": "\"f05d029964a2a832fbd07938fac22b66-gz\"",
+  "obtained_utc": "2026-12-01T04:41:56Z"
+}

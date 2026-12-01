@@ -1,0 +1,11 @@
+{
+  "id": "7CGA",
+  "file": "mmcif/7CGA.cif.gz",
+  "bytes": 301011,
+  "sha256_gzip": "c4b0ffa65f6367ea89079647be90e75f4af054d71457aaa4ae2739263a87ae1c",
+  "sha256_decompressed": "7142dece6ce1d2404c8a2d4a11f8065b1d56b1128665c4312feeacb5341e3f78",
+  "source_url": "https://files.rcsb.org/download/7CGA.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 16:56:28 GMT",
+  "etag": "\"7bd099947ff3e7a9d59139af4a3bcef1-gz\"",
+  "obtained_utc": "2026-12-01T04:43:04Z"
+}

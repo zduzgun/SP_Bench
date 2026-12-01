@@ -1,0 +1,11 @@
+{
+  "id": "5UUK",
+  "file": "mmcif/5UUK.cif.gz",
+  "bytes": 125655,
+  "sha256_gzip": "9b5080dd22fffc5f0699f1a9cb194ec50f73dc0ec3318a32e103e58ff3713cbf",
+  "sha256_decompressed": "3651e935261217da15bff379330d1a73b1dd08ce6c0dbcf5bd6e802c132d84a1",
+  "source_url": "https://files.rcsb.org/download/5UUK.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:45:34 GMT",
+  "etag": "\"eeaac6da7be0a6b733b289c0182f7edd-gz\"",
+  "obtained_utc": "2026-12-01T04:42:46Z"
+}

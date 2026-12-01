@@ -1,0 +1,11 @@
+{
+  "id": "1T0L",
+  "file": "mmcif/1T0L.cif.gz",
+  "bytes": 366780,
+  "sha256_gzip": "c3dda8df82e4e786843f5aa526f8d911a6f120b7f4f5482a0757512111d415b6",
+  "sha256_decompressed": "f00a2c307f48ce79fa732c04147d4c9ad069659930c5efa2ef20b72fc9259703",
+  "source_url": "https://files.rcsb.org/download/1T0L.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:41:19 GMT",
+  "etag": "\"db2bb2e89942f0adbba597fe2e51bc0e-gz\"",
+  "obtained_utc": "2026-12-01T04:41:58Z"
+}

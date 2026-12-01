@@ -1,0 +1,11 @@
+{
+  "id": "9SN0",
+  "file": "mmcif/9SN0.cif.gz",
+  "bytes": 76955,
+  "sha256_gzip": "788b7419ebafdb409f473e034235db5d9ab07fc9037801a7080ed4d696d3cad7",
+  "sha256_decompressed": "bed7b633ea974b37ea1098e23fb1a777a35054a2e6aef5a565ba010e2b9af0b1",
+  "source_url": "https://files.rcsb.org/download/9SN0.cif.gz",
+  "last_modified": "Sat, 18 Jul 2026 05:23:09 GMT",
+  "etag": "\"643a59ba230d2893c3700d7a10abbd5a-gz\"",
+  "obtained_utc": "2026-12-01T04:43:20Z"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "3JUV",
+  "file": "mmcif/3JUV.cif.gz",
+  "bytes": 110881,
+  "sha256_gzip": "7ec9ef65c173c930ea240ce16df5d2fd093a500bbe0f72bf55dcbbdccae78933",
+  "sha256_decompressed": "9cd4bfd11009074043fa5c04be5a8aef7d25dcfc54f97203b240aaf9b8ba5f72",
+  "source_url": "https://files.rcsb.org/download/3JUV.cif.gz",
+  "last_modified": "Sun, 16 Aug 2026 00:47:35 GMT",
+  "etag": "\"8f450e1c86fee3c2bde91ae39a3438dd-gz\"",
+  "obtained_utc": "2026-12-01T04:42:14Z"
+}

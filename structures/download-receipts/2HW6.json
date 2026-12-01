@@ -1,0 +1,11 @@
+{
+  "id": "2HW6",
+  "file": "mmcif/2HW6.cif.gz",
+  "bytes": 115071,
+  "sha256_gzip": "2c3f02348e9a0f8fc3ae8222e0d6d97c3963fa4c6544e018c531ec6742f3ab5a",
+  "sha256_decompressed": "8565424e3f4160828e1d4d472df9bd9e1a88995c3379235285b291438bcaf7ff",
+  "source_url": "https://files.rcsb.org/download/2HW6.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:12:54 GMT",
+  "etag": "\"d6e4915dae18390dcfd78d2921d0888f-gz\"",
+  "obtained_utc": "2026-12-01T04:42:03Z"
+}

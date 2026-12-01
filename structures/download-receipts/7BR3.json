@@ -1,0 +1,11 @@
+{
+  "id": "7BR3",
+  "file": "mmcif/7BR3.cif.gz",
+  "bytes": 209392,
+  "sha256_gzip": "9cd2d98f54df8d183ff3ad89ed73fa06fa5029d094bbfd5b0460a0463b74f50e",
+  "sha256_decompressed": "ad78a4778c9e2abdfe946c3dc52a723153839e14eb83b8b31ab3f94b2e312790",
+  "source_url": "https://files.rcsb.org/download/7BR3.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 16:54:20 GMT",
+  "etag": "\"b4180963232c76a552a97c712d046524-gz\"",
+  "obtained_utc": "2026-12-01T04:43:03Z"
+}

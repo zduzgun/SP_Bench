@@ -1,0 +1,11 @@
+{
+  "id": "7QHG",
+  "file": "mmcif/7QHG.cif.gz",
+  "bytes": 311312,
+  "sha256_gzip": "484f221355f46342696c3ce80d7379773956ba9f2fb81ec9d2aafbfdafbeff7a",
+  "sha256_decompressed": "61ad73f17d55afd6ab74d2b1a94112ef270769a1938b9664368a3b8dcf039c15",
+  "source_url": "https://files.rcsb.org/download/7QHG.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:35:15 GMT",
+  "etag": "\"dccfa0c3c0d636e1042c79afad1cdc45-gz\"",
+  "obtained_utc": "2026-12-01T04:43:08Z"
+}

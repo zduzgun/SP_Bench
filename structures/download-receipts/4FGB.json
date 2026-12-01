@@ -1,0 +1,11 @@
+{
+  "id": "4FGB",
+  "file": "mmcif/4FGB.cif.gz",
+  "bytes": 121174,
+  "sha256_gzip": "f3a63870d3f09938fd76c7a2c5df223fb0e5a843ab476de2418f87e2d7718535",
+  "sha256_decompressed": "b0d2003234bd8a8d0d0dcedbf2006d2708818a548845683d24f36e601b41e7a4",
+  "source_url": "https://files.rcsb.org/download/4FGB.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:05:37 GMT",
+  "etag": "\"d4b2fbbbd655cf3b35758fceba91cab6-gz\"",
+  "obtained_utc": "2026-12-01T04:42:25Z"
+}

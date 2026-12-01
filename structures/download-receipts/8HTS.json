@@ -1,0 +1,11 @@
+{
+  "id": "8HTS",
+  "file": "mmcif/8HTS.cif.gz",
+  "bytes": 85945,
+  "sha256_gzip": "8e37ef652c169d26bfd8e104d91daf89a0a1cd8d86d38bc7d7eae5d2571c61d5",
+  "sha256_decompressed": "4bb6b126b12b1878c153648fa41aacaa5bf0ca74c9f56efd0f3bd261397419b5",
+  "source_url": "https://files.rcsb.org/download/8HTS.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:12:43 GMT",
+  "etag": "\"8da67cd8a612b3cc3db665ada2c50b25-gz\"",
+  "obtained_utc": "2026-12-01T04:43:12Z"
+}

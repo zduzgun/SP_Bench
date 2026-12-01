@@ -1,0 +1,11 @@
+{
+  "id": "5FUT",
+  "file": "mmcif/5FUT.cif.gz",
+  "bytes": 173276,
+  "sha256_gzip": "32e7d9b0ff764a7d8f02994796e46879db9a180cef5a29449f8f89c049a5e42b",
+  "sha256_decompressed": "eae3663f585d325e319814d0dfcfe6d42d98b013bc7d82d447a412d0b0c9c72a",
+  "source_url": "https://files.rcsb.org/download/5FUT.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:06:53 GMT",
+  "etag": "\"01267f5be83a686779de14315eabd7d7-gz\"",
+  "obtained_utc": "2026-12-01T04:42:38Z"
+}

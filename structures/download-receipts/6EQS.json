@@ -1,0 +1,11 @@
+{
+  "id": "6EQS",
+  "file": "mmcif/6EQS.cif.gz",
+  "bytes": 534786,
+  "sha256_gzip": "df7e04ccba1531faec0880639fea9c00f7f91e97d86185cba523c88846775cd0",
+  "sha256_decompressed": "7f1784e0c39bcfd4c71a64ea6595e5769b29e3b887d622226fae01266cd82324",
+  "source_url": "https://files.rcsb.org/download/6EQS.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:03:27 GMT",
+  "etag": "\"426db0f2b254d88799136472514c0b09-gz\"",
+  "obtained_utc": "2026-12-01T04:42:51Z"
+}

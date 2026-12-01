@@ -1,0 +1,11 @@
+{
+  "id": "2WEL",
+  "file": "mmcif/2WEL.cif.gz",
+  "bytes": 123421,
+  "sha256_gzip": "267a88686de4c2465ee288a61ae8006dcf8e2be66d341a25fbb09cc601ee7f40",
+  "sha256_decompressed": "f89c620b11ed8a525cebcb13d20719c2520381037c3a809eeff895d0a9ab5e74",
+  "source_url": "https://files.rcsb.org/download/2WEL.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:49:25 GMT",
+  "etag": "\"3438d7485a5748a4077c33f8332b9a77-gz\"",
+  "obtained_utc": "2026-12-01T04:42:07Z"
+}

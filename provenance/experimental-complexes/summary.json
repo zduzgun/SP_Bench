@@ -1,0 +1,14 @@
+{
+  "xray_entry_ids_in_sifts": 30614,
+  "entries_returned": 30614,
+  "entries_missing": [],
+  "candidate_accessions": 830,
+  "matching_accessions": 362,
+  "matching_full_inchi_keys": 1620,
+  "matching_accession_ligand_pairs": 1957,
+  "matching_xray_entries": 3037,
+  "matching_experimental_series": 1321,
+  "rows": 3054,
+  "components_without_key": 2,
+  "interpretation": "Nonpolymer and protein occur in the same deposited X-ray entry. Pocket contact, exact assay construct and binding pose require coordinate checks."
+}

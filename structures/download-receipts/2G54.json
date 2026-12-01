@@ -1,0 +1,11 @@
+{
+  "id": "2G54",
+  "file": "mmcif/2G54.cif.gz",
+  "bytes": 435699,
+  "sha256_gzip": "2f1f59e540f37af6ad1a4e13f4c57615a151bccefc5b606d0920878bde3df266",
+  "sha256_decompressed": "2d22e01e4bad9d6b9d543ffc151d8f01c03078a1cd36016e48b34572907ec197",
+  "source_url": "https://files.rcsb.org/download/2G54.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:07:47 GMT",
+  "etag": "\"802384656e7c041c37d9c661c99d30cc-gz\"",
+  "obtained_utc": "2026-12-01T04:42:03Z"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "9MWP",
+  "file": "mmcif/9MWP.cif.gz",
+  "bytes": 373329,
+  "sha256_gzip": "8bd87372c6acf3cda36a3062d61b62656cd14aa99423baf362af406f6c25c947",
+  "sha256_decompressed": "66c607dc7e22c405219db62f88f1ff172210ab1ed9ae64b7cc8f71581c1f73d8",
+  "source_url": "https://files.rcsb.org/download/9MWP.cif.gz",
+  "last_modified": "Sun, 16 Aug 2026 00:48:06 GMT",
+  "etag": "\"0733024142caadae8cecefe16fbb37ab-gz\"",
+  "obtained_utc": "2026-12-01T04:43:18Z"
+}

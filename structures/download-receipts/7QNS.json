@@ -1,0 +1,11 @@
+{
+  "id": "7QNS",
+  "file": "mmcif/7QNS.cif.gz",
+  "bytes": 236080,
+  "sha256_gzip": "f8555a1b31f10c284266d6a3738cf6d058095c1c83ff8e518faf782b07817408",
+  "sha256_decompressed": "b9ad1c947df96b631226963904ece6777512937b4119a9ffbb807e9d1c6f25f9",
+  "source_url": "https://files.rcsb.org/download/7QNS.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:35:43 GMT",
+  "etag": "\"0e891749bd7665160bc13912ba2d4131-gz\"",
+  "obtained_utc": "2026-12-01T04:43:08Z"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "2AHX",
+  "file": "mmcif/2AHX.cif.gz",
+  "bytes": 261882,
+  "sha256_gzip": "22f6891148f8aee5da71c72ece877708b27e7736cd625de2cba9a3c03bf052a0",
+  "sha256_decompressed": "c84d0e9b894177b2a3199417445131cb57b59ea28dd534d4e981ff3968828926",
+  "source_url": "https://files.rcsb.org/download/2AHX.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 16:50:46 GMT",
+  "etag": "\"71d160f3f0635e811e9c890a8a01e455-gz\"",
+  "obtained_utc": "2026-12-01T04:42:01Z"
+}

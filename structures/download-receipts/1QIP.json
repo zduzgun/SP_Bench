@@ -1,0 +1,11 @@
+{
+  "id": "1QIP",
+  "file": "mmcif/1QIP.cif.gz",
+  "bytes": 181988,
+  "sha256_gzip": "7cbefe3c6d0c5d4cb7bfa76b5b4cba1b842416de9d61f88df2214d613ce57627",
+  "sha256_decompressed": "5279a462cd2886b8c9b1eb5175a38ff3b6581e3d71351a55f008fdfb938be021",
+  "source_url": "https://files.rcsb.org/download/1QIP.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:35:16 GMT",
+  "etag": "\"5b818d8609ac3e09db0e4e0123f0e0ad-gz\"",
+  "obtained_utc": "2026-12-01T04:41:56Z"
+}

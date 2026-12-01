@@ -1,0 +1,11 @@
+{
+  "id": "9ZB8",
+  "file": "mmcif/9ZB8.cif.gz",
+  "bytes": 3404923,
+  "sha256_gzip": "375f7f26b42d03b8ec353d413617f3f6a12bc3482691029e3ab8b9d5bb24c5a1",
+  "sha256_decompressed": "553040f71c2fe9c601574cb016fc21a2d678ce15a8fa4837d84a33d4313cb31e",
+  "source_url": "https://files.rcsb.org/download/9ZB8.cif.gz",
+  "last_modified": "Sat, 07 Nov 2026 02:45:43 GMT",
+  "etag": "\"01f5b38be600979d9b5bd4c70b63e43d-gz\"",
+  "obtained_utc": "2026-12-01T04:43:21Z"
+}

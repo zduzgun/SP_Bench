@@ -1,0 +1,11 @@
+{
+  "id": "7WR6",
+  "file": "mmcif/7WR6.cif.gz",
+  "bytes": 134923,
+  "sha256_gzip": "16832be42c80b6c31049368e873049d70787b3e9de99331761b594b709d97cb1",
+  "sha256_decompressed": "c2f2d23ab2d3171e9ba9d079d6ad2b9dc3536309950e8f03460b09dcc89cebff",
+  "source_url": "https://files.rcsb.org/download/7WR6.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:50:23 GMT",
+  "etag": "\"805a89061b5a254acfa5f99e49bc6a4d-gz\"",
+  "obtained_utc": "2026-12-01T04:43:10Z"
+}

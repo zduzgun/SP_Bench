@@ -1,0 +1,11 @@
+{
+  "id": "6JOD",
+  "file": "mmcif/6JOD.cif.gz",
+  "bytes": 348023,
+  "sha256_gzip": "ae8c9d6a3e8836ed379a61133e795cdaef53687b2c18c171bea9e5588a2df009",
+  "sha256_decompressed": "893aae03c94b6f862e62dde0a06940dde829c3355a94f46286f481d5afd069f1",
+  "source_url": "https://files.rcsb.org/download/6JOD.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:17:36 GMT",
+  "etag": "\"14eb31c31f01541dcc723ccfa2656a75-gz\"",
+  "obtained_utc": "2026-12-01T04:42:54Z"
+}

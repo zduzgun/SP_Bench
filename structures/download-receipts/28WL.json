@@ -1,0 +1,11 @@
+{
+  "id": "28WL",
+  "file": "mmcif/28WL.cif.gz",
+  "bytes": 240963,
+  "sha256_gzip": "2d5a7b27cf12e42240bfdd19d15e1853103a7f1097d33868bedca898dc703c02",
+  "sha256_decompressed": "74ebbdaf760ded08410b07b838d0c50ceac4fcf5aa994171a7e63a8e60817461",
+  "source_url": "https://files.rcsb.org/download/28WL.cif.gz",
+  "last_modified": "Sat, 20 Jun 2026 08:24:58 GMT",
+  "etag": "\"80a3e6c46390cdca601db0ec5fb1f9d7-gz\"",
+  "obtained_utc": "2026-12-01T04:42:01Z"
+}

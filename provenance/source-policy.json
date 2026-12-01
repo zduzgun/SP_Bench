@@ -1,0 +1,97 @@
+{
+  "benchmark": "SP_Bench",
+  "version": "1.0",
+  "purpose": "Engine-independent within-assay ligand affinity ranking benchmark derived from exact small-molecule Ki and Kd binding measurements in ChEMBL 37.",
+  "selection_uses_model_predictions": false,
+  "catalogue": {
+    "source": "ChEMBL 37",
+    "compound_identifier": "stereo-aware full standard InChIKey (27-character)",
+    "receptor_witness": "same mammalian species and UniProt accession with a SIFTS-observed residue interval in a deposited X-ray crystal structure",
+    "series_grouping": [
+      "source document",
+      "source assay",
+      "single-protein target",
+      "species",
+      "endpoint (Ki or Kd)"
+    ],
+    "upper_ligand_limit": null,
+    "heavy_atom_cap": null
+  },
+  "inclusion_criteria": {
+    "source": "ChEMBL 37",
+    "assay_type": "B",
+    "relationship_type": "D",
+    "target_confidence": 9,
+    "single_protein": true,
+    "endpoint_tracks": [
+      "Ki",
+      "Kd"
+    ],
+    "relation": "=",
+    "measurement": "positive, finite concentration standardized to nM",
+    "ligand_identity": "each accepted measurement's source SMILES must independently reproduce its full standard InChIKey",
+    "replicate_aggregation": "median(9 - log10(nM)) within (series_id, inchi_key)",
+    "min_distinct_ligands": 5,
+    "min_distinct_pK_levels": 3,
+    "small_descriptive_range": [
+      5,
+      9
+    ]
+  },
+  "subsets": {
+    "hit_to_lead_congeneric": {
+      "description": "Analog-series subset recomputed after replicate collapse.",
+      "min_ligands": 10,
+      "min_distinct_levels": 10,
+      "min_unique_value_fraction": 0.2,
+      "min_population_pK_sd": 0.25,
+      "min_mean_pairwise_tanimoto": 0.25,
+      "fingerprint": {
+        "implementation": "RDKit Morgan bit vector",
+        "radius": 2,
+        "bits": 2048,
+        "include_chirality": false
+      },
+      "mean_similarity": "all unordered distinct pairs, excluding diagonal",
+      "require_single_scaffold": false
+    },
+    "spans_100_fold": {
+      "description": "Series whose observed pK span is at least 2.0 log units (100-fold affinity range).",
+      "min_delta_pK": 2.0
+    },
+    "small_descriptive": {
+      "description": "Series with 5 to 9 distinct ligands.",
+      "ligand_count_range": [
+        5,
+        9
+      ]
+    },
+    "experimental_3d_contact": {
+      "description": "Series with at least one measured ligand observed within 5 A of a SIFTS-mapped target residue in a deposited X-ray structure.",
+      "contact_cutoff_A": 5.0
+    }
+  },
+  "docking_and_evaluation_guidelines": {
+    "receptor_preparation": "Inspect construct, isoform, mutations, cofactors, and binding pocket before docking; use a fixed receptor and search box per comparable series.",
+    "structure_per_ligand_required": false,
+    "failure_reporting": "Retain full per-series denominator and report missing, blank, or failed predictions explicitly via coverage metrics.",
+    "data_overlap_disclosure": "Track and disclose training/validation overlap (PDB entry, homologous target/pocket, ligand identity/similarity, publication year) separately for learned scoring methods; SP_Bench makes no universal held-out claim.",
+    "score_orientation": "Use monotonic sign orientation only (--direction higher or --direction lower); no per-benchmark recalibration is applied by the scorer."
+  },
+  "metrics": {
+    "primary": "Equal-series median within-series tie-adjusted Spearman rho across complete evaluable series.",
+    "secondary": [
+      "Per-target (UniProt accession) equal-weight median Spearman rho, Kendall tau-b, and Pearson r to account for target-family concentration",
+      "Within-series tie-adjusted Kendall tau-b (equal-series median and n-weighted mean)",
+      "Within-series Pearson r (equal-series median and n-weighted mean)",
+      "Compound-count-weighted (n-weighted) Spearman rho",
+      "Stratified reporting by endpoint (Ki, Kd), hit-to-lead, spans_100_fold, small_descriptive (5-9), n>=10, and experimental 3D ligand contact"
+    ]
+  },
+  "known_limits": [
+    "Target-level X-ray witnesses provide structural discovery evidence and are not automatically pocket-verified docking receptors.",
+    "Target distribution is non-uniform across protein families (e.g., carbonic anhydrases and aminergic/adenosine GPCRs contribute large numbers of series); report per-target summaries alongside equal-series metrics.",
+    "No universal training/validation leakage filter is enforced for external machine-learning models.",
+    "Assay-level physical facility attribution is recorded only where explicit primary evidence exists (501 series); remaining series preserve ChEMBL assay and publication provenance."
+  ]
+}
