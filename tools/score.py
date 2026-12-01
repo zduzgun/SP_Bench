@@ -373,15 +373,28 @@ def load_reference(
 
 
 def load_scope_exclusions(root: Path) -> Set[str]:
-    """Load retired series listed in the bundled cohort policy."""
+    """Load retired series listed in the bundled cohort policy and exclusion manifest."""
     provenance = root / "provenance"
-    policy = json.loads((provenance / "source-policy.json").read_bytes())
-    return {
-        series
-        for rule in policy.get("active_scope_exclusions", [])
-        for series in (provenance / rule["series_manifest"]).read_text(encoding="utf-8").splitlines()
-        if series
-    }
+    excluded: Set[str] = set()
+    manifest_file = provenance / "active-scope-excluded-series.txt"
+    if manifest_file.is_file():
+        excluded.update(
+            line.strip()
+            for line in manifest_file.read_text(encoding="utf-8").splitlines()
+            if line.strip()
+        )
+    policy_path = provenance / "source-policy.json"
+    if policy_path.is_file():
+        policy = json.loads(policy_path.read_bytes())
+        for rule in policy.get("scope_exclusions", []) + policy.get("active_scope_exclusions", []):
+            rel = rule.get("series_manifest")
+            if rel and (provenance / rel).is_file():
+                excluded.update(
+                    line.strip()
+                    for line in (provenance / rel).read_text(encoding="utf-8").splitlines()
+                    if line.strip()
+                )
+    return excluded
 
 
 def load_predictions(

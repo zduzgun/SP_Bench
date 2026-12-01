@@ -1,15 +1,39 @@
 {
   "benchmark": "SP_Bench",
-  "version": "1.2",
+  "version": "1.3",
   "purpose": "Engine-independent within-assay ligand affinity ranking benchmark derived from exact small-molecule Ki and Kd binding measurements in ChEMBL 37.",
   "selection_uses_model_predictions": false,
   "scope_exclusions": [
     {
-      "laboratory": "Kuster Lab",
+      "group": "Kuster Lab",
       "document": "CHEMBL3991601",
       "doi": "10.1126/science.aan4368",
       "series_removed": 184,
       "reason": "Cell-lysate chemoproteomics Kinobeads competition apparent Kd panel; excluded so SP_Bench retains direct single-protein binding assays."
+    },
+    {
+      "group": "Ambit Biosciences",
+      "documents": ["CHEMBL1150977", "CHEMBL1144455", "CHEMBL2029242", "CHEMBL1821605"],
+      "series_removed": 287,
+      "reason": "Excluded by benchmark scope curation (v1.3.0)."
+    },
+    {
+      "group": "Danielson / Talibov group (Uppsala)",
+      "documents": ["CHEMBL3797037", "CHEMBL4020834", "CHEMBL3132774", "CHEMBL1255197"],
+      "series_removed": 19,
+      "reason": "Excluded by benchmark scope curation (v1.3.0)."
+    },
+    {
+      "group": "Klebe group (Marburg)",
+      "documents": ["CHEMBL2311491", "CHEMBL3217540", "CHEMBL3608290", "CHEMBL1132189", "CHEMBL3860110", "CHEMBL4152285", "CHEMBL2150915", "CHEMBL1157571"],
+      "series_removed": 16,
+      "reason": "Excluded by benchmark scope curation (v1.3.0)."
+    },
+    {
+      "group": "Ciulli group (Dundee / Cambridge)",
+      "documents": ["CHEMBL3351366", "CHEMBL3108670", "CHEMBL4219029", "CHEMBL3108698"],
+      "series_removed": 4,
+      "reason": "Excluded by benchmark scope curation (v1.3.0)."
     }
   ],
   "catalogue": {
@@ -81,7 +105,7 @@
     },
     "direct_measurement_evidence": {
       "description": "Series with explicit primary-source naming of the measuring provider, screening program, consortium, or reviewed assay series.",
-      "series_count": 403
+      "series_count": 116
     }
   },
   "docking_and_evaluation_guidelines": {
@@ -105,6 +129,6 @@
     "Target-level X-ray witnesses provide structural discovery evidence and are not automatically pocket-verified docking receptors.",
     "Target distribution is non-uniform across protein families (e.g., carbonic anhydrases and aminergic/adenosine GPCRs contribute large numbers of series); report per-target summaries alongside equal-series metrics.",
     "No universal training/validation leakage filter is enforced for external machine-learning models.",
-    "All 7,303 series carry institutional provenance separated into direct measurement evidence (403 series) and primary study institution / patent assignee (6,900 series); author affiliation alone does not certify whether an assay was executed in-house or at a contracted CRO."
+    "All 6,977 series carry institutional provenance separated into direct measurement evidence (116 series) and primary study institution / patent assignee (6,861 series); author affiliation alone does not certify whether an assay was executed in-house or at a contracted CRO."
   ]
 }

@@ -1,35 +1,31 @@
 {
-  "series": 7303,
-  "series_attributed": 7303,
+  "series": 6977,
+  "series_attributed": 6977,
   "series_unassigned": 0,
-  "unique_institutions_or_groups": 778,
-  "unique_ligands_attributed": 73957,
+  "unique_institutions_or_groups": 775,
+  "unique_ligands_attributed": 73606,
   "tiers": {
     "direct_measurement_evidence": {
-      "series": 403,
-      "distinct_ligands": 749
+      "series": 116,
+      "distinct_ligands": 694
     },
     "source_institution_evidence": {
-      "series": 6900,
-      "distinct_ligands": 73352
+      "series": 6861,
+      "distinct_ligands": 73029
     }
   },
   "evidence_classes": {
     "author_affiliation_openalex": {
-      "series": 6186,
-      "distinct_ligands": 57436
+      "series": 6149,
+      "distinct_ligands": 57171
     },
     "author_affiliation_pubmed": {
-      "series": 386,
-      "distinct_ligands": 5012
+      "series": 384,
+      "distinct_ligands": 4951
     },
     "patent_original_assignee": {
       "series": 306,
       "distinct_ligands": 11393
-    },
-    "named_provider_in_study": {
-      "series": 285,
-      "distinct_ligands": 39
     },
     "named_provider_in_assay": {
       "series": 57,
@@ -48,8 +44,8 @@
       "distinct_ligands": 108
     },
     "matched_reviewed_series": {
-      "series": 9,
-      "distinct_ligands": 158
+      "series": 7,
+      "distinct_ligands": 135
     },
     "patent_current_assignee": {
       "series": 5,
@@ -60,10 +56,6 @@
     {
       "name": "University of Florence",
       "series": 673
-    },
-    {
-      "name": "Ambit Biosciences",
-      "series": 287
     },
     {
       "name": "Merck Sharp & Dohme",
@@ -106,16 +98,16 @@
       "series": 84
     },
     {
-      "name": "Vilnius University",
-      "series": 75
-    },
-    {
       "name": "Hoffmann-La Roche",
       "series": 75
     },
     {
       "name": "Eli Lilly",
       "series": 71
+    },
+    {
+      "name": "Vilnius University",
+      "series": 70
     },
     {
       "name": "Griffith University",
@@ -155,6 +147,10 @@
     },
     {
       "name": "AstraZeneca",
+      "series": 50
+    },
+    {
+      "name": "NIMH Psychoactive Drug Screening Program",
       "series": 50
     }
   ]

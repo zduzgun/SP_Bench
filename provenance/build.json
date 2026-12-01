@@ -1,58 +1,59 @@
 {
   "benchmark": "SP_Bench",
-  "version": "1.2",
+  "version": "1.3",
   "counts": {
-    "accessions": 783,
+    "accessions": 645,
     "congeneric": {
-      "ligands": 63039,
-      "pairs": 97412,
-      "series": 4079
+      "ligands": 62719,
+      "pairs": 96715,
+      "series": 4045
     },
-    "direct_measurement_evidence_series": 403,
+    "direct_measurement_evidence_series": 116,
     "doi_blanks": 315,
-    "doi_present": 6988,
+    "doi_present": 6662,
     "endpoints": {
       "pairs": {
-        "Kd": 10431,
-        "Ki": 113980
+        "Kd": 7183,
+        "Ki": 113597
       },
       "series": {
-        "Kd": 850,
-        "Ki": 6453
+        "Kd": 541,
+        "Ki": 6436
       }
     },
     "exceptions": {
       "rows_read": 2605,
       "unique_pairs": 2605
     },
-    "excluded_cell_lysate_kinobeads": {
-      "document": "CHEMBL3991601",
-      "doi": "10.1126/science.aan4368",
-      "orphan_accessions_removed": 47,
-      "orphan_ligands_removed": 137,
-      "orphan_witness_pdbs_removed": 44,
-      "pairs_removed": 4096,
-      "series_removed": 184
+    "excluded_groups": {
+      "total_series_removed": 510,
+      "groups": {
+        "Kuster Lab (Kinobeads)": 184,
+        "Ambit Biosciences": 287,
+        "Danielson / Talibov group (Uppsala)": 19,
+        "Klebe group (Marburg)": 16,
+        "Ciulli group (Dundee / Cambridge)": 4
+      }
     },
-    "experimental_3d_contact_series": 1252,
+    "experimental_3d_contact_series": 1123,
     "hit_to_lead": {
-      "ligands": 63039,
-      "pairs": 97412,
-      "series": 4079
+      "ligands": 62719,
+      "pairs": 96715,
+      "series": 4045
     },
-    "ligands": 73957,
+    "ligands": 73606,
     "manifest_rows_read": 14758,
-    "measurements": 127644,
-    "pairs": 124411,
-    "prediction_template_rows": 124411,
-    "series": 7303,
-    "small_descriptive_series": 2635,
-    "spans_100_fold_series": 4037,
+    "measurements": 124013,
+    "pairs": 120780,
+    "prediction_template_rows": 120780,
+    "series": 6977,
+    "small_descriptive_series": 2459,
+    "spans_100_fold_series": 3791,
     "url_populated": {
-      "assay_url": 7303,
-      "document": 7303,
-      "pdb_url": 7303,
-      "source_url": 7303
+      "assay_url": 6977,
+      "document": 6977,
+      "pdb_url": 6977,
+      "source_url": 6977
     }
   },
   "inputs": {
@@ -104,29 +105,29 @@
   "outputs": {
     "data/affinities.csv.gz": {
       "columns": 5,
-      "rows": 124411
+      "rows": 120780
     },
     "data/ligands.csv.gz": {
       "columns": 3,
-      "rows": 73957
+      "rows": 73606
     },
     "data/measurements.csv.gz": {
       "columns": 13,
-      "rows": 127644
+      "rows": 124013
     },
     "data/series.csv.gz": {
       "columns": 47,
-      "rows": 7303
+      "rows": 6977
     },
     "prediction-template.csv": {
       "columns": 3,
-      "rows": 124411
+      "rows": 120780
     }
   },
   "verification": {
     "all_series_chembl37_direct_BD9": true,
     "all_series_n_and_levels_ge_3_matched": true,
-    "cell_lysate_kinobeads_excluded": true,
+    "scope_exclusions_applied": true,
     "hit_to_lead_subset_exact_match": true,
     "manifest_archive_measurement_endpoints_matched": true,
     "max_abs_median_pk_diff": 1.7763568394002505e-15,
@@ -139,15 +140,15 @@
     "accepted_as_reported": true,
     "condition_status_counts": {
       "binding_site_domain_status": {
-        "unreviewed": 7303
+        "unreviewed": 6977
       },
       "physical_measurement_site_status": {
-        "direct_group_or_provider": 403,
-        "source_institution_only": 6900
+        "direct_group_or_provider": 116,
+        "source_institution_only": 6861
       }
     },
     "structural_readiness_verified": false,
-    "unique_pdb_chains": 783,
-    "unique_pdbs": 780
+    "unique_pdb_chains": 645,
+    "unique_pdbs": 642
   }
 }

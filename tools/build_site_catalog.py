@@ -142,17 +142,17 @@ def main():
         series=records,
     )
 
-    assert data["counts"]["series"] == 7303
-    assert data["counts"]["ligands"] == 73957
-    assert data["counts"]["records"] == 124411
-    assert data["counts"]["proteins"] == 783
-    assert data["counts"]["groupKnown"] == 7303
-    assert data["counts"]["directGroupCount"] == 403
-    assert data["counts"]["sourceInstCount"] == 6900
-    assert data["counts"]["congeneric"] == 4079
-    assert data["counts"]["spans100Fold"] == 4037
-    assert data["counts"]["smallDescriptive"] == 2635
-    assert data["counts"]["exp3dSeries"] == 1252
+    assert data["counts"]["series"] == 6977
+    assert data["counts"]["ligands"] == 73606
+    assert data["counts"]["records"] == 120780
+    assert data["counts"]["proteins"] == 645
+    assert data["counts"]["groupKnown"] == 6977
+    assert data["counts"]["directGroupCount"] == 116
+    assert data["counts"]["sourceInstCount"] == 6861
+    assert data["counts"]["congeneric"] == 4045
+    assert data["counts"]["spans100Fold"] == 3791
+    assert data["counts"]["smallDescriptive"] == 2459
+    assert data["counts"]["exp3dSeries"] == 1123
 
     DOCS.mkdir(exist_ok=True)
     js = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")

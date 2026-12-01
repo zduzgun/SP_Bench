@@ -1,12 +1,12 @@
 {
   "rdkit": "2025.09.5",
-  "downloaded_pairs": 1847,
-  "unique_compounds": 1563,
+  "downloaded_pairs": 1715,
+  "unique_compounds": 1502,
   "identity_classes": {
-    "full_key_match": 1826,
+    "full_key_match": 1694,
     "same_connectivity_different_suffix": 8,
     "different_connectivity": 12,
     "graph_unreadable": 1
   },
-  "verified_distinct_compounds": 1549
+  "verified_distinct_compounds": 1488
 }

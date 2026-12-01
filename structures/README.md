@@ -1,13 +1,13 @@
 # Target Protein X-ray Coordinates
 
-All **780** deposited experimental X-ray crystal structures selected as target-level structural witnesses for the **783** mammalian UniProt chains ([target-witnesses.csv](target-witnesses.csv)) are stored under `mmcif/` as gzip-compressed PDBx/mmCIF files. Multiple UniProt accessions can map to different polymer chains within the same PDB entry.
+All **642** deposited experimental X-ray crystal structures selected as target-level structural witnesses for the **645** mammalian UniProt chains ([target-witnesses.csv](target-witnesses.csv)) are stored under `mmcif/` as gzip-compressed PDBx/mmCIF files. Multiple UniProt accessions can map to different polymer chains within the same PDB entry.
 
 SHA-256 digests of both the compressed and decompressed contents of every file have been independently verified ([coordinate-sha256.csv](coordinate-sha256.csv)). Every entry records `X-RAY DIFFRACTION` as its experimental method, matches its expected PDB identifier, and contains polymer coordinates for the listed author chain in Model 1.
 
-`target-witnesses.csv` also records the nonpolymer CCD identifiers deposited in the asymmetric unit (which may include buffers, ions, or cofactors). Within these 780 witness entries alone, **60 distinct benchmark ligands** have confirmed contacts within `5 Å` of SIFTS-mapped residues on the witness chain. Expanding the search across all SIFTS-mapped X-ray entries for the 783 targets yields **1,563 distinct benchmark ligands** with experimental 3D target contact ([experimental-complexes/README.md](../provenance/experimental-complexes/README.md)).
+`target-witnesses.csv` also records the nonpolymer CCD identifiers deposited in the asymmetric unit (which may include buffers, ions, or cofactors). Within these 642 witness entries alone, **53 distinct benchmark ligands** have confirmed contacts within `5 Å` of SIFTS-mapped residues on the witness chain. Expanding the search across all SIFTS-mapped X-ray entries for the 645 targets yields **1,502 distinct benchmark ligands** with experimental 3D target contact ([experimental-complexes/README.md](../provenance/experimental-complexes/README.md)).
 
 ## Docking Caveats
 
-Before using any witness mmCIF file as a docking receptor for a given affinity series, verify the measured protein construct, binding pocket, isoform/mutations, cofactors, crystallographic symmetry mates, and resolution (`1,615` series are linked to target-level witnesses with resolution `> 3.0 Å`). The `mmcif/` files preserve original deposited coordinates and identifiers; no automated pocket definitions or prepared receptor structures are bundled.
+Before using any witness mmCIF file as a docking receptor for a given affinity series, verify the measured protein construct, binding pocket, isoform/mutations, cofactors, crystallographic symmetry mates, and resolution (`1,553` series are linked to target-level witnesses with resolution `> 3.0 Å`). The `mmcif/` files preserve original deposited coordinates and identifiers; no automated pocket definitions or prepared receptor structures are bundled.
 
 Sources: [wwPDB](https://www.wwpdb.org/) · [RCSB PDB](https://www.rcsb.org/) · [PDBe SIFTS](https://www.ebi.ac.uk/pdbe/docs/sifts/quick.html)
