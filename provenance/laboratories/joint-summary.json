@@ -1,16 +1,28 @@
 {
-  "series": 181,
-  "accessions": 105,
-  "different_ligands": 132,
-  "pdb_entries": 384,
-  "target_ligand_pairs": 243,
-  "named_groups": [
-    "Ambit Biosciences",
-    "Bristol Myers Squibb · Princeton",
-    "Ciulli group · Dundee / Cambridge",
-    "Kuster Lab",
-    "NIMH Psychoactive Drug Screening Program",
-    "Philipps-Universität Marburg · Klebe group"
-  ],
-  "ligands_with_verified_representative_sdf_graph": 131
+  "all_attributed_with_crystal_contact": {
+    "series": 1321,
+    "accessions": 362,
+    "different_ligands": 1620,
+    "pdb_entries": 3036,
+    "target_ligand_pairs": 1956,
+    "distinct_institutions_or_groups": 314
+  },
+  "direct_measurement_evidence_with_crystal_contact": {
+    "series": 214,
+    "accessions": 113,
+    "different_ligands": 189,
+    "pdb_entries": 479,
+    "target_ligand_pairs": 302,
+    "named_groups": [
+      "Ambit Biosciences",
+      "Bristol Myers Squibb · Princeton",
+      "Ciulli group · Dundee / Cambridge",
+      "Eurofins DiscoverX (KINOMEscan)",
+      "IMI K4DD Consortium",
+      "Kuster Lab",
+      "NIMH Psychoactive Drug Screening Program",
+      "Philipps-Universität Marburg · Klebe group",
+      "QBI Coronavirus Research Group (UCSF)"
+    ]
+  }
 }

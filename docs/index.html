@@ -23,6 +23,9 @@
       --amber-soft: #faf3e1;
       --amber-line: #d6be82;
       --amber-ink: #6a4c09;
+      --purple-soft: #f0ecf8;
+      --purple-line: #b9add8;
+      --purple-ink: #3c2a6b;
       --warn-bg: #faf5e8;
       --warn-line: #d6c38d;
       --err-bg: #fbeeee;
@@ -48,7 +51,7 @@
       background: var(--ink); color: #fff; padding: 0.5rem 0.9rem; z-index: 100;
     }
     .skip-link:focus { left: 0.75rem; top: 0.75rem; }
-    .wrap { max-width: 1260px; margin: 0 auto; padding: 1.25rem 1rem 3rem; }
+    .wrap { max-width: 1280px; margin: 0 auto; padding: 1.25rem 1rem 3rem; }
     .masthead {
       border-bottom: 2px solid var(--ink);
       padding-bottom: 1rem;
@@ -67,7 +70,7 @@
     h1, h2, h3 { font-family: var(--serif); font-weight: 700; margin: 0; color: var(--ink); }
     h1 { font-size: 1.85rem; letter-spacing: -0.01em; }
     h2 { font-size: 1.15rem; margin-bottom: 0.65rem; }
-    .subtitle { margin: 0.35rem 0 0; color: var(--muted); max-width: 82ch; }
+    .subtitle { margin: 0.35rem 0 0; color: var(--muted); max-width: 86ch; }
     .nav { display: flex; flex-wrap: wrap; gap: 0.85rem; font-size: 0.86rem; }
     .nav a { text-decoration: none; border-bottom: 1px solid transparent; }
     .nav a:hover { border-bottom-color: var(--accent); }
@@ -219,6 +222,7 @@
     .badge-ep { background: var(--accent-soft); border-color: #aac3d8; color: var(--accent); }
     .badge-3d { background: var(--teal-soft); border-color: var(--teal-line); color: var(--teal-ink); }
     .badge-h2l { background: var(--amber-soft); border-color: var(--amber-line); color: var(--amber-ink); }
+    .badge-direct { background: var(--purple-soft); border-color: var(--purple-line); color: var(--purple-ink); }
     .badge-muted { color: var(--muted); border-style: dashed; }
     .empty-row td { text-align: center; padding: 1.4rem; color: var(--muted); }
     .pager {
@@ -288,7 +292,7 @@
           <a href="#resources">Resources &amp; license</a>
         </nav>
       </div>
-      <p class="subtitle">Engine-independent within-assay small-molecule binding affinity benchmark curated from ChEMBL 37, with offline metadata explorer, X-ray witness mapping, experimental 3D ligand contacts, and provenance records.</p>
+      <p class="subtitle">Engine-independent within-assay small-molecule binding affinity benchmark curated from ChEMBL 37, with 100% source-backed laboratory/institution provenance, X-ray witness mapping, and experimental 3D ligand contacts.</p>
     </header>
 
     <main>
@@ -325,9 +329,9 @@
             <div class="metric-sub">Known / Dataset-only</div>
           </div>
           <div class="metric">
-            <div class="metric-label">Attributed Groups</div>
+            <div class="metric-label">Attributed Labs / Insts</div>
             <div class="metric-val" id="m-groups">—</div>
-            <div class="metric-sub">Primary-evidence series</div>
+            <div class="metric-sub" id="m-groups-sub">— direct · — study/patent</div>
           </div>
         </div>
       </section>
@@ -341,7 +345,7 @@
             <li><strong>Chemical identity &amp; replicates:</strong> Every accepted source SMILES independently reproduces its full standard InChIKey in RDKit. Replicates collapse to <code>median(9 − log10(nM))</code>.</li>
             <li><strong>Series thresholds:</strong> At least <code>5</code> distinct ligands and <code>3</code> distinct <code>pK</code> levels; no heavy-atom or upper size cap. Series of <code>5–9</code> ligands are tagged <code>small_descriptive</code>.</li>
             <li><strong>Subsets:</strong> Hit-to-lead (<code>congeneric</code>) requires <code>n ≥ 10</code>, <code>levels ≥ 10</code>, <code>levels/n ≥ 0.2</code>, population <code>SD(pK) ≥ 0.25</code>, and mean pairwise Morgan Tanimoto <code>≥ 0.25</code>. 100-fold span marks <code>ΔpK ≥ 2.0</code>.</li>
-            <li><strong>Structural mapping:</strong> Same-species mammalian UniProt accessions are paired with SIFTS-observed X-ray witnesses, plus a separate 30,614-entry scan for exact measured ligands within <code>5 Å</code> of target residues (<code>1,620</code> distinct ligands across <code>1,321</code> series).</li>
+            <li><strong>100% Lab / Institution provenance:</strong> Every series (<code>7,487 / 7,487</code>, <code>779</code> institutions/groups) carries tiered provenance separating <strong>direct measurement providers/teams/consortia</strong> (<code>587</code> series) from <strong>primary study institutions / patent assignees</strong> (<code>6,900</code> series, resolved via OpenAlex, PubMed, Google Patents, and primary publisher records).</li>
           </ul>
         </article>
 
@@ -350,7 +354,7 @@
           <ul class="spec-list">
             <li><strong>Engine-independent offline scoring:</strong> <code>tools/score.py</code> (Python stdlib only) evaluates within-series tie-adjusted <strong>Spearman ρ</strong> (primary equal-series median), <strong>Kendall τ<sub>b</sub></strong>, and <strong>Pearson r</strong>, plus <strong>per-target (UniProt accession) equal-weight medians</strong> and n-weighted averages.</li>
             <li><strong>Receptor &amp; failure discipline:</strong> Comparable docking runs within a series should share a fixed receptor construct and search box, and report full denominators including missing or failed ligands transparently.</li>
-            <li><strong>Publication year separation:</strong> The publication year column reflects the source document/patent year in ChEMBL (separate from database deposit or PDB release dates). Dataset-source records without publication years always sort last.</li>
+            <li><strong>Provenance distinction:</strong> <code>Direct</code> attribution indicates explicit assay/study evidence for the measuring provider, team, or consortium. <code>Study / Patent</code> attribution records the corresponding/senior author institution or original patent assignee—the physical assay may have been performed in-house or at a contracted CRO.</li>
             <li><strong>Caveats:</strong> Target-level X-ray witnesses do not by themselves verify assay construct, mutations, cofactors, or pocket readiness (<code>1,641</code> series link to witnesses &gt; 3.0 Å). Target representation is non-uniform (e.g., carbonic anhydrases and GPCRs), so report per-target metrics alongside equal-series medians. No universal ML held-out claim is made.</li>
           </ul>
           <p class="notice">This catalogue presents frozen benchmark metadata and provenance only—no model or docking scores are reported here.</p>
@@ -375,8 +379,8 @@
 
         <div class="controls">
           <div class="field">
-            <label for="f-q">Search metadata</label>
-            <input id="f-q" type="search" placeholder="Title, assay, target, UniProt, PDB, group, DOI, author..." autocomplete="off">
+            <label for="f-q">Search metadata &amp; department</label>
+            <input id="f-q" type="search" placeholder="Institution, lab, country, title, assay, target, UniProt, PDB, DOI..." autocomplete="off">
           </div>
           <div class="field">
             <label for="f-year">Publication year</label>
@@ -391,8 +395,8 @@
             <select id="f-subset"><option value="">All series</option></select>
           </div>
           <div class="field">
-            <label for="f-group">Measurement group / program</label>
-            <select id="f-group"><option value="">All</option></select>
+            <label for="f-group">Lab / Institution &amp; tier</label>
+            <select id="f-group"><option value="">All (7,487)</option></select>
           </div>
         </div>
 
@@ -405,7 +409,7 @@
                 <option value="assay">Assay ID</option>
                 <option value="target">Target</option>
                 <option value="ligandCount">Series size</option>
-                <option value="group">Measurement group</option>
+                <option value="group">Lab / Institution</option>
               </select>
             </div>
             <button id="f-dir" type="button" aria-label="Toggle sort direction">Descending ↓</button>
@@ -430,7 +434,7 @@
                 <th scope="col" data-sort="assay" aria-sort="none"><button type="button" class="sort-btn">Assay &amp; Tags <span class="sort-ind" aria-hidden="true">↕</span></button></th>
                 <th scope="col" data-sort="target" aria-sort="none"><button type="button" class="sort-btn">Target &amp; Witness <span class="sort-ind" aria-hidden="true">↕</span></button></th>
                 <th scope="col" class="num-col" data-sort="ligandCount" aria-sort="none"><button type="button" class="sort-btn">Ligands <span class="sort-ind" aria-hidden="true">↕</span></button></th>
-                <th scope="col" data-sort="group" aria-sort="none"><button type="button" class="sort-btn">Measurement Group <span class="sort-ind" aria-hidden="true">↕</span></button></th>
+                <th scope="col" data-sort="group" aria-sort="none"><button type="button" class="sort-btn">Lab / Institution <span class="sort-ind" aria-hidden="true">↕</span></button></th>
                 <th scope="col">Source Document</th>
               </tr>
             </thead>
@@ -458,13 +462,14 @@
       <ul class="link-row">
         <li data-local><a href="../README.md">Repository README</a></li>
         <li data-local><a href="../data/series.csv.gz">Frozen series table (CSV.gz)</a></li>
+        <li data-local><a href="../provenance/laboratories/README.md">Lab &amp; institution provenance</a></li>
         <li data-local><a href="../LICENSE">License (MIT + Data Notices)</a></li>
         <li data-local><a href="../CITATION.cff">Citation metadata (CITATION.cff)</a></li>
         <li><a href="./series-catalog.csv.gz">Joined catalogue table (CSV.gz)</a></li>
         <li><a href="./ChEMBL37-LICENSE.txt">ChEMBL 37 license (CC BY-SA 3.0)</a></li>
         <li><a href="./ChEMBL37-REQUIRED.ATTRIBUTION.txt">ChEMBL 37 attribution</a></li>
       </ul>
-      <p class="year-note">Code and original documentation are licensed under MIT. Bioactivity data are derived from ChEMBL 37 under CC BY-SA 3.0 Unported; PDB structural records follow wwPDB/RCSB CC0 usage with PDBe SIFTS and UniProt provenance. [<a href="https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_37/">ChEMBL 37</a>] [<a href="https://www.ebi.ac.uk/pdbe/docs/sifts/quick.html">PDBe SIFTS</a>] [<a href="https://www.wwpdb.org/">wwPDB</a>]</p>
+      <p class="year-note">Code and original documentation are licensed under MIT. Bioactivity data are derived from ChEMBL 37 under CC BY-SA 3.0 Unported; PDB structural records follow wwPDB/RCSB CC0 usage with PDBe SIFTS and UniProt provenance; bibliographic affiliations come from OpenAlex (CC0), PubMed/MEDLINE, and public patent registries. [<a href="https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_37/">ChEMBL 37</a>] [<a href="https://www.ebi.ac.uk/pdbe/docs/sifts/quick.html">PDBe SIFTS</a>] [<a href="https://www.wwpdb.org/">wwPDB</a>]</p>
     </footer>
   </div>
 
@@ -563,6 +568,9 @@
         const rows = raw.series.map((item, idx) => {
           const year = parseYear(item && item.year);
           const group = str(item && item.group);
+          const attributionTier = str(item && item.attributionTier);
+          const rawAffiliation = str(item && item.rawAffiliation);
+          const country = str(item && item.country);
           const congeneric = Boolean(item && item.congeneric);
           const spans100Fold = Boolean(item && item.spans100Fold);
           const smallDescriptive = Boolean(item && item.smallDescriptive);
@@ -588,8 +596,11 @@
             species: str(item && item.species),
             pdb: str(item && item.pdb),
             resolution: resVal,
+            attributionTier,
             group,
             groupEvidence: str(item && item.groupEvidence),
+            rawAffiliation,
+            country,
             authors: str(item && item.authors),
             journal: str(item && item.journal),
             doi: str(item && item.doi),
@@ -600,23 +611,24 @@
             assayUrl: str(item && item.assayUrl)
           };
           const yTok = year === null ? 'unknown dataset unavailable' : String(year);
-          const gTok = group ? `${group} ${row.groupEvidence}` : 'unassigned unknown';
           const tagTok = [
             congeneric ? 'hit-to-lead congeneric analog' : '',
             spans100Fold ? '100-fold span' : '',
             exp3dCount > 0 ? '3d crystal contact' : '',
-            smallDescriptive ? 'small descriptive' : ''
+            smallDescriptive ? 'small descriptive' : '',
+            attributionTier === 'direct_measurement_evidence' ? 'direct measurement provider' : 'study institution patent'
           ].join(' ');
           row._search = norm([
             row.id, stripInlineTags(row.title), yTok, row.yearBasis, row.documentType,
             row.assay, row.endpoint, row.accession, row.target, row.species,
-            row.pdb, gTok, tagTok, row.authors, row.journal, row.doi, row.pmid, row.patent, row.document
+            row.pdb, row.group, row.rawAffiliation, row.country, row.groupEvidence,
+            tagTok, row.authors, row.journal, row.doi, row.pmid, row.patent, row.document
           ].join(' '));
           return row;
         });
 
         const counts = raw.counts || {};
-        let yKnownCalc = 0, yUnknownCalc = 0, gKnownCalc = 0;
+        let yKnownCalc = 0, yUnknownCalc = 0, gKnownCalc = 0, directCalc = 0, sourceCalc = 0;
         let h2lCalc = 0, spanCalc = 0, h2lSpanCalc = 0, exp3dCalc = 0, smallCalc = 0, ge10Calc = 0;
         const epCounts = new Map();
         const grpCounts = new Map();
@@ -628,6 +640,8 @@
           else { yKnownCalc++; yearMap.set(r.year, (yearMap.get(r.year) || 0) + 1); }
           if (r.endpoint) epCounts.set(r.endpoint, (epCounts.get(r.endpoint) || 0) + 1);
           if (r.group) { gKnownCalc++; grpCounts.set(r.group, (grpCounts.get(r.group) || 0) + 1); }
+          if (r.attributionTier === 'direct_measurement_evidence') directCalc++;
+          else if (r.attributionTier === 'source_institution_evidence') sourceCalc++;
           if (r.congeneric) h2lCalc++;
           if (r.spans100Fold) spanCalc++;
           if (r.congeneric && r.spans100Fold) h2lSpanCalc++;
@@ -657,6 +671,9 @@
         const cYearKnown = parseCount(counts.yearKnown) ?? yKnownCalc;
         const cYearUnknown = parseCount(counts.yearUnknown) ?? yUnknownCalc;
         const cGroupKnown = parseCount(counts.groupKnown) ?? gKnownCalc;
+        const cDirect = parseCount(counts.directGroupCount) ?? directCalc;
+        const cSource = parseCount(counts.sourceInstCount) ?? sourceCalc;
+        const cUniqGroups = parseCount(counts.uniqueGroups) ?? grpCounts.size;
         const cH2l = parseCount(counts.congeneric) ?? h2lCalc;
         const cExp3d = parseCount(counts.exp3dSeries) ?? exp3dCalc;
 
@@ -667,7 +684,8 @@
         $('m-proteins').textContent = fmt(cProteins);
         $('m-3d-sub').textContent = `${fmt(cExp3d)} series w/ 3D contact`;
         $('m-years').textContent = `${fmt(cYearKnown)} / ${fmt(cYearUnknown)}`;
-        $('m-groups').textContent = fmt(cGroupKnown);
+        $('m-groups').textContent = `${fmt(cGroupKnown)} (${fmt(cUniqGroups)} uniq)`;
+        $('m-groups-sub').textContent = `${fmt(cDirect)} direct · ${fmt(cSource)} study/patent`;
 
         const addOpt = (parent, val, label) => {
           const opt = el('option', '', label);
@@ -688,14 +706,15 @@
         addOpt(subSel, 'spans_100_fold', `100-fold affinity span, ΔpK ≥ 2 (${fmt(spanCalc)})`);
         addOpt(subSel, 'h2l_and_100', `Hit-to-lead & ΔpK ≥ 2 (${fmt(h2lSpanCalc)})`);
         addOpt(subSel, 'exp3d', `Experimental 3D ligand contact ≤ 5 Å (${fmt(exp3dCalc)})`);
+        addOpt(subSel, 'direct_tier', `Direct measurement evidence (${fmt(directCalc)})`);
         addOpt(subSel, 'n_ge_10', `Series size n ≥ 10 (${fmt(ge10Calc)})`);
         addOpt(subSel, 'small_descriptive', `Small descriptive, n = 5–9 (${fmt(smallCalc)})`);
 
-        addOpt(grpSel, 'status:known', `Attributed group / program (${fmt(gKnownCalc)})`);
-        addOpt(grpSel, 'status:unknown', `Unassigned group (${fmt(rows.length - gKnownCalc)})`);
+        addOpt(grpSel, 'tier:direct_measurement_evidence', `Direct measurement provider / group (${fmt(directCalc)})`);
+        addOpt(grpSel, 'tier:source_institution_evidence', `Primary study institution / patent assignee (${fmt(sourceCalc)})`);
         if (grpCounts.size > 0) {
           const og = el('optgroup');
-          og.label = 'Specific group / provider / program';
+          og.label = `Institutions & groups by series count (${fmt(grpCounts.size)})`;
           Array.from(grpCounts.entries())
             .sort((a, b) => (b[1] - a[1]) || COLLATOR.compare(a[0], b[0]))
             .forEach(([g, c]) => addOpt(og, `exact:${g}`, `${g} (${fmt(c)})`));
@@ -778,6 +797,20 @@
           }
         }
 
+        const evidenceLabels = {
+          named_team_and_method: 'Direct · Named team & assay method',
+          named_provider_in_study: 'Direct · Named provider in study',
+          named_program_in_source: 'Direct · Named screening program',
+          matched_reviewed_series: 'Direct · Matched reviewed series',
+          named_provider_in_assay: 'Direct · Named provider in assay text',
+          dataset_consortium_source: 'Direct · Consortium dataset',
+          author_affiliation_openalex: 'Study · OpenAlex author affiliation',
+          author_affiliation_pubmed: 'Study · PubMed author affiliation',
+          author_affiliation_publisher: 'Study · Publisher bibliographic record',
+          patent_original_assignee: 'Patent · Original assignee',
+          patent_current_assignee: 'Patent · Current assignee'
+        };
+
         function buildRow(r) {
           const tr = el('tr');
 
@@ -820,14 +853,12 @@
           tr.appendChild(tdSize);
 
           const tdGrp = el('td');
-          tdGrp.dataset.label = 'Measurement Group';
-          tdGrp.appendChild(r.group ? el('div', 'cell-main', r.group) : el('span', 'muted', 'Unassigned'));
-          const evidenceLabels = {
-            named_team_and_method: 'Named team & assay method',
-            named_provider_in_study: 'Named provider in study',
-            named_program_in_source: 'Named program in source',
-            matched_reviewed_series: 'Matched reviewed series'
-          };
+          tdGrp.dataset.label = 'Lab / Institution';
+          const grpHead = el('div', 'cell-head');
+          grpHead.appendChild(r.group ? el('span', 'cell-main', r.group) : el('span', 'muted', 'Unassigned'));
+          if (r.country) grpHead.appendChild(el('span', 'badge', r.country));
+          if (r.attributionTier === 'direct_measurement_evidence') grpHead.appendChild(el('span', 'badge badge-direct', 'Direct'));
+          tdGrp.appendChild(grpHead);
           if (evidenceLabels[r.groupEvidence]) tdGrp.appendChild(el('div', 'sub', evidenceLabels[r.groupEvidence]));
           tr.appendChild(tdGrp);
 
@@ -868,10 +899,10 @@
             if (state.subset === 'spans_100_fold' && !r.spans100Fold) return false;
             if (state.subset === 'h2l_and_100' && !(r.congeneric && r.spans100Fold)) return false;
             if (state.subset === 'exp3d' && r.exp3dCount <= 0) return false;
+            if (state.subset === 'direct_tier' && r.attributionTier !== 'direct_measurement_evidence') return false;
             if (state.subset === 'n_ge_10' && !(r.ligandCount != null && r.ligandCount >= 10)) return false;
             if (state.subset === 'small_descriptive' && !r.smallDescriptive) return false;
-            if (state.group === 'status:known' && !r.group) return false;
-            if (state.group === 'status:unknown' && r.group) return false;
+            if (state.group.startsWith('tier:') && r.attributionTier !== state.group.slice(5)) return false;
             if (state.group.startsWith('exact:') && r.group !== state.group.slice(6)) return false;
             if (tokens.length && !tokens.every((t) => r._search.includes(t))) return false;
             return true;

@@ -45,6 +45,8 @@ SERIES_CSV_COLUMNS: List[str] = [
     "spans_100_fold",
     "small_descriptive",
     "experimental_3d_ligand_count",
+    "attribution_tier",
+    "laboratory",
     "n_expected",
     "n_scored",
     "coverage",
@@ -67,6 +69,8 @@ class SeriesMetadata:
     spans_100_fold: Optional[int]
     small_descriptive: Optional[int]
     experimental_3d_ligand_count: Optional[int]
+    attribution_tier: Optional[str] = None
+    laboratory: Optional[str] = None
 
 
 @dataclass(frozen=True)
@@ -79,6 +83,8 @@ class ReferenceSeries:
     spans_100_fold: Optional[int] = None
     small_descriptive: int = 0
     experimental_3d_ligand_count: Optional[int] = None
+    attribution_tier: Optional[str] = None
+    laboratory: Optional[str] = None
 
 
 @dataclass(frozen=True)
@@ -98,6 +104,8 @@ class SeriesResult:
     spans_100_fold: Optional[int]
     small_descriptive: int
     experimental_3d_ligand_count: Optional[int]
+    attribution_tier: Optional[str]
+    laboratory: Optional[str]
     n_expected: int
     n_scored: int
     coverage: float
@@ -226,6 +234,8 @@ def load_series_metadata(path: Path) -> Dict[str, SeriesMetadata]:
                         row.get("experimental_3d_ligand_count"),
                         f"Series metadata {path}:{line_no} experimental_3d_ligand_count",
                     ),
+                    attribution_tier=(row.get("attribution_tier") or "").strip() or None,
+                    laboratory=(row.get("laboratory") or "").strip() or None,
                 )
     except (OSError, EOFError, zlib.error, UnicodeDecodeError, csv.Error) as exc:
         raise ScoreError(f"Failed reading series metadata file {path}: {exc}") from exc
@@ -354,6 +364,8 @@ def load_reference(
                 experimental_3d_ligand_count=(
                     meta.experimental_3d_ligand_count if meta is not None else None
                 ),
+                attribution_tier=meta.attribution_tier if meta is not None else None,
+                laboratory=meta.laboratory if meta is not None else None,
             )
         )
 
@@ -655,6 +667,8 @@ def evaluate_series(
         spans_100_fold=series.spans_100_fold,
         small_descriptive=series.small_descriptive,
         experimental_3d_ligand_count=series.experimental_3d_ligand_count,
+        attribution_tier=series.attribution_tier,
+        laboratory=series.laboratory,
         n_expected=n_expected,
         n_scored=n_scored,
         coverage=coverage,
@@ -913,6 +927,8 @@ def write_series_csv(path: Path, results: Sequence[SeriesResult]) -> None:
                     _format_opt_int(r.spans_100_fold),
                     r.small_descriptive,
                     _format_opt_int(r.experimental_3d_ligand_count),
+                    r.attribution_tier or "",
+                    r.laboratory or "",
                     r.n_expected,
                     r.n_scored,
                     f"{_normalize_zero(r.coverage):.12f}",
@@ -959,6 +975,14 @@ def build_summary(
                 for r in results
                 if r.experimental_3d_ligand_count is not None
                 and r.experimental_3d_ligand_count > 0
+            ]
+        )
+    if any(r.attribution_tier is not None for r in results):
+        groups["direct_measurement_evidence"] = summarize_group(
+            [
+                r
+                for r in results
+                if r.attribution_tier == "direct_measurement_evidence"
             ]
         )
 

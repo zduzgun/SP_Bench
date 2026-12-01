@@ -92,6 +92,6 @@
     "Target-level X-ray witnesses provide structural discovery evidence and are not automatically pocket-verified docking receptors.",
     "Target distribution is non-uniform across protein families (e.g., carbonic anhydrases and aminergic/adenosine GPCRs contribute large numbers of series); report per-target summaries alongside equal-series metrics.",
     "No universal training/validation leakage filter is enforced for external machine-learning models.",
-    "Assay-level physical facility attribution is recorded only where explicit primary evidence exists (501 series); remaining series preserve ChEMBL assay and publication provenance."
+    "All 7,487 series carry institutional provenance separated into direct measurement evidence (587 series) and primary study institution / patent assignee (6,900 series); author affiliation alone does not certify whether an assay was executed in-house or at a contracted CRO."
   ]
 }

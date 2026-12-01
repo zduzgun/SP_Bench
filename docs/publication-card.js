@@ -1,4 +1,4 @@
-// Safe inline scientific formatting (sub/sup/i/em/b only) and bibliographic details card for SP_Bench.
+// Safe inline scientific formatting (sub/sup/i/em/b only) and bibliographic/affiliation details card for SP_Bench.
 window.spBenchAppendRichText = function(parent, raw) {
   const text = raw == null ? '' : String(raw);
   const allowed = { sub: 'sub', sup: 'sup', i: 'i', em: 'em', b: 'b' };
@@ -54,6 +54,14 @@ window.spBenchPublication = function(record) {
     const map = { PUBLICATION: 'Publication', PATENT: 'Patent', DATASET: 'Dataset' };
     return map[raw.toUpperCase()] || raw || 'Not specified';
   };
+  const formatTier = (v) => {
+    const raw = txt(v);
+    const map = {
+      direct_measurement_evidence: 'Direct measurement provider / group / consortium',
+      source_institution_evidence: 'Primary study institution / patent assignee (physical testing site may be internal or contracted)'
+    };
+    return map[raw] || raw || 'Not specified';
+  };
   const formatYearBasis = (v) => {
     const labels = {
       'ChEMBL original document year': 'ChEMBL source document year',
@@ -67,9 +75,9 @@ window.spBenchPublication = function(record) {
   const pubType = formatType(r.documentType);
 
   const details = el('details', 'sp-bench-publication');
-  details.appendChild(el('summary', 'sp-pub-summary', 'Publication details'));
+  details.appendChild(el('summary', 'sp-pub-summary', 'Publication & affiliation details'));
   const dl = el('dl', 'sp-pub-meta');
-  dl.setAttribute('aria-label', 'Bibliographic metadata');
+  dl.setAttribute('aria-label', 'Bibliographic and laboratory metadata');
 
   const addRow = (term, val, missing) => {
     dl.appendChild(el('dt', 'sp-pub-term', term));
@@ -102,6 +110,10 @@ window.spBenchPublication = function(record) {
   const assayVal = assayHref ? link(assayHref, assayRaw || assayHref)
     : (assayUrlRaw ? (assayRaw ? assayRaw + ' (invalid URL; HTTP/HTTPS only)' : 'Invalid URL (HTTP/HTTPS only)') : assayRaw);
 
+  const instLabel = txt(r.group) + (txt(r.country) ? ` (${txt(r.country)})` : '');
+  addRow('Institution / Laboratory', instLabel, 'Not assigned');
+  addRow('Attribution Tier', formatTier(r.attributionTier), 'Not specified');
+  addRow('Source Affiliation / Department', txt(r.rawAffiliation), 'Not available');
   addRichRow('Title', r.title, 'Title not specified');
   addRow('Authors', authors, 'Authors not specified');
   addRow('Journal / Venue', txt(r.journal), 'Journal not specified');

@@ -1,4 +1,4 @@
-"""Join ChEMBL document years, subset tags, 3D contact counts, and measurement-group evidence for the offline SP_Bench catalogue."""
+"""Join ChEMBL document years, subset tags, 3D contact counts, and full laboratory/institution provenance for the offline SP_Bench catalogue."""
 from collections import Counter
 import csv
 import gzip
@@ -92,8 +92,11 @@ def main():
                 species=r["species"],
                 pdb=r["xray_pdb"],
                 resolution=parse_resolution(r.get("resolution_A", "")),
+                attributionTier=l["attribution_tier"],
                 group=l["laboratory"],
                 groupEvidence=l["evidence"],
+                rawAffiliation=l["raw_affiliation"],
+                country=l["institution_country"],
                 authors=m["authors"],
                 journal=m["journal"],
                 doi=r["doi"],
@@ -107,6 +110,10 @@ def main():
 
     records.sort(key=lambda r: (r["year"] is None, -(r["year"] or 0), r["assay"], r["id"]))
     years = Counter(r["year"] for r in records)
+    direct_cnt = sum(1 for r in records if r["attributionTier"] == "direct_measurement_evidence")
+    source_cnt = sum(1 for r in records if r["attributionTier"] == "source_institution_evidence")
+    unique_groups = len({r["group"] for r in records if r["group"]})
+
     data = dict(
         counts=dict(
             series=len(records),
@@ -120,6 +127,9 @@ def main():
             yearKnown=len(records) - years[None],
             yearUnknown=years[None],
             groupKnown=sum(bool(r["group"]) for r in records),
+            directGroupCount=direct_cnt,
+            sourceInstCount=source_cnt,
+            uniqueGroups=unique_groups,
         ),
         years=[
             dict(year=y, series=n)
@@ -129,7 +139,9 @@ def main():
     )
 
     assert data["counts"]["series"] == 7487
-    assert data["counts"]["groupKnown"] == 501
+    assert data["counts"]["groupKnown"] == 7487
+    assert data["counts"]["directGroupCount"] == 587
+    assert data["counts"]["sourceInstCount"] == 6900
     assert data["counts"]["congeneric"] == 4079
     assert data["counts"]["spans100Fold"] == 4196
     assert data["counts"]["smallDescriptive"] == 2671

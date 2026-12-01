@@ -112,7 +112,7 @@
       "rows": 131740
     },
     "data/series.csv.gz": {
-      "columns": 43,
+      "columns": 47,
       "rows": 7487
     },
     "prediction-template.csv": {
@@ -147,7 +147,8 @@
         "unreviewed": 7487
       },
       "physical_measurement_site_status": {
-        "unreviewed": 7487
+        "direct_group_or_provider": 587,
+        "source_institution_only": 6900
       }
     },
     "pdb_counts_enforced": false,
