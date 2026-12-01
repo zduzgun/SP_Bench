@@ -1,0 +1,11 @@
+{
+  "id": "3A7H",
+  "file": "mmcif/3A7H.cif.gz",
+  "bytes": 141999,
+  "sha256_gzip": "2d45750064a5258d46d865822a71c3908423c6231467220ffbb82fbe6395ae6e",
+  "sha256_decompressed": "cd83dae19322ff00abd6cef7a8a5ba8f94b85bd56fe146b7f037619aaa8b75ef",
+  "source_url": "https://files.rcsb.org/download/3A7H.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 16:50:05 GMT",
+  "etag": "\"e52dd70db2dabae56aebd7f0351b3c49-gz\"",
+  "obtained_utc": "2026-12-01T04:42:10Z"
+}

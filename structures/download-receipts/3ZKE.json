@@ -1,0 +1,11 @@
+{
+  "id": "3ZKE",
+  "file": "mmcif/3ZKE.cif.gz",
+  "bytes": 128347,
+  "sha256_gzip": "86d40def505916f40c57015624195880b751964fb2d600b8b30efd9f8db4fa50",
+  "sha256_decompressed": "8d06436d01fe8a31cfc8a4d8c27c995d88160b314e986b069747680b3a07b8ea",
+  "source_url": "https://files.rcsb.org/download/3ZKE.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:56:53 GMT",
+  "etag": "\"df270f14c6fa7601c41e6161d054918a-gz\"",
+  "obtained_utc": "2026-12-01T04:42:22Z"
+}

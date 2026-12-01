@@ -1,4 +1,4 @@
-# SP_Bench (v1.3)
+# SP_Bench (v1.4)
 
 **SP_Bench** (**S**pearman–**P**earson **Bench**mark) is an engine-independent, offline-reproducible benchmark for evaluating how accurately molecular docking engines, physics-based scoring functions, and machine-learning affinity models rank small molecules within the same experimental binding assay. All affinity labels are curated from **ChEMBL 37** without using any model predictions during selection.
 
@@ -8,20 +8,20 @@
 
 | Subset | Series | Unique Ligands | Ligand–Series Medians | UniProt Accessions |
 | --- | ---: | ---: | ---: | ---: |
-| Full (`Ki` / `Kd`) | 6,977 (`6,436` / `541`) | 73,606 | 120,780 (`113,597` / `7,183`) | 645 |
-| Hit-to-lead (`congeneric`) | 4,045 | 62,719 | 96,715 | 471 |
-| 100-fold affinity span (`ΔpK ≥ 2`) | 3,791 | 57,900 | 82,295 | 503 |
-| Hit-to-lead & `ΔpK ≥ 2` | 2,741 | 52,475 | 72,879 | 392 |
-| Small descriptive (`n = 5–9`) | 2,459 | 10,669 | 16,602 | 459 |
-| Experimental 3D ligand contact (`≤ 5 Å`) | 1,123 | 14,584 | 18,764 | 291 |
-| Direct measurement evidence (`Tier 1`) | 116 | 694 | 1,647 | 48 |
+| Full (`Ki` / `Kd`) | 7,089 (`6,436` / `653`) | 73,607 | 123,587 (`113,597` / `9,990`) | 770 |
+| Hit-to-lead (`congeneric`) | 3,996 | 62,589 | 95,578 | 471 |
+| 100-fold affinity span (`ΔpK ≥ 2`) | 3,909 | 57,926 | 85,241 | 614 |
+| Hit-to-lead & `ΔpK ≥ 2` | 2,705 | 52,345 | 72,011 | 390 |
+| Small descriptive (`n = 5–9`) | 2,472 | 10,703 | 16,685 | 492 |
+| Experimental 3D ligand contact (`≤ 5 Å`) | 1,155 | 14,596 | 20,044 | 336 |
+| Direct measurement evidence (`Tier 1`) | 300 | 896 | 5,743 | 227 |
 
-Series are source-defined `document × assay × single-protein target × species × endpoint` groups over mammalian UniProt accessions (`6,474` *Homo sapiens* and `503` other mammalian series), keyed by stereo-aware full 27-character standard InChIKeys. Source publication/patent years span **1976–2025** across 6,925 series (`6,610` publications, `315` patents), while `52` dataset-source series carry no publication year.
+Series are source-defined `document × assay × single-protein target × species × endpoint` groups over mammalian UniProt accessions (`6,587` *Homo sapiens* and `502` other mammalian series), keyed by stereo-aware full 27-character standard InChIKeys. Source publication/patent years span **1976–2025** across 7,037 series (`6,722` publications, `315` patents), while `52` dataset-source series carry no publication year.
 
 ## Curation & Filtering
 
 - **Assay filter (ChEMBL 37 `B/D/9`):** Binding (`assay_type = 'B'`), direct target assignment (`relationship_type = 'D'`), single-protein target confidence score `9`.
-- **Exact affinity endpoints & scope exclusions:** Strictly exact (`relation = '='`), positive, finite `Ki` or `Kd` values standardized to nanomolar (`nM`). `Ki` and `Kd` are never pooled into the same series. Five documented source panels/groups (`510` series total: Kuster Lab Kinobeads `184`, Ambit Biosciences `287`, Danielson/Talibov Uppsala `19`, Klebe Marburg `16`, and Ciulli Dundee/Cambridge `4`) are excluded; all excluded series IDs and criteria are recorded in [provenance/source-policy.json](provenance/source-policy.json) and [provenance/active-scope-excluded-series.txt](provenance/active-scope-excluded-series.txt).
+- **Exact affinity endpoints & scope exclusions:** Strictly exact (`relation = '='`), positive, finite `Ki` or `Kd` values standardized to nanomolar (`nM`). `Ki` and `Kd` are never pooled into the same series. Five documented source panels/groups (`398` series total: Ambit Biosciences `287`, Matulis/Linkuvienė Vilnius `72`, Danielson/Talibov Uppsala `19`, Klebe Marburg `16`, and Ciulli Dundee/Cambridge `4`) are excluded; Kuster Lab Kinobeads (`184` series, `CHEMBL3991601`) is retained in the active scope. All excluded series IDs and criteria are recorded in [provenance/source-policy.json](provenance/source-policy.json) and [provenance/active-scope-excluded-series.txt](provenance/active-scope-excluded-series.txt).
 - **Chemical identity verification:** Every accepted measurement's source SMILES was independently verified with RDKit to reproduce its full stereo-aware standard InChIKey. No heavy-atom cap or upper series-size cap is imposed.
 - **Replicate aggregation:** Within each `(series_id, inchi_key)` pair, replicate measurements are collapsed to `median_pK = median(9 - log10(nM))` (higher values indicate stronger binding).
 - **Series inclusion thresholds:** At least `5` distinct ligands and at least `3` distinct `pK` levels after replicate collapse. Series with `5–9` ligands are flagged `small_descriptive = 1`.
@@ -30,21 +30,21 @@ Series are source-defined `document × assay × single-protein target × species
 
 ## Structures, Ligands & Scientific Caveats
 
-- **2D chemical library:** `data/ligands-2d.sdf.gz` contains all **73,606** measured molecules exported directly from ChEMBL 37 molfiles; every record's full standard InChIKey was independently reproduced with RDKit.
-- **Target-level X-ray witnesses (`structures/`):** Contains **642** deposited X-ray mmCIF structures covering all **645** target UniProt chains (median resolution `2.50 Å`; `1,553` series are linked to witnesses with resolution `> 3.0 Å`). These coordinates serve as structural discovery evidence and are **not** automatically pocket-verified docking receptors; inspect construct, isoform, mutations, cofactors, and pocket geometry before receptor preparation. See [structures/README.md](structures/README.md).
-- **Experimental 3D ligand contacts (`provenance/experimental-complexes/`):** A separate scan of SIFTS-mapped X-ray entries identified **1,502** distinct benchmark ligands within `5 Å` of an observed target residue across **2,690** PDB entries and **1,123** series (`1,488` distinct ligands / `1,694` target–ligand pairs with RDKit full-InChIKey verified 3D SDF coordinates). See [provenance/experimental-complexes/README.md](provenance/experimental-complexes/README.md).
-- **100% Laboratory & source-institution provenance (`provenance/laboratories/`):** All **6,977** series (`73,606` ligands) are attributed across **775** unique institutions, providers, and research groups (`0` unassigned) with explicit two-tier evidence separation: **116** series (`694` ligands, `36` with 3D crystal contact) have **direct measurement evidence** (named providers, platforms, or consortium datasets such as NIMH PDSP, KINOMEscan, Cerep, IMI K4DD, QBI/UCSF), while **6,861** series carry **primary study institution or original patent assignee** provenance resolved via OpenAlex, PubMed, Google Patents, and primary publisher records (with verbatim `raw_affiliation` preserved). See [provenance/laboratories/README.md](provenance/laboratories/README.md).
+- **2D chemical library:** `data/ligands-2d.sdf.gz` contains all **73,607** measured molecules exported directly from ChEMBL 37 molfiles; every record's full standard InChIKey was independently reproduced with RDKit.
+- **Target-level X-ray witnesses (`structures/`):** Contains **765** deposited X-ray mmCIF structures covering all **770** target UniProt chains (median resolution `2.50 Å`; `1,578` series are linked to witnesses with resolution `> 3.0 Å`). These coordinates serve as structural discovery evidence and are **not** automatically pocket-verified docking receptors; inspect construct, isoform, mutations, cofactors, and pocket geometry before receptor preparation. See [structures/README.md](structures/README.md).
+- **Experimental 3D ligand contacts (`provenance/experimental-complexes/`):** A separate scan of SIFTS-mapped X-ray entries identified **1,522** distinct benchmark ligands within `5 Å` of an observed target residue across **2,806** PDB entries and **1,155** series (`1,507` distinct ligands / `1,762` target–ligand pairs with RDKit full-InChIKey verified 3D SDF coordinates). See [provenance/experimental-complexes/README.md](provenance/experimental-complexes/README.md).
+- **100% Laboratory & source-institution provenance (`provenance/laboratories/`):** All **7,089** series (`73,607` ligands) are attributed across **774** unique institutions, providers, and research groups (`0` unassigned) with explicit two-tier evidence separation: **300** series (`896` ligands, `105` with 3D crystal contact) have **direct measurement evidence** (named providers, teams, platforms, or consortium datasets such as Kuster Lab Kinobeads, NIMH PDSP, KINOMEscan, Cerep, IMI K4DD, QBI/UCSF), while **6,789** series carry **primary study institution or original patent assignee** provenance resolved via OpenAlex, PubMed, Google Patents, and primary publisher records (with verbatim `raw_affiliation` preserved). See [provenance/laboratories/README.md](provenance/laboratories/README.md).
 - **Target-family concentration & overlap caveats:** Some targets contribute large numbers of series (e.g., carbonic anhydrases CA1/CA2/CA9/CA12 and major aminergic/adenosine GPCRs). Accordingly, the scorer reports **per-target (UniProt accession) equal-weight medians** alongside equal-series medians. SP_Bench makes no universal held-out claim for external machine-learning models; users evaluating learned predictors should report protein, pocket, ligand, and temporal overlap separately.
 
 ## Repository Layout
 
-- `data/series.csv.gz` — Series-level metadata, subset tags (`congeneric`, `spans_100_fold`, `small_descriptive`, `experimental_3d_ligand_count`), tiered laboratory/institution provenance (`attribution_tier`, `laboratory`, `laboratory_evidence`, `institution_country`), target/witness descriptors, and source URLs (`6,977` rows, `47` columns).
-- `data/ligands.csv.gz` — Canonical `inchi_key`, verified `smiles`, and `in_hit_to_lead` flag (`73,606` rows).
-- `data/ligands-2d.sdf.gz` — ChEMBL 37 2D chemical graphs and depictions for all `73,606` ligands.
-- `data/affinities.csv.gz` — Frozen reference `(series_id, inchi_key, endpoint, median_pK, hit_to_lead)` table (`120,780` rows).
-- `data/measurements.csv.gz` — All `124,013` accepted raw ChEMBL 37 measurements (`13` columns).
-- `prediction-template.csv` — Blank `(series_id, inchi_key, score)` submission template (`120,780` rows).
-- `structures/` — 642 witness mmCIF files, SHA-256 receipts, and target-witness index (`645` chains).
+- `data/series.csv.gz` — Series-level metadata, subset tags (`congeneric`, `spans_100_fold`, `small_descriptive`, `experimental_3d_ligand_count`), tiered laboratory/institution provenance (`attribution_tier`, `laboratory`, `laboratory_evidence`, `institution_country`), target/witness descriptors, and source URLs (`7,089` rows, `47` columns).
+- `data/ligands.csv.gz` — Canonical `inchi_key`, verified `smiles`, and `in_hit_to_lead` flag (`73,607` rows).
+- `data/ligands-2d.sdf.gz` — ChEMBL 37 2D chemical graphs and depictions for all `73,607` ligands.
+- `data/affinities.csv.gz` — Frozen reference `(series_id, inchi_key, endpoint, median_pK, hit_to_lead)` table (`123,587` rows).
+- `data/measurements.csv.gz` — All `126,820` accepted raw ChEMBL 37 measurements (`13` columns).
+- `prediction-template.csv` — Blank `(series_id, inchi_key, score)` submission template (`123,587` rows).
+- `structures/` — 765 witness mmCIF files, SHA-256 receipts, and target-witness index (`770` chains).
 - `docs/` — Self-contained offline HTML catalogue (`docs/index.html`) and joined catalogue CSV (`docs/series-catalog.csv.gz`).
 - `tools/` — Offline stdlib-only scorer (`score.py`), checksum verifier (`checksums.py`), builder (`build.py`), SDF exporter (`export_sdf.py`), and catalogue generator (`build_site_catalog.py`).
 - `provenance/` — Policy (`source-policy.json`), excluded-series audit (`active-scope-excluded-series.txt`), build provenance (`build.json`), verification audit (`verification-audit.json`), licenses, experimental 3D complexes, and laboratory attribution evidence.

@@ -1,0 +1,11 @@
+{
+  "id": "2X11",
+  "file": "mmcif/2X11.cif.gz",
+  "bytes": 266773,
+  "sha256_gzip": "fb6cc49f559ffaf86f41043a7b2c532e14b862c479ce195d02fc2dbec2c71a50",
+  "sha256_decompressed": "96a1c062f647f9bec724f8ca29bd183496fcea865d5b0ddf33b631196e573d40",
+  "source_url": "https://files.rcsb.org/download/2X11.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:51:02 GMT",
+  "etag": "\"91dcd1d27ab2af056270ca120b0b4f6c-gz\"",
+  "obtained_utc": "2026-12-01T04:42:08Z"
+}

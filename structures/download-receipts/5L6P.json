@@ -1,0 +1,11 @@
+{
+  "id": "5L6P",
+  "file": "mmcif/5L6P.cif.gz",
+  "bytes": 129792,
+  "sha256_gzip": "d2254e9553db68b3abe935bcee7a562b398d203ae039ca642bc623d082a50808",
+  "sha256_decompressed": "48b622c726bac6885aa3767bb7680c47f843acb4e0d977d5bfc9da317849be91",
+  "source_url": "https://files.rcsb.org/download/5L6P.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:21:39 GMT",
+  "etag": "\"81f4603ca795b43f9119e973146a8750-gz\"",
+  "obtained_utc": "2026-12-01T04:42:41Z"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "7EEF",
+  "file": "mmcif/7EEF.cif.gz",
+  "bytes": 72485,
+  "sha256_gzip": "fced9b9017d53f41b76fc5794137897b9428034e458b48a77a2374281749f6cc",
+  "sha256_decompressed": "3dcd3b02e1830b51c212a19d1a7b0bf5ae1618c5b082f3f880ea6b29f47c7c22",
+  "source_url": "https://files.rcsb.org/download/7EEF.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:02:25 GMT",
+  "etag": "\"47e690249e61ae966c860dec8690d1a2-gz\"",
+  "obtained_utc": "2026-12-01T04:43:04Z"
+}

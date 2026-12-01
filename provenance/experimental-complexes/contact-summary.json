@@ -1,9 +1,9 @@
 {
-  "entry_candidates_checked": 2691,
-  "within_5A_matching_accessions": 291,
-  "within_5A_matching_full_keys": 1502,
-  "within_5A_matching_target_ligand_pairs": 1715,
-  "within_5A_matching_pdb_entries": 2690,
-  "matched_series": 1123,
-  "target_chain_ligand_instances": 4990
+  "entry_candidates_checked": 2807,
+  "within_5A_matching_accessions": 336,
+  "within_5A_matching_full_keys": 1522,
+  "within_5A_matching_target_ligand_pairs": 1784,
+  "within_5A_matching_pdb_entries": 2806,
+  "matched_series": 1155,
+  "target_chain_ligand_instances": 5180
 }

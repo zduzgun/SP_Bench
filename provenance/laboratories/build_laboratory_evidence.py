@@ -522,7 +522,7 @@ def main():
             }
         )
 
-    assert len(out_rows) == 6977
+    assert len(out_rows) == 7089
     assert len(unassigned) == 0, f"Unexpected unassigned: {unassigned[:10]}"
 
     write_reproducible_gzip_csv(LAB_DIR / "assay-laboratory-evidence.csv.gz", list(out_rows[0].keys()), out_rows)
@@ -646,7 +646,7 @@ def main():
         updated_series.append(nr)
 
     write_reproducible_gzip_csv(ROOT / "data/series.csv.gz", new_series_cols, updated_series)
-    print(f"Built full attribution: {summary_obj['series_attributed']}/7487 series, {summary_obj['unique_institutions_or_groups']} unique institutions/groups.")
+    print(f"Built full attribution: {summary_obj['series_attributed']}/{len(out_rows)} series, {summary_obj['unique_institutions_or_groups']} unique institutions/groups.")
 
 
 if __name__ == "__main__":

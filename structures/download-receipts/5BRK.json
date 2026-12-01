@@ -1,0 +1,11 @@
+{
+  "id": "5BRK",
+  "file": "mmcif/5BRK.cif.gz",
+  "bytes": 175731,
+  "sha256_gzip": "5fa9043524ede0e4d47c94be214ed9e01853b4d3b20d2f0ef84570f24486e414",
+  "sha256_decompressed": "b716ca4cf5d2f5ce0e941768f21852ae6f228d102fa68fd4b7b80f34aa1b3bd6",
+  "source_url": "https://files.rcsb.org/download/5BRK.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 16:54:19 GMT",
+  "etag": "\"95869879849beb3a969039fe5259c7a7-gz\"",
+  "obtained_utc": "2026-12-01T04:42:36Z"
+}

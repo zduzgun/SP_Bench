@@ -1,0 +1,11 @@
+{
+  "id": "4OTD",
+  "file": "mmcif/4OTD.cif.gz",
+  "bytes": 90844,
+  "sha256_gzip": "420fc5a76c38e3049209b12a5348883f12529577ff17492d1cea340f581b338f",
+  "sha256_decompressed": "b5b55db243403658cabf63bc58628f5efda4fd63d37a95059f81b99c517ebfa3",
+  "source_url": "https://files.rcsb.org/download/4OTD.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:30:41 GMT",
+  "etag": "\"53b86ee707e6a51648ba2b970439158d-gz\"",
+  "obtained_utc": "2026-12-01T04:42:31Z"
+}

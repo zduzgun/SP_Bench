@@ -1,0 +1,11 @@
+{
+  "id": "2X18",
+  "file": "mmcif/2X18.cif.gz",
+  "bytes": 245030,
+  "sha256_gzip": "874083ec2c56e49f0f6800e1097b3b3638ff1c98585a531379f6ed873a8ae77d",
+  "sha256_decompressed": "6d9fa02a0dd035c5ac09496210124dc64a684e4f39b2cd5a0e254d8d92828baa",
+  "source_url": "https://files.rcsb.org/download/2X18.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:51:02 GMT",
+  "etag": "\"66c60a356070ab413c53c2f14043359c-gz\"",
+  "obtained_utc": "2026-12-01T04:42:09Z"
+}

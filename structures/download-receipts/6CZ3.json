@@ -1,0 +1,11 @@
+{
+  "id": "6CZ3",
+  "file": "mmcif/6CZ3.cif.gz",
+  "bytes": 75501,
+  "sha256_gzip": "dde2881b7374171ac7d2fd20079012010345625c96cb043c2625edef2d175229",
+  "sha256_decompressed": "74f6ce4be27eed1faf0f7e33cb9659d0e9217ed5cb1c508e2f72775479a2ec28",
+  "source_url": "https://files.rcsb.org/download/6CZ3.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 16:58:19 GMT",
+  "etag": "\"f3e64b30daf2216b37c3f63f67c66087-gz\"",
+  "obtained_utc": "2026-12-01T04:42:50Z"
+}

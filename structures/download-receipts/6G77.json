@@ -1,0 +1,11 @@
+{
+  "id": "6G77",
+  "file": "mmcif/6G77.cif.gz",
+  "bytes": 144336,
+  "sha256_gzip": "8f8ed091b469ee5675c194d7f135e3161ffd8f729f802ae7cd231587fac497b0",
+  "sha256_decompressed": "4638e5877e259f34fbc60256d891d6f7332a6266749f55b0292b5d9703984d98",
+  "source_url": "https://files.rcsb.org/download/6G77.cif.gz",
+  "last_modified": "Sat, 27 Sep 2025 06:39:24 GMT",
+  "etag": "\"5b622fc7f49ee50f2904cb7392ead1b5-gz\"",
+  "obtained_utc": "2026-12-01T04:42:52Z"
+}

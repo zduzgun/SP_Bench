@@ -142,17 +142,18 @@ def main():
         series=records,
     )
 
-    assert data["counts"]["series"] == 6977
-    assert data["counts"]["ligands"] == 73606
-    assert data["counts"]["records"] == 120780
-    assert data["counts"]["proteins"] == 645
-    assert data["counts"]["groupKnown"] == 6977
-    assert data["counts"]["directGroupCount"] == 116
-    assert data["counts"]["sourceInstCount"] == 6861
-    assert data["counts"]["congeneric"] == 4045
-    assert data["counts"]["spans100Fold"] == 3791
-    assert data["counts"]["smallDescriptive"] == 2459
-    assert data["counts"]["exp3dSeries"] == 1123
+    assert data["counts"]["series"] == 7089
+    assert data["counts"]["ligands"] == 73607
+    assert data["counts"]["records"] == 123587
+    assert data["counts"]["proteins"] == 770
+    assert data["counts"]["groupKnown"] == 7089
+    assert data["counts"]["directGroupCount"] == 300
+    assert data["counts"]["sourceInstCount"] == 6789
+    assert data["counts"]["uniqueGroups"] == 774
+    assert data["counts"]["congeneric"] == 3996
+    assert data["counts"]["spans100Fold"] == 3909
+    assert data["counts"]["smallDescriptive"] == 2472
+    assert data["counts"]["exp3dSeries"] == 1155
 
     DOCS.mkdir(exist_ok=True)
     js = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")

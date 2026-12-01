@@ -1,0 +1,11 @@
+{
+  "id": "4QT8",
+  "file": "mmcif/4QT8.cif.gz",
+  "bytes": 342419,
+  "sha256_gzip": "1c493e9654d9b58e8ad2944fa5fb21d64254425df4021970a19ba9a8514cc96b",
+  "sha256_decompressed": "3d83c857d4f3b6f4acf2518e912d2a862dcffa4d6540a0a342736757df0a8ddd",
+  "source_url": "https://files.rcsb.org/download/4QT8.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:36:08 GMT",
+  "etag": "\"75f34dd117d685c9b17c4192eeae8377-gz\"",
+  "obtained_utc": "2026-12-01T04:42:32Z"
+}

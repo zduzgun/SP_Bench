@@ -1,0 +1,11 @@
+{
+  "id": "30IX",
+  "file": "mmcif/30IX.cif.gz",
+  "bytes": 252656,
+  "sha256_gzip": "fa9aeae2cbb9e4e455e42aaac7a4300167d64253ee86cdc8237d0c7e10d396a4",
+  "sha256_decompressed": "021b069ac320e6b8b09d4c43341cb772bc90566e485c373dc5eeb7190f20bbeb",
+  "source_url": "https://files.rcsb.org/download/30IX.cif.gz",
+  "last_modified": "Sat, 29 Aug 2026 13:04:07 GMT",
+  "etag": "\"f1677bc6a511378f64fdedfc83f459bf-gz\"",
+  "obtained_utc": "2026-12-01T04:42:09Z"
+}

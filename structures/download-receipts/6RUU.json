@@ -1,0 +1,11 @@
+{
+  "id": "6RUU",
+  "file": "mmcif/6RUU.cif.gz",
+  "bytes": 406846,
+  "sha256_gzip": "08fff2e62bc3e1591c31fbbe538361f60fc5344cde2dbfd7ba9852d4a62eddfe",
+  "sha256_decompressed": "4526b01d71fa140aafc39b093c1eb68103f3a55ded24cc86284df6e02140e777",
+  "source_url": "https://files.rcsb.org/download/6RUU.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:38:54 GMT",
+  "etag": "\"b9b1111a9ab793d4f38cb14e2b491d06-gz\"",
+  "obtained_utc": "2026-12-01T04:42:58Z"
+}

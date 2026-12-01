@@ -1,31 +1,35 @@
 {
-  "series": 6977,
-  "series_attributed": 6977,
+  "series": 7089,
+  "series_attributed": 7089,
   "series_unassigned": 0,
-  "unique_institutions_or_groups": 775,
-  "unique_ligands_attributed": 73606,
+  "unique_institutions_or_groups": 774,
+  "unique_ligands_attributed": 73607,
   "tiers": {
     "direct_measurement_evidence": {
-      "series": 116,
-      "distinct_ligands": 694
+      "series": 300,
+      "distinct_ligands": 896
     },
     "source_institution_evidence": {
-      "series": 6861,
-      "distinct_ligands": 73029
+      "series": 6789,
+      "distinct_ligands": 72886
     }
   },
   "evidence_classes": {
     "author_affiliation_openalex": {
-      "series": 6149,
-      "distinct_ligands": 57171
+      "series": 6079,
+      "distinct_ligands": 57035
     },
     "author_affiliation_pubmed": {
-      "series": 384,
-      "distinct_ligands": 4951
+      "series": 382,
+      "distinct_ligands": 4944
     },
     "patent_original_assignee": {
       "series": 306,
       "distinct_ligands": 11393
+    },
+    "named_team_and_method": {
+      "series": 184,
+      "distinct_ligands": 221
     },
     "named_provider_in_assay": {
       "series": 57,
@@ -60,6 +64,10 @@
     {
       "name": "Merck Sharp & Dohme",
       "series": 231
+    },
+    {
+      "name": "Kuster Lab",
+      "series": 184
     },
     {
       "name": "Bristol Myers Squibb",
@@ -104,10 +112,6 @@
     {
       "name": "Eli Lilly",
       "series": 71
-    },
-    {
-      "name": "Vilnius University",
-      "series": 70
     },
     {
       "name": "Griffith University",

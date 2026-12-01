@@ -1,0 +1,11 @@
+{
+  "id": "4FZA",
+  "file": "mmcif/4FZA.cif.gz",
+  "bytes": 267194,
+  "sha256_gzip": "d51db96cb5ed5663008e5693fa38744a6c15e9f4d7964df8a4a1ad5297bf5ce0",
+  "sha256_decompressed": "f1b6f914d3e755863670ec1e234605df0f6b7ae0860eb64d77fa7860bcec952b",
+  "source_url": "https://files.rcsb.org/download/4FZA.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:07:17 GMT",
+  "etag": "\"592346baa91c625adf7fa33ae15a6382-gz\"",
+  "obtained_utc": "2026-12-01T04:42:25Z"
+}

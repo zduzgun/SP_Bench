@@ -1,0 +1,11 @@
+{
+  "id": "4HZS",
+  "file": "mmcif/4HZS.cif.gz",
+  "bytes": 259690,
+  "sha256_gzip": "80ca5d187d0de178334d37e60cd8c26f08d2fb3e5cd160109b38a3a77640d714",
+  "sha256_decompressed": "c9b5505d4b27508025b0af946f94603b9f4a7e34fb75c2d8ce93b1468a657d9d",
+  "source_url": "https://files.rcsb.org/download/4HZS.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:13:09 GMT",
+  "etag": "\"bc0be418c0b015f95466f3dd5fb31b3d-gz\"",
+  "obtained_utc": "2026-12-01T04:42:27Z"
+}

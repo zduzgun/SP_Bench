@@ -1,0 +1,11 @@
+{
+  "id": "2HDA",
+  "file": "mmcif/2HDA.cif.gz",
+  "bytes": 25976,
+  "sha256_gzip": "37b4b1dbe7c82276c8fe93449792ec514b4535a87cf3eba3edc83d6a9ec3351f",
+  "sha256_decompressed": "e41cd59208c1c27b070ccbd3473cfd349efd593c17f89fc44ad6648065c11ca2",
+  "source_url": "https://files.rcsb.org/download/2HDA.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:11:21 GMT",
+  "etag": "\"6479b18f18293629d3b31bc52a8e12c4-gz\"",
+  "obtained_utc": "2026-12-01T04:42:03Z"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "3IEC",
+  "file": "mmcif/3IEC.cif.gz",
+  "bytes": 296291,
+  "sha256_gzip": "2e0b9e09552c0438308fb6da9056b8b5a77065503aa375b8fa8a5e1c2c88c4f6",
+  "sha256_decompressed": "9c0138ff5a0ace0082b043f38b6eb3207e94a47162c6bdc84675e7804d9009c2",
+  "source_url": "https://files.rcsb.org/download/3IEC.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:14:17 GMT",
+  "etag": "\"c07fbef3bca385989238d0aa1e48cabf-gz\"",
+  "obtained_utc": "2026-12-01T04:42:14Z"
+}

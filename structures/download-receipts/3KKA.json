@@ -1,0 +1,11 @@
+{
+  "id": "3KKA",
+  "file": "mmcif/3KKA.cif.gz",
+  "bytes": 131121,
+  "sha256_gzip": "0ee27468bc18e4756d4fdd4b6f55f3396b5fc71662675328d42ed263ddfffb07",
+  "sha256_decompressed": "cfc5126a1981ddccdaa9e47ad0dd3eac5d8c604f32bd14d49e09e8795a9f8697",
+  "source_url": "https://files.rcsb.org/download/3KKA.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:20:05 GMT",
+  "etag": "\"7d4679142945adc495bb05353ede3e30-gz\"",
+  "obtained_utc": "2026-12-01T04:42:15Z"
+}

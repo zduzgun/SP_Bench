@@ -1,0 +1,11 @@
+{
+  "id": "4FL2",
+  "file": "mmcif/4FL2.cif.gz",
+  "bytes": 133953,
+  "sha256_gzip": "c15a0970e45e26ba3a87314b45271dc2ea306f2510ef37046b79f292a3d6cc2d",
+  "sha256_decompressed": "25f1ecdeffe4426b8ed95847d9ff621e053d1eba0de300293b8afdb6306ce3c5",
+  "source_url": "https://files.rcsb.org/download/4FL2.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:06:04 GMT",
+  "etag": "\"a645ea69bac370ee1193ac93968d31b1-gz\"",
+  "obtained_utc": "2026-12-01T04:42:25Z"
+}

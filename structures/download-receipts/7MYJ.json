@@ -1,0 +1,11 @@
+{
+  "id": "7MYJ",
+  "file": "mmcif/7MYJ.cif.gz",
+  "bytes": 789113,
+  "sha256_gzip": "0012b2fcbb3a91a16ec49a3e60bf1de603b0d3490756565be57fe16d282a9dbd",
+  "sha256_decompressed": "a40e5a3a5479daf88a1d097bd2f9a545af1b3637f74cb358a532ad1bf744ac20",
+  "source_url": "https://files.rcsb.org/download/7MYJ.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:26:05 GMT",
+  "etag": "\"fa0c6094c64b638d9d8bcd1e267d286c-gz\"",
+  "obtained_utc": "2026-12-01T04:43:07Z"
+}

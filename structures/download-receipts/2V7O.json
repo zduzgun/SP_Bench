@@ -1,0 +1,11 @@
+{
+  "id": "2V7O",
+  "file": "mmcif/2V7O.cif.gz",
+  "bytes": 81548,
+  "sha256_gzip": "01e36ccb95700827db319b60076f4e721f780aae75fd21915f9ac25fb6f37709",
+  "sha256_decompressed": "a5d969dafb0cd41a08b4c6907a3e15f78a3ba6cc312503fd3adb6dcb240e1fe4",
+  "source_url": "https://files.rcsb.org/download/2V7O.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:46:31 GMT",
+  "etag": "\"b7f364e5c29b56ae1a9a894b71457030-gz\"",
+  "obtained_utc": "2026-12-01T04:42:06Z"
+}

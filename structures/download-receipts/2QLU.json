@@ -1,0 +1,11 @@
+{
+  "id": "2QLU",
+  "file": "mmcif/2QLU.cif.gz",
+  "bytes": 76761,
+  "sha256_gzip": "c1d76a408defd66bd9492784557a6c2f3259da8bcef988eba656d11fe84d85f4",
+  "sha256_decompressed": "14dfaffc35ff99473b99a7bdb5f38f28c37be6e726f42b747683cd956c9fdff5",
+  "source_url": "https://files.rcsb.org/download/2QLU.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:35:30 GMT",
+  "etag": "\"0f31cb3851d79abab08366ae88ace38f-gz\"",
+  "obtained_utc": "2026-12-01T04:42:05Z"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "3BGM",
+  "file": "mmcif/3BGM.cif.gz",
+  "bytes": 105201,
+  "sha256_gzip": "7aeb3f3fbbb11fca189117fad181d57b6999bc1a5d62c86da1aa46db5864b5bb",
+  "sha256_decompressed": "d9cbf570dd61d34294150efeec12522d4314cc94d9eaf97bfd1cb740fe51a851",
+  "source_url": "https://files.rcsb.org/download/3BGM.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 16:53:28 GMT",
+  "etag": "\"e842b3417b32771e59769674af0c5b21-gz\"",
+  "obtained_utc": "2026-12-01T04:42:10Z"
+}

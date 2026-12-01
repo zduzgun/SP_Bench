@@ -1,0 +1,11 @@
+{
+  "id": "2BUJ",
+  "file": "mmcif/2BUJ.cif.gz",
+  "bytes": 133844,
+  "sha256_gzip": "ea55231e09b7ff1ef092b3434966971ade4b99a86fb273853161ffc0c48df91c",
+  "sha256_decompressed": "642872a77e93293e3de75a6e5c9b2055d4ca223d035b3885c4bc59151a8b6439",
+  "source_url": "https://files.rcsb.org/download/2BUJ.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 16:54:32 GMT",
+  "etag": "\"43717356172da563f3df13503f0449a4-gz\"",
+  "obtained_utc": "2026-12-01T04:42:01Z"
+}

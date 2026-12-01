@@ -1,22 +1,23 @@
 {
   "all_attributed_with_crystal_contact": {
-    "series": 1123,
-    "accessions": 291,
-    "different_ligands": 1502,
-    "pdb_entries": 2690,
-    "target_ligand_pairs": 1715,
+    "series": 1155,
+    "accessions": 336,
+    "different_ligands": 1522,
+    "pdb_entries": 2806,
+    "target_ligand_pairs": 1784,
     "distinct_institutions_or_groups": 310
   },
   "direct_measurement_evidence_with_crystal_contact": {
-    "series": 36,
-    "accessions": 15,
-    "different_ligands": 71,
-    "pdb_entries": 120,
-    "target_ligand_pairs": 73,
+    "series": 105,
+    "accessions": 81,
+    "different_ligands": 164,
+    "pdb_entries": 343,
+    "target_ligand_pairs": 220,
     "named_groups": [
       "Bristol Myers Squibb · Princeton",
       "Eurofins DiscoverX (KINOMEscan)",
       "IMI K4DD Consortium",
+      "Kuster Lab",
       "NIMH Psychoactive Drug Screening Program",
       "QBI Coronavirus Research Group (UCSF)"
     ]

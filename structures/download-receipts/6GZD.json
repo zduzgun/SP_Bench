@@ -1,0 +1,11 @@
+{
+  "id": "6GZD",
+  "file": "mmcif/6GZD.cif.gz",
+  "bytes": 93201,
+  "sha256_gzip": "af3851bdf159934fc9d835ba76022f09805ab62fe644fdbdf1614e8511399986",
+  "sha256_decompressed": "c030d23084b01e241bd7b264a72cb6b77161e6456c25e972beb9fcd9796c7b54",
+  "source_url": "https://files.rcsb.org/download/6GZD.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:10:15 GMT",
+  "etag": "\"fea39a67379f1950d6b60e70dcb97aa6-gz\"",
+  "obtained_utc": "2026-12-01T04:42:53Z"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "5ULM",
+  "file": "mmcif/5ULM.cif.gz",
+  "bytes": 326659,
+  "sha256_gzip": "ca332f337caca7dd6883ad45b1da8a9bd754c9518410a1a7ea23a5545facf4d3",
+  "sha256_decompressed": "49aeeec3cf03ad99d3b610936f2fb95421744fa3b13e7d5580d7a05a815533c5",
+  "source_url": "https://files.rcsb.org/download/5ULM.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:44:59 GMT",
+  "etag": "\"899ff7ce5f3c6ee41430a4d039e53ab0-gz\"",
+  "obtained_utc": "2026-12-01T04:42:45Z"
+}

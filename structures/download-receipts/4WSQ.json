@@ -1,0 +1,11 @@
+{
+  "id": "4WSQ",
+  "file": "mmcif/4WSQ.cif.gz",
+  "bytes": 274798,
+  "sha256_gzip": "6729464158f9ee49336563b3957ad02a6e4eee5acd8b71d471d0dba570a96309",
+  "sha256_decompressed": "78b97ac6fa6b62174196692a9cd2a663223c8ae362caf2204568237e2f47dc9b",
+  "source_url": "https://files.rcsb.org/download/4WSQ.cif.gz",
+  "last_modified": "Thu, 25 Sep 2025 17:50:26 GMT",
+  "etag": "\"eee680264544c2b6cb1f8f4ae69b5ae7-gz\"",
+  "obtained_utc": "2026-12-01T04:42:34Z"
+}
