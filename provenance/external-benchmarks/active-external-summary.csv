@@ -1,0 +1,6 @@
+dataset,status,active_records,excluded_records,paired_competitor_scores,series_or_panels,notes
+gold,active_completed,88,0,88/88 (GOLD ChemPLP broad & focused),"3 (FABP4 16, PDE10A 5SEP 58, ADCY10 14)",Complete paired GOLD ChemPLP comparison.
+schrodinger-fep,active_completed,698,62,698/698 (Schrodinger FEP+ 21-4),52 evaluable series (683 in median; 698 total matched),62 unmatched records removed from active comparison. Includes the 144 jacs_set-* records once; not double-counted as MOE.
+d3r-bace1,active_completed,154,0,"Three-engine paired (Apex, KITE3, QuickVina 2)","1 (Novartis BACE1, 5YGX)",154/154 completed three-engine records.
+roche-pde10a-5sfs,active_completed,1161,0,"Three-engine paired (Apex, KITE3, QuickVina 2)",1 (Roche PDE10A qualified 5SFS),"1,161/1,161 completed three-engine records on qualified 5SFS receptor (disqualified 5SEP archived)."
+casf-2016,active_completed,189,2,"Three-engine paired (Apex, KITE3, QuickVina 2)",Fixed representative-receptor groups,2 open stereochemistry entries (t02_1bcu ZMLLJXBDPZIMIZ-FANIMSOJSA-O and t12_1ps3 ZJFKRRRXLLAUHQ-DMRLTRFVSA-P) excluded from active scope.

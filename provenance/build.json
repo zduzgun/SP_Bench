@@ -1,24 +1,28 @@
 {
   "benchmark": "SP_Bench",
-  "version": "1.4",
+  "version": "1.5",
+  "scope_type": "evaluated_three_engine_paired_affinity_scope",
+  "base_catalogue_revision": "8eff38af37efafd3a983b1daa5315e95f6028dd9",
+  "active_pairs_manifest": "provenance/active-scope-pairs.csv.gz",
+  "active_scope_source": "provenance/active-scope-source.json",
   "counts": {
-    "accessions": 770,
+    "accessions": 158,
     "congeneric": {
-      "ligands": 62589,
-      "pairs": 95578,
-      "series": 3996
+      "series": 242,
+      "pairs": 5376,
+      "ligands": 4869
     },
-    "direct_measurement_evidence_series": 300,
-    "doi_blanks": 315,
-    "doi_present": 6774,
+    "direct_measurement_evidence_series": 14,
+    "doi_blanks": 11,
+    "doi_present": 408,
     "endpoints": {
-      "pairs": {
-        "Kd": 9990,
-        "Ki": 113597
-      },
       "series": {
-        "Kd": 653,
-        "Ki": 6436
+        "Kd": 93,
+        "Ki": 326
+      },
+      "pairs": {
+        "Kd": 1187,
+        "Ki": 5609
       }
     },
     "exceptions": {
@@ -26,34 +30,37 @@
       "unique_pairs": 2605
     },
     "excluded_groups": {
-      "total_series_removed": 398,
+      "total_series_removed": 7068,
       "groups": {
         "Ambit Biosciences": 287,
+        "Kuster Lab (Kinobeads)": 184,
         "Matulis / Linkuvienė group (Vilnius)": 72,
         "Danielson / Talibov group (Uppsala)": 19,
         "Klebe group (Marburg)": 16,
-        "Ciulli group (Dundee / Cambridge)": 4
+        "Ciulli group (Dundee / Cambridge)": 4,
+        "Three-engine paired series below n=5 threshold (archived)": 59,
+        "Other ChEMBL v1.4 series outside completed three-engine crystal-gated scope": 6427
       }
     },
-    "experimental_3d_contact_series": 1155,
+    "experimental_3d_contact_series": 419,
     "hit_to_lead": {
-      "ligands": 62589,
-      "pairs": 95578,
-      "series": 3996
+      "series": 242,
+      "pairs": 5376,
+      "ligands": 4869
     },
-    "ligands": 73607,
+    "ligands": 5959,
     "manifest_rows_read": 14758,
-    "measurements": 126820,
-    "pairs": 123587,
-    "prediction_template_rows": 123587,
-    "series": 7089,
-    "small_descriptive_series": 2472,
-    "spans_100_fold_series": 3909,
+    "measurements": 6907,
+    "pairs": 6796,
+    "prediction_template_rows": 6796,
+    "series": 419,
+    "small_descriptive_series": 153,
+    "spans_100_fold_series": 268,
     "url_populated": {
-      "assay_url": 7089,
-      "document": 7089,
-      "pdb_url": 7089,
-      "source_url": 7089
+      "assay_url": 419,
+      "document": 419,
+      "pdb_url": 419,
+      "source_url": 419
     }
   },
   "inputs": {
@@ -105,23 +112,23 @@
   "outputs": {
     "data/affinities.csv.gz": {
       "columns": 5,
-      "rows": 123587
+      "rows": 6796
     },
     "data/ligands.csv.gz": {
       "columns": 3,
-      "rows": 73607
+      "rows": 5959
     },
     "data/measurements.csv.gz": {
       "columns": 13,
-      "rows": 126820
+      "rows": 6907
     },
     "data/series.csv.gz": {
       "columns": 47,
-      "rows": 7089
+      "rows": 419
     },
     "prediction-template.csv": {
       "columns": 3,
-      "rows": 123587
+      "rows": 6796
     }
   },
   "verification": {
@@ -140,15 +147,15 @@
     "accepted_as_reported": true,
     "condition_status_counts": {
       "binding_site_domain_status": {
-        "unreviewed": 7089
+        "unreviewed": 419
       },
       "physical_measurement_site_status": {
-        "direct_group_or_provider": 300,
-        "source_institution_only": 6789
+        "direct_group_or_provider": 14,
+        "source_institution_only": 405
       }
     },
     "structural_readiness_verified": false,
-    "unique_pdb_chains": 770,
-    "unique_pdbs": 765
+    "unique_pdb_chains": 158,
+    "unique_pdbs": 157
   }
 }

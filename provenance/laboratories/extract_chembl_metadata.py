@@ -55,7 +55,7 @@ def main():
         assays = {x["native_assay_id"]:x for x in fetch(conn, sql_a,
                                                         [x["source_assay"] for x in selected])}
         docs = {x["document"]:x for x in fetch(conn, sql_d, [x["document"] for x in selected])}
-    assert len(selected) == 7089 and len(assays) == 7084 and len(docs) == 3942
+    assert len(selected) == 419 and len(assays) == 419 and len(docs) == 351
     with gzip.open(here / "native-chembl-assay-documents.csv.gz","wt",encoding="utf-8",
                    newline="") as output:
         fields = ["series_id", *next(iter(assays.values())), *next(iter(docs.values()))]

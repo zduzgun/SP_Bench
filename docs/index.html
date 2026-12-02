@@ -282,7 +282,7 @@
       <div class="masthead-top">
         <div class="brand">
           <h1>SP_Bench</h1>
-          <span class="ver-pill">v1.4 · Offline Catalogue</span>
+          <span class="ver-pill">v1.5 · Evaluated Affinity Scope</span>
         </div>
         <nav class="nav" aria-label="Page sections">
           <a href="#summary">Summary</a>
@@ -292,7 +292,7 @@
           <a href="#resources">Resources &amp; license</a>
         </nav>
       </div>
-      <p class="subtitle">Engine-independent within-assay small-molecule binding affinity benchmark curated from ChEMBL 37, with 100% source-backed laboratory/institution provenance, X-ray witness mapping, and experimental 3D ligand contacts.</p>
+      <p class="subtitle">Completed three-engine paired within-assay binding affinity evaluation scope (Apex, KITE3, QuickVina 2; crystal-gated Top1 RMSD &lt; 3 Å) derived at exact (series_id, inchi_key) pair level from ChEMBL 37 v1.4 (<code>8eff38a</code>), with 100% laboratory provenance and series-level experimental 3D crystal references.</p>
     </header>
 
     <main>
@@ -311,7 +311,7 @@
           <div class="metric">
             <div class="metric-label">Ligand–Series Medians</div>
             <div class="metric-val" id="m-records">—</div>
-            <div class="metric-sub">126,820 raw ChEMBL rows</div>
+            <div class="metric-sub">6,907 raw ChEMBL rows</div>
           </div>
           <div class="metric">
             <div class="metric-label">UniProt Targets</div>
@@ -320,8 +320,8 @@
           </div>
           <div class="metric">
             <div class="metric-label">Structural Witnesses</div>
-            <div class="metric-val">765 PDB</div>
-            <div class="metric-sub" id="m-3d-sub">1,155 series w/ 3D contact</div>
+            <div class="metric-val">157 PDB</div>
+            <div class="metric-sub" id="m-3d-sub">419 series w/ 3D contact</div>
           </div>
           <div class="metric">
             <div class="metric-label">Publication Year</div>
@@ -341,11 +341,11 @@
           <h2>Curation &amp; Filtering Criteria</h2>
           <ul class="spec-list">
             <li><strong>ChEMBL 37 scope:</strong> Direct binding assays (<code>assay_type = B</code>), direct target relationship (<code>D</code>), single-protein confidence score <code>9</code> (<code>B/D/9</code>).</li>
-            <li><strong>Exact endpoints &amp; scope exclusions:</strong> Strictly exact (<code>=</code>), positive, finite <code>Ki</code> and <code>Kd</code> values standardized to nM, kept in separate tracks and never pooled. Excluded series (<code>398</code> total: Ambit Biosciences, Matulis/Linkuvienė Vilnius, Danielson/Talibov Uppsala, Klebe Marburg, and Ciulli Dundee/Cambridge) are documented in <code>provenance/source-policy.json</code>; Kuster Lab Kinobeads (<code>184</code> series) is included.</li>
+            <li><strong>Exact endpoints &amp; pair-level evaluated scope:</strong> Strictly exact (<code>=</code>), positive, finite <code>Ki</code> and <code>Kd</code> values from ChEMBL 37 v1.4 (<code>8eff38a</code>), narrowed at the exact <code>(series_id, inchi_key)</code> pair level to completed three-engine paired records (<strong>Apex</strong>, <strong>KITE3</strong>, <strong>QuickVina 2</strong>) passing the crystal-control gate (Top1 RMSD &lt; 3 Å by at least one engine in the same receptor and pocket; <code>338</code> docking PDBs). No correlation-based series filtering is applied. BMS–Tampere (<code>81/81</code>) is retained; Kuster Lab (<code>184</code>), Ambit, Matulis/Linkuvienė, Danielson/Talibov, Klebe, Ciulli, incomplete records, and <code>59</code> sub-5 series (<code>163</code> pairs, archived) are excluded from active scoring.</li>
             <li><strong>Chemical identity &amp; replicates:</strong> Every accepted source SMILES independently reproduces its full standard InChIKey in RDKit. Replicates collapse to <code>median(9 − log10(nM))</code>.</li>
-            <li><strong>Series thresholds:</strong> At least <code>5</code> distinct ligands and <code>3</code> distinct <code>pK</code> levels; no heavy-atom or upper size cap. Series of <code>5–9</code> ligands are tagged <code>small_descriptive</code>.</li>
-            <li><strong>Subsets:</strong> Hit-to-lead (<code>congeneric</code>) requires <code>n ≥ 10</code>, <code>levels ≥ 10</code>, <code>levels/n ≥ 0.2</code>, population <code>SD(pK) ≥ 0.25</code>, and mean pairwise Morgan Tanimoto <code>≥ 0.25</code>. 100-fold span marks <code>ΔpK ≥ 2.0</code>.</li>
-            <li><strong>100% Lab / institution provenance:</strong> Every series (<code>7,089 / 7,089</code>, <code>774</code> institutions/groups) carries tiered provenance separating <strong>direct measurement providers/teams/consortia</strong> (<code>300</code> series) from <strong>primary study institutions / patent assignees</strong> (<code>6,789</code> series).</li>
+            <li><strong>Series thresholds:</strong> At least <code>5</code> distinct paired ligands and <code>3</code> distinct experimental <code>pK</code> levels; no heavy-atom or upper size cap. Series of <code>5–9</code> paired ligands are tagged <code>small_descriptive</code>.</li>
+            <li><strong>Subsets (re-derived on active pairs):</strong> Hit-to-lead (<code>congeneric</code>, <code>242</code> series) requires <code>n ≥ 10</code>, <code>levels ≥ 10</code>, <code>levels/n ≥ 0.2</code>, population <code>SD(pK) ≥ 0.25</code>, and mean pairwise Morgan Tanimoto <code>≥ 0.25</code>. 100-fold span marks <code>ΔpK ≥ 2.0</code> (<code>268</code> series).</li>
+            <li><strong>100% Lab / institution provenance:</strong> Every active series (<code>419 / 419</code>, <code>148</code> institutions/groups) carries tiered provenance separating <strong>direct measurement providers/teams/consortia</strong> (<code>14</code> series) from <strong>primary study institutions / patent assignees</strong> (<code>405</code> series).</li>
           </ul>
         </article>
 
@@ -353,9 +353,9 @@
           <h2>Evaluation Protocol &amp; Scientific Caveats</h2>
           <ul class="spec-list">
             <li><strong>Engine-independent offline scoring:</strong> <code>tools/score.py</code> (Python stdlib only) evaluates within-series tie-adjusted <strong>Spearman ρ</strong> (primary equal-series median), <strong>Kendall τ<sub>b</sub></strong>, and <strong>Pearson r</strong>, plus <strong>per-target (UniProt accession) equal-weight medians</strong> and n-weighted averages.</li>
-            <li><strong>Receptor &amp; failure discipline:</strong> Comparable docking runs within a series should share a fixed receptor construct and search box, and report full denominators including missing or failed ligands transparently.</li>
+            <li><strong>Receptor &amp; failure discipline:</strong> Comparable docking runs within a series share a fixed crystal-gated receptor construct and search box, and report full denominators including missing or failed ligands transparently.</li>
             <li><strong>Provenance distinction:</strong> <code>Direct</code> attribution indicates explicit assay/study evidence for the measuring provider, team, or consortium. <code>Study / Patent</code> attribution records the corresponding/senior author institution or original patent assignee—the physical assay may have been performed in-house or at a contracted CRO.</li>
-            <li><strong>Caveats:</strong> Target-level X-ray witnesses do not by themselves verify assay construct, mutations, cofactors, or pocket readiness (<code>1,578</code> series link to witnesses &gt; 3.0 Å). Target representation is non-uniform (e.g., carbonic anhydrases and GPCRs), so report per-target metrics alongside equal-series medians. No universal ML held-out claim is made.</li>
+            <li><strong>Caveats:</strong> Crystal reference ligands and receptors are preserved at the series level in <code>provenance/experimental-complexes/</code> (<code>707</code> distinct ligands across <code>1,253</code> PDB entries covering <code>338/338</code> docking PDBs); <code>56</code> series link to target-level witnesses &gt; 3.0 Å. Target representation is non-uniform, so report per-target metrics alongside equal-series medians. No universal ML held-out claim is made.</li>
           </ul>
           <p class="notice">This catalogue presents frozen benchmark metadata and provenance only—no model or docking scores are reported here.</p>
         </article>
@@ -364,7 +364,7 @@
       <section id="explorer" class="explorer" aria-labelledby="explorer-title">
         <div class="explorer-head">
           <h2 id="explorer-title">Series Explorer</h2>
-          <p class="year-note">Publication years reflect original ChEMBL source documents (1976–2025); dataset-source records without a publication year always sort last.</p>
+          <p class="year-note">Publication years reflect original ChEMBL source documents (1988–2025); dataset-source records without a publication year always sort last.</p>
         </div>
 
         <div id="status-bar" class="status" role="status" aria-live="polite">Loading catalogue data…</div>
@@ -396,7 +396,7 @@
           </div>
           <div class="field">
             <label for="f-group">Lab / Institution &amp; tier</label>
-            <select id="f-group"><option value="">All (7,089)</option></select>
+            <select id="f-group"><option value="">All (419)</option></select>
           </div>
         </div>
 

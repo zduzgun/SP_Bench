@@ -1,0 +1,79 @@
+{
+  "benchmark": "SP_Bench",
+  "version": "1.5",
+  "scope_type": "evaluated_three_engine_paired_affinity_scope",
+  "base_catalogue_revision": "8eff38af37efafd3a983b1daa5315e95f6028dd9",
+  "base_catalogue_tag": "v1.4.0",
+  "base_catalogue_counts": {
+    "series": 7089,
+    "unique_ligands": 73607,
+    "ligand_series_pairs": 123587,
+    "uniprot_accessions": 770,
+    "witness_pdbs": 765,
+    "raw_measurements": 126820
+  },
+  "result_snapshot": {
+    "timestamp": "2026-12-02T07:20:30+03:00",
+    "archive_relative_path": "KITE_project/KITE3_PRODUCT/deliveries/sp-bench-truba-resume-20261201/affinity-all-archives-20261202",
+    "engines": [
+      "Apex",
+      "KITE3",
+      "QuickVina 2"
+    ],
+    "seed": 20261201,
+    "binary_sha256": "0b9e325037b01a2ec4cc4bdc412eb29c6afef06cc0821d314bae8f20c8c1dd2f",
+    "files_sha256": {
+      "RAPOR.md": "f9927023ff44d2edf9d16e43532e5053c108b41c5821040a2fd5021d2cc098e2",
+      "paired-ligands.csv": "5c0649c9843d7e35f9ce4b13c595085f5c003aab5986ddcf5a1f08211443965b",
+      "series-correlations.csv": "89e87a9306e1c267edb3a404febd5bb147d392da3a4772fdc232c4464e172991",
+      "analysis-summary.json": "64e0a365a4af549c3ba826b9b49f58e1695be69cd9ced47a0070e2fa602af8cf",
+      "score-snapshot.json.gz": "cee6c1721c5eb649b5d09831189411f98eb30839951dac79734c2a81a2d9f04c",
+      "catalogue-coverage-audit.json": "e424f13828e5e0dcbaf2b0f4b3b92b24ce398900542c46079327342dea8fc208"
+    }
+  },
+  "inclusion_criteria": {
+    "paired_three_engine_verified": true,
+    "same_receptor_and_pocket_crystal_gate": "at least one of Apex, KITE3, or QuickVina 2 achieved Top1 heavy-atom RMSD < 3.0 A on the crystal reference ligand",
+    "min_paired_ligands_per_series": 5,
+    "min_distinct_experimental_pK_levels": 3,
+    "correlation_based_filtering": false,
+    "kuster_lab_included": false,
+    "bms_tampere_verified_panel_retained": {
+      "series": 3,
+      "pairs": 81,
+      "series_ids": [
+        "C37:2931bd0336fd706ca4a849dc",
+        "C37:0064108ac4501eefb68fea35",
+        "C37:edf10a353ed2d269b43e14ea"
+      ]
+    }
+  },
+  "active_scope_counts": {
+    "series": 419,
+    "ligand_series_pairs": 6796,
+    "unique_ligands": 5959,
+    "uniprot_accessions": 158,
+    "raw_measurements": 6907,
+    "docking_crystal_receptors": 338,
+    "active_pairs_manifest": "provenance/active-scope-pairs.csv.gz"
+  },
+  "excluded_and_archived_counts": {
+    "kuster_lab_series_excluded_from_v1_4": 184,
+    "sub5_paired_series_preserved_in_historical_archive": {
+      "series": 59,
+      "pairs": 163,
+      "provenance_manifest": "provenance/historical-sub5-paired-records.csv.gz",
+      "full_results_archive": "KITE_project/KITE3_PRODUCT/deliveries/sp-bench-truba-resume-20261201/affinity-all-archives-20261202/paired-ligands.csv"
+    },
+    "catalogue_coverage_states_outside_active_pairs": {
+      "missing_motor": 22,
+      "crystal_incomplete": 281,
+      "no_same_input_crystal_gate": 112,
+      "crystal_rmsd_not_met": 1017,
+      "input_unavailable": 8157,
+      "crystal_contact_outside_frozen_inputs": 1602,
+      "no_series_crystal_contact": 101341
+    },
+    "total_excluded_series_from_chembl37_7487_base": 7068
+  }
+}

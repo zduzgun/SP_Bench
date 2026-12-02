@@ -1,161 +1,145 @@
 {
-  "series": 7089,
-  "series_attributed": 7089,
+  "series": 419,
+  "series_attributed": 419,
   "series_unassigned": 0,
-  "unique_institutions_or_groups": 774,
-  "unique_ligands_attributed": 73607,
+  "unique_institutions_or_groups": 148,
+  "unique_ligands_attributed": 5959,
   "tiers": {
     "direct_measurement_evidence": {
-      "series": 300,
-      "distinct_ligands": 896
+      "series": 14,
+      "distinct_ligands": 193
     },
     "source_institution_evidence": {
-      "series": 6789,
-      "distinct_ligands": 72886
+      "series": 405,
+      "distinct_ligands": 5771
     }
   },
   "evidence_classes": {
     "author_affiliation_openalex": {
-      "series": 6079,
-      "distinct_ligands": 57035
+      "series": 376,
+      "distinct_ligands": 5102
     },
     "author_affiliation_pubmed": {
-      "series": 382,
-      "distinct_ligands": 4944
+      "series": 18,
+      "distinct_ligands": 306
     },
     "patent_original_assignee": {
-      "series": 306,
-      "distinct_ligands": 11393
-    },
-    "named_team_and_method": {
-      "series": 184,
-      "distinct_ligands": 221
-    },
-    "named_provider_in_assay": {
-      "series": 57,
-      "distinct_ligands": 215
+      "series": 11,
+      "distinct_ligands": 382
     },
     "dataset_consortium_source": {
-      "series": 29,
-      "distinct_ligands": 210
+      "series": 11,
+      "distinct_ligands": 113
     },
-    "named_program_in_source": {
-      "series": 23,
-      "distinct_ligands": 134
-    },
-    "author_affiliation_publisher": {
-      "series": 17,
-      "distinct_ligands": 108
+    "named_provider_in_assay": {
+      "series": 2,
+      "distinct_ligands": 13
     },
     "matched_reviewed_series": {
-      "series": 7,
-      "distinct_ligands": 135
-    },
-    "patent_current_assignee": {
-      "series": 5,
-      "distinct_ligands": 74
+      "series": 1,
+      "distinct_ligands": 67
     }
   },
   "top_25_institutions_or_groups": [
     {
       "name": "University of Florence",
-      "series": 673
-    },
-    {
-      "name": "Merck Sharp & Dohme",
-      "series": 231
-    },
-    {
-      "name": "Kuster Lab",
-      "series": 184
-    },
-    {
-      "name": "Bristol Myers Squibb",
-      "series": 176
-    },
-    {
-      "name": "Pfizer",
-      "series": 172
-    },
-    {
-      "name": "Friedrich-Alexander-Universität Erlangen-Nürnberg",
-      "series": 164
-    },
-    {
-      "name": "National Institutes of Health",
-      "series": 156
-    },
-    {
-      "name": "GlaxoSmithKline",
-      "series": 127
-    },
-    {
-      "name": "Janssen / Johnson & Johnson",
-      "series": 107
+      "series": 40
     },
     {
       "name": "Genentech",
-      "series": 102
+      "series": 22
     },
     {
-      "name": "Abbott Laboratories",
-      "series": 101
+      "name": "Bristol Myers Squibb",
+      "series": 21
     },
     {
-      "name": "Northwestern University",
-      "series": 84
+      "name": "GlaxoSmithKline",
+      "series": 14
     },
     {
-      "name": "Hoffmann-La Roche",
-      "series": 75
+      "name": "AbbVie",
+      "series": 13
+    },
+    {
+      "name": "Merck Sharp & Dohme",
+      "series": 12
+    },
+    {
+      "name": "Vanderbilt University",
+      "series": 12
+    },
+    {
+      "name": "IMI K4DD Consortium",
+      "series": 11
+    },
+    {
+      "name": "Pfizer",
+      "series": 10
+    },
+    {
+      "name": "Amgen",
+      "series": 9
+    },
+    {
+      "name": "Vertex Pharmaceuticals",
+      "series": 9
     },
     {
       "name": "Eli Lilly",
-      "series": 71
+      "series": 8
     },
     {
-      "name": "Griffith University",
-      "series": 69
+      "name": "University of Copenhagen",
+      "series": 7
     },
     {
-      "name": "University of Michigan",
-      "series": 66
+      "name": "Ligand Pharmaceuticals",
+      "series": 7
     },
     {
-      "name": "University of Siena",
-      "series": 66
-    },
-    {
-      "name": "Università di Camerino",
-      "series": 66
-    },
-    {
-      "name": "Neurocrine Biosciences",
-      "series": 56
-    },
-    {
-      "name": "Centre National de la Recherche Scientifique",
-      "series": 54
+      "name": "Abbott Laboratories",
+      "series": 7
     },
     {
       "name": "Novartis",
-      "series": 53
+      "series": 6
     },
     {
-      "name": "University of Pisa",
-      "series": 51
+      "name": "National Institutes of Health",
+      "series": 6
     },
     {
-      "name": "University of Bonn",
-      "series": 50
+      "name": "Centre National de la Recherche Scientifique",
+      "series": 5
+    },
+    {
+      "name": "University of Zurich",
+      "series": 5
     },
     {
       "name": "AstraZeneca",
-      "series": 50
+      "series": 5
     },
     {
-      "name": "NIMH Psychoactive Drug Screening Program",
-      "series": 50
+      "name": "Cancer Research UK Scotland Institute",
+      "series": 5
+    },
+    {
+      "name": "University of Siena",
+      "series": 4
+    },
+    {
+      "name": "Institute of Cancer Research",
+      "series": 4
+    },
+    {
+      "name": "Hoffmann-La Roche",
+      "series": 3
+    },
+    {
+      "name": "Chinese Academy of Sciences",
+      "series": 3
     }
   ]
 }
