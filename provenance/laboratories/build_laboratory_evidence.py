@@ -522,7 +522,7 @@ def main():
             }
         )
 
-    assert len(out_rows) == 7089
+    assert len(out_rows) == 419
     assert len(unassigned) == 0, f"Unexpected unassigned: {unassigned[:10]}"
 
     write_reproducible_gzip_csv(LAB_DIR / "assay-laboratory-evidence.csv.gz", list(out_rows[0].keys()), out_rows)

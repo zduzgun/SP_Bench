@@ -1,0 +1,105 @@
+{
+  "version": "1.5",
+  "updated": "2026-12-02",
+  "active_external_benchmarks": {
+    "gold": {
+      "active_records": 88,
+      "paired_competitor_scores": 88,
+      "panels": {
+        "fabp4": 16,
+        "pde10a_5sep": 58,
+        "adcy10": 14
+      },
+      "excluded_records": 0,
+      "local_workspace_path": "SP_Bench/external/gold-sgsr and SP_Bench/external/gold-pde10a-5sep-cavity6",
+      "truba_archive_path": "/arf/scratch/zduzgun/Studies/KITE3/SP_BENCH_EXTERNAL_20261201/gold-sgsr and gold-pde10a-5sep-full-panel"
+    },
+    "schrodinger_fep": {
+      "active_records": 698,
+      "paired_competitor_scores": 698,
+      "excluded_unmatched_records": 62,
+      "includes_jacs_subset_records_once": 144,
+      "double_counted_as_moe": false,
+      "evaluable_series_in_median": 52,
+      "records_in_evaluable_series": 683,
+      "local_workspace_path": "SP_Bench/external/schrodinger-fep",
+      "truba_archive_path": "/arf/scratch/zduzgun/Studies/KITE3/SP_BENCH_EXTERNAL_20261201/schrodinger-fep"
+    },
+    "d3r_bace1": {
+      "active_records": 154,
+      "excluded_records": 0,
+      "reference_pdb": "5YGX",
+      "local_workspace_path": "SP_Bench/external/d3r-bace1",
+      "truba_archive_path": "/arf/scratch/zduzgun/Studies/KITE3/SP_BENCH_EXTERNAL_20261201/d3r-bace1"
+    },
+    "roche_pde10a_5sfs": {
+      "active_records": 1161,
+      "excluded_records": 0,
+      "reference_pdb": "5SFS",
+      "local_workspace_path": "SP_Bench/external/roche-pde10a-qualified",
+      "truba_archive_path": "/arf/scratch/zduzgun/Studies/KITE3/SP_BENCH_EXTERNAL_20261201/roche-pde10a-qualified"
+    },
+    "casf_2016": {
+      "active_records": 189,
+      "excluded_open_stereochemistry_records": 2,
+      "excluded_entries": [
+        {
+          "series_id": "t02_1bcu",
+          "inchi_key": "ZMLLJXBDPZIMIZ-FANIMSOJSA-O"
+        },
+        {
+          "series_id": "t12_1ps3",
+          "inchi_key": "ZJFKRRRXLLAUHQ-DMRLTRFVSA-P"
+        }
+      ],
+      "local_workspace_path": "SP_Bench/external/casf-2016",
+      "truba_archive_path": "/arf/scratch/zduzgun/Studies/KITE3/SP_BENCH_EXTERNAL_20261201/casf-2016"
+    }
+  },
+  "removed_from_active_catalogue": {
+    "glide_d3r_cats": {
+      "reason": "Missing original ligand-level Glide competitor scores (published study reports only aggregate correlation).",
+      "prior_kite_outputs": "459/459 three-engine paired records on 5QC4 (32 A box)",
+      "local_archive_paths": [
+        "SP_Bench/external/archive/d3r-cats",
+        "SP_Bench/external/archive/commercial-comparison-20261201-preprune/truba-scores.json",
+        "SP_Bench/external/archive/commercial-comparison-20261201-preprune/ligand-skorlari.csv"
+      ],
+      "truba_archive_path": "/arf/scratch/zduzgun/Studies/KITE3/SP_BENCH_EXTERNAL_20261201/d3r-cats"
+    },
+    "moe_jacs": {
+      "reason": "Missing original ligand-level MOE competitor scores; the 144 completed jacs_set-* records are already counted once inside Schrodinger FEP+ (698) and must not be double-counted as MOE.",
+      "prior_kite_outputs": "144/159 three-engine paired records across 6 jacs_set-* series (subset of Schrodinger FEP+)",
+      "local_archive_paths": [
+        "SP_Bench/external/archive/commercial-comparison-20261201-preprune/truba-scores.json",
+        "SP_Bench/external/archive/commercial-comparison-20261201-preprune/kapsam-korelasyon-ozeti.csv"
+      ],
+      "truba_archive_path": "/arf/scratch/zduzgun/Studies/KITE3/SP_BENCH_EXTERNAL_20261201/schrodinger-fep"
+    },
+    "boltzmol1": {
+      "reason": "Full compound-to-measurement experimental table unavailable; only the 6TU9 ROR1 ponatinib crystal redocking control was run.",
+      "prior_kite_outputs": "1/1 crystal redocking control (ROR1 6TU9 ponatinib)",
+      "local_archive_paths": [
+        "SP_Bench/external/archive/boltz-ror1-control",
+        "SP_Bench/external/archive/boltz/README.md"
+      ],
+      "truba_archive_path": "/arf/scratch/zduzgun/Studies/KITE3/SP_BENCH_EXTERNAL_20261201/boltz-ror1-control"
+    },
+    "schrodinger_fep_unmatched": {
+      "reason": "62 completed three-engine records lacked matched published FEP+ scores and were excluded from the active 698-record comparison.",
+      "prior_kite_outputs": "62 three-engine paired records",
+      "local_archive_paths": [
+        "SP_Bench/external/archive/commercial-comparison-20261201-preprune/ligand-skorlari.csv",
+        "SP_Bench/external/archive/commercial-comparison-20261201-preprune/truba-scores.json"
+      ],
+      "truba_archive_path": "/arf/scratch/zduzgun/Studies/KITE3/SP_BENCH_EXTERNAL_20261201/schrodinger-fep"
+    },
+    "casf_2016_open_stereochemistry": {
+      "reason": "2 entries (t02_1bcu ZMLLJXBDPZIMIZ-FANIMSOJSA-O and t12_1ps3 ZJFKRRRXLLAUHQ-DMRLTRFVSA-P) lost a double-bond stereochemistry tag upon forced explicit-H stripping and were excluded from active scope.",
+      "local_archive_paths": [
+        "SP_Bench/external/commercial-comparison-20261201/casf-stereo-audit.json"
+      ],
+      "truba_archive_path": "/arf/scratch/zduzgun/Studies/KITE3/SP_BENCH_EXTERNAL_20261201/casf-2016"
+    }
+  }
+}

@@ -1,10 +1,32 @@
 {
   "benchmark": "SP_Bench",
-  "version": "1.4",
-  "purpose": "Engine-independent within-assay ligand affinity ranking benchmark derived from exact small-molecule Ki and Kd binding measurements in ChEMBL 37.",
+  "version": "1.5",
+  "purpose": "Evaluated three-engine paired within-assay ligand affinity ranking benchmark derived from ChEMBL 37 (base catalogue v1.4 revision 8eff38af37efafd3a983b1daa5315e95f6028dd9), restricted to verified paired (series_id, inchi_key) records completed across Apex, KITE3, and QuickVina 2 under a shared receptor and crystal-gated pocket.",
   "selection_uses_model_predictions": false,
+  "selection_uses_correlation_filtering": false,
+  "base_catalogue_revision": "8eff38af37efafd3a983b1daa5315e95f6028dd9",
+  "active_scope_pairs_manifest": "active-scope-pairs.csv.gz",
+  "active_scope_source_manifest": "active-scope-source.json",
+  "historical_sub5_archive_manifest": "historical-sub5-paired-records.csv.gz",
   "scope_excluded_series_manifest": "active-scope-excluded-series.txt",
+  "evaluated_scope_criteria": {
+    "paired_engines": ["Apex", "KITE3", "QuickVina 2"],
+    "crystal_control_gate": "At least one of the three engines achieved heavy-atom Top1 RMSD < 3.0 A on the crystal reference ligand in the same receptor and docking box.",
+    "min_paired_ligands_per_series": 5,
+    "min_distinct_experimental_pK_levels": 3,
+    "correlation_based_series_narrowing": false,
+    "bms_tampere_verified_panel_retained": "81/81 pairs across 3 series",
+    "sub5_paired_series_preserved_in_archive": "59 series (163 pairs) retained in provenance/historical-sub5-paired-records.csv.gz and the full result archive",
+    "excluded_incomplete_records": "22 missing-engine records, 281 incomplete crystal checks, 112 pending crystal gates, 1,017 crystal-gate failures, 8,157 unfinished preparations, 1,602 outside frozen inputs, and 101,341 unindexed-contact records"
+  },
   "scope_exclusions": [
+    {
+      "group": "Kuster Lab",
+      "document": "CHEMBL3991601",
+      "doi": "10.1126/science.aan4368",
+      "series_removed": 184,
+      "reason": "Cell-lysate chemoproteomics Kinobeads competition apparent Kd panel; excluded from active evaluated affinity scope."
+    },
     {
       "group": "Ambit Biosciences",
       "documents": ["CHEMBL1150977", "CHEMBL1144455", "CHEMBL2029242", "CHEMBL1821605"],
@@ -105,7 +127,7 @@
     },
     "direct_measurement_evidence": {
       "description": "Series with explicit primary-source naming of the measuring provider, team, screening program, consortium, or reviewed assay series.",
-      "series_count": 300
+      "series_count": 14
     }
   },
   "docking_and_evaluation_guidelines": {
@@ -126,9 +148,9 @@
     ]
   },
   "known_limits": [
-    "Target-level X-ray witnesses provide structural discovery evidence and are not automatically pocket-verified docking receptors.",
-    "Target distribution is non-uniform across protein families (e.g., carbonic anhydrases and aminergic/adenosine GPCRs contribute large numbers of series); report per-target summaries alongside equal-series metrics.",
+    "Target-level X-ray witnesses provide structural discovery evidence and are not automatically pocket-verified docking receptors; per-series docking crystal references (338 PDB entries across 419 active series) are preserved in provenance/active-scope-pairs.csv.gz and provenance/experimental-complexes/.",
+    "Target distribution is non-uniform across protein families (e.g., carbonic anhydrases and major kinase/GPCR families contribute multiple series); report per-target summaries alongside equal-series metrics.",
     "No universal training/validation leakage filter is enforced for external machine-learning models.",
-    "All 7,089 series carry institutional provenance separated into direct measurement evidence (300 series, including Kuster Lab Kinobeads apparent Kd assays) and primary study institution / patent assignee (6,789 series); author affiliation alone does not certify whether an assay was executed in-house or at a contracted CRO."
+    "All 419 active series carry institutional provenance separated into direct measurement evidence (14 series, including BMS Princeton, IMI K4DD, and Eurofins DiscoverX KINOMEscan) and primary study institution / patent assignee (405 series, including Tampere University); author affiliation alone does not certify whether an assay was executed in-house or at a contracted CRO."
   ]
 }

@@ -2,8 +2,8 @@ cff-version: 1.2.0
 title: "SP_Bench: Spearman-Pearson Benchmark for Within-Assay Ligand Affinity Ranking"
 message: "If you use SP_Bench in your research, please cite this repository along with ChEMBL 37, wwPDB, SIFTS, and the primary experimental sources."
 type: dataset
-version: "1.4.0"
-date-released: "2026-12-01"
+version: "1.5.0"
+date-released: "2026-12-02"
 authors:
   - family-names: "Düzgün"
     given-names: "Zekeriya"

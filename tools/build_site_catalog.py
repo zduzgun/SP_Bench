@@ -68,11 +68,23 @@ def main():
     groups = index(LAB / "assay-laboratory-evidence.csv.gz")
     assert set(series) == set(native) == set(groups)
     excluded = load_scope_exclusions(ROOT)
+    pairs_manifest = ROOT / "provenance/active-scope-pairs.csv.gz"
+    active_pair_counts = Counter()
+    docking_pdb_by_sid = {}
+    if pairs_manifest.is_file():
+        for pr in rows(pairs_manifest):
+            sid = pr["series_id"].strip()
+            active_pair_counts[sid] += 1
+            if pr.get("docking_pdb", "").strip():
+                docking_pdb_by_sid[sid] = pr["docking_pdb"].strip()
+        assert set(series) == set(active_pair_counts), "data/series.csv.gz does not match active-scope-pairs.csv.gz"
 
     records = []
     for sid, r in series.items():
         if sid in excluded:
             continue
+        if active_pair_counts:
+            assert int(r["n"]) == active_pair_counts[sid], f"Series {sid} n mismatch vs active-scope-pairs"
         m, l = native[sid], groups[sid]
         assert m["native_assay_id"] == l["assay"] == r["source_assay"]
         assert m["document"] == l["document"] == r["document"]
@@ -95,6 +107,7 @@ def main():
                 target=r["protein"],
                 species=r["species"],
                 pdb=r["xray_pdb"],
+                dockingPdb=docking_pdb_by_sid.get(sid, ""),
                 resolution=parse_resolution(r.get("resolution_A", "")),
                 attributionTier=l["attribution_tier"],
                 group=l["laboratory"],
@@ -142,18 +155,18 @@ def main():
         series=records,
     )
 
-    assert data["counts"]["series"] == 7089
-    assert data["counts"]["ligands"] == 73607
-    assert data["counts"]["records"] == 123587
-    assert data["counts"]["proteins"] == 770
-    assert data["counts"]["groupKnown"] == 7089
-    assert data["counts"]["directGroupCount"] == 300
-    assert data["counts"]["sourceInstCount"] == 6789
-    assert data["counts"]["uniqueGroups"] == 774
-    assert data["counts"]["congeneric"] == 3996
-    assert data["counts"]["spans100Fold"] == 3909
-    assert data["counts"]["smallDescriptive"] == 2472
-    assert data["counts"]["exp3dSeries"] == 1155
+    assert data["counts"]["series"] == 419
+    assert data["counts"]["ligands"] == 5959
+    assert data["counts"]["records"] == 6796
+    assert data["counts"]["proteins"] == 158
+    assert data["counts"]["groupKnown"] == 419
+    assert data["counts"]["directGroupCount"] == 14
+    assert data["counts"]["sourceInstCount"] == 405
+    assert data["counts"]["uniqueGroups"] == 148
+    assert data["counts"]["congeneric"] == 242
+    assert data["counts"]["spans100Fold"] == 268
+    assert data["counts"]["smallDescriptive"] == 153
+    assert data["counts"]["exp3dSeries"] == 419
 
     DOCS.mkdir(exist_ok=True)
     js = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
