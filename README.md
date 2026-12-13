@@ -88,3 +88,7 @@ python tools/export_sdf.py /path/to/chembl_37.db data/ligands.csv.gz data/ligand
 ## Citation
 
 If you use SP_Bench in academic work, please cite the dataset using [CITATION.cff](CITATION.cff) alongside the underlying ChEMBL 37, wwPDB, SIFTS, and primary experimental publications.
+
+## Acknowledgments
+
+We thank the [ChEMBL](https://www.ebi.ac.uk/chembl/), [wwPDB](https://www.wwpdb.org), [PDBe SIFTS](https://www.ebi.ac.uk/pdbe/docs/sifts/), and [UniProt](https://www.uniprot.org) teams, together with the experimental structural biologists and medicinal chemists whose deposited crystal structures and bioactivity series make within-assay affinity benchmarking possible. We also thank the [RDKit](https://github.com/rdkit/rdkit), [ColabFold](https://github.com/sokrypton/ColabFold), [AutoDock Vina](https://github.com/ccsb-scripps/AutoDock-Vina), [GNINA](https://github.com/gnina/gnina), [Boltz-2](https://github.com/jwohlwend/boltz), [Boltzina](https://github.com/ohuelab/boltzina), and [Matcha](https://github.com/AIRI-Institute/Matcha) teams for open-source modeling tools, and the Barcelona Supercomputing Center (BSC-CNS, MareNostrum 5) and TÜBİTAK ULAKBİM (TRUBA) for high-performance computing resources.
