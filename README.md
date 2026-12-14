@@ -93,3 +93,30 @@ The scorer writes `series_metrics.csv` and `summary.json` reporting:
 ## Citation
 
 If you use SP_Bench in academic work, please cite the dataset using [CITATION.cff](CITATION.cff) alongside the underlying ChEMBL 37, wwPDB, SIFTS, and primary experimental publications.
+
+
+---
+
+## License, Commercial Use, Citation & Trademark
+
+### License
+
+SP_Bench is prepared for release under the [Apache License, Version 2.0](LICENSE) (`SPDX-License-Identifier: Apache-2.0`). The license permits academic and commercial use, modification, and redistribution subject to its terms.
+
+Third-party software, model weights, datasets, and other materials retain their respective upstream licenses. See [`NOTICE`](NOTICE) and [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) for component-level details.
+
+> **Repository & Data Licensing Status:** Currently private (`zduzgun/SP_Bench`, `PENDING_RIGHTS_CONFIRMATION`). First-party benchmark tooling is `Apache-2.0`; ChEMBL 37 bioactivity tables remain `CC BY-SA 3.0` and wwPDB coordinates remain `CC0 1.0`.
+
+### Citation
+
+If you use SP_Bench in scientific research, please cite the software release ([`CITATION.cff`](CITATION.cff)) and associated publication as good scientific practice.
+
+### Commercial use
+
+Commercial use of the Apache-2.0-licensed software does not require a separate commercial agreement.
+
+Optional enterprise support, custom integrations, and managed deployment services may be offered separately under independent agreements.
+
+### Trademark
+
+The Apache-2.0 software license does not grant rights to use `KITE`, `KITE Studio`, `KITE Apex`, `KITE Affinity`, or `AssayHub` names, logos, or branding beyond reasonable nominative attribution permitted by applicable law and Section 6 of the license. See [`TRADEMARK_POLICY.md`](TRADEMARK_POLICY.md).
