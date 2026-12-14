@@ -80,7 +80,7 @@ python tools/export_sdf.py /path/to/chembl_37.db data/ligands.csv.gz data/ligand
 
 ## Licensing & Attribution
 
-- **Code, scripts, and original documentation:** Released under the [MIT License](LICENSE).
+- **Code, scripts, and original documentation:** Licensed under the [Apache License, Version 2.0](LICENSE) (`Apache-2.0`; prior `MIT` permissions preserved in [`LICENSE-MIT-HISTORICAL.txt`](LICENSE-MIT-HISTORICAL.txt)). Academic and commercial use permitted; see [`TRADEMARK_POLICY.md`](TRADEMARK_POLICY.md).
 - **Curated ChEMBL 37 data (`data/`, `docs/series-catalog.csv.gz`, `docs/series-data.js`, `provenance/laboratories/`):** Derived from **ChEMBL v37** under **CC BY-SA 3.0 Unported** ([license](provenance/licenses/ChEMBL37-LICENSE.txt), [required attribution](provenance/licenses/ChEMBL37-REQUIRED.ATTRIBUTION.txt)). Cite Mendez et al., *Nucleic Acids Research* 2019 ([10.1093/nar/gky1075](https://doi.org/10.1093/nar/gky1075)) and original primary studies linked per series.
 - **Structural coordinates (`structures/`, `provenance/experimental-complexes/`):** Deposited PDBx/mmCIF and SDF records follow **wwPDB / RCSB CC0** usage policies ([RCSB](https://www.rcsb.org/pages/usage-policy), [wwPDB](https://www.wwpdb.org/about/usage-policies)), mapped via **PDBe SIFTS** ([10.1093/nar/gky1114](https://doi.org/10.1093/nar/gky1114)) with **UniProt** attribution ([UniProt license](https://www.uniprot.org/help/license)).
 - **Optional CCD cache:** The full wwPDB Chemical Component Dictionary (`structures/ccd/components.cif.gz`) is git-ignored as an optional local cache; its upstream URL and SHA-256 digest are recorded in [structures/ccd/dictionary-sha256.csv](structures/ccd/dictionary-sha256.csv).
@@ -89,29 +89,6 @@ python tools/export_sdf.py /path/to/chembl_37.db data/ligands.csv.gz data/ligand
 
 If you use SP_Bench in academic work, please cite the dataset using [CITATION.cff](CITATION.cff) alongside the underlying ChEMBL 37, wwPDB, SIFTS, and primary experimental publications.
 
+## Acknowledgments
 
----
-
-## License, Commercial Use, Citation & Trademark
-
-### License
-
-SP_Bench is prepared for release under the [Apache License, Version 2.0](LICENSE) (`SPDX-License-Identifier: Apache-2.0`). The license permits academic and commercial use, modification, and redistribution subject to its terms.
-
-Third-party software, model weights, datasets, and other materials retain their respective upstream licenses. See [`NOTICE`](NOTICE) and [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) for component-level details.
-
-> **Repository & Data Licensing Status:** Currently private (`zduzgun/SP_Bench`, `PENDING_RIGHTS_CONFIRMATION`). First-party benchmark tooling is `Apache-2.0`; ChEMBL 37 bioactivity tables remain `CC BY-SA 3.0` and wwPDB coordinates remain `CC0 1.0`.
-
-### Citation
-
-If you use SP_Bench in scientific research, please cite the software release ([`CITATION.cff`](CITATION.cff)) and associated publication as good scientific practice.
-
-### Commercial use
-
-Commercial use of the Apache-2.0-licensed software does not require a separate commercial agreement.
-
-Optional enterprise support, custom integrations, and managed deployment services may be offered separately under independent agreements.
-
-### Trademark
-
-The Apache-2.0 software license does not grant rights to use `KITE`, `KITE Studio`, `KITE Apex`, `KITE Affinity`, or `AssayHub` names, logos, or branding beyond reasonable nominative attribution permitted by applicable law and Section 6 of the license. See [`TRADEMARK_POLICY.md`](TRADEMARK_POLICY.md).
+We thank the [ChEMBL](https://www.ebi.ac.uk/chembl/), [wwPDB](https://www.wwpdb.org), [PDBe SIFTS](https://www.ebi.ac.uk/pdbe/docs/sifts/), and [UniProt](https://www.uniprot.org) teams, together with the experimental structural biologists and medicinal chemists whose deposited crystal structures and bioactivity series make within-assay affinity benchmarking possible. We also thank the [RDKit](https://github.com/rdkit/rdkit), [ColabFold](https://github.com/sokrypton/ColabFold), [AutoDock Vina](https://github.com/ccsb-scripps/AutoDock-Vina), [GNINA](https://github.com/gnina/gnina), [Boltz-2](https://github.com/jwohlwend/boltz), [Boltzina](https://github.com/ohuelab/boltzina), and [Matcha](https://github.com/AIRI-Institute/Matcha) teams for open-source modeling tools, and the Barcelona Supercomputing Center (BSC-CNS, MareNostrum 5) and TÜBİTAK ULAKBİM (TRUBA) for high-performance computing resources.
