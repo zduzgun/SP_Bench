@@ -105,7 +105,7 @@ SP_Bench is prepared for release under the [Apache License, Version 2.0](LICENSE
 
 Third-party software, model weights, datasets, and other materials retain their respective upstream licenses. See [`NOTICE`](NOTICE) and [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) for component-level details.
 
-> **Repository & Data Licensing Status:** Currently private (`zduzgun/SP_Bench`, `PENDING_RIGHTS_CONFIRMATION`). First-party benchmark tooling is `Apache-2.0`; ChEMBL 37 bioactivity tables remain `CC BY-SA 3.0` and wwPDB coordinates remain `CC0 1.0`.
+> **Repository access and licensing.** [SP_Bench](https://github.com/zduzgun/SP_Bench) is public. This branch describes a proposed update to [main](https://github.com/zduzgun/SP_Bench/tree/main). First-party benchmark tools use `Apache-2.0`. ChEMBL 37 bioactivity tables retain `CC BY-SA 3.0` and wwPDB coordinates retain `CC0 1.0`.
 
 ### Citation
 
